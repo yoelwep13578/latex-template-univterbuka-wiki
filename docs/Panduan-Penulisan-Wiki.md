@@ -121,6 +121,8 @@ Halaman ini adalah pedoman penulisan wiki pada repositori ini agar dapat tampil 
 
 ### Tambahan untuk di MkDocs
 
+#### Syntax GFM
+
 > [!FORMAT]
 >
 > Format tampil seperti ini
@@ -137,7 +139,23 @@ Halaman ini adalah pedoman penulisan wiki pada repositori ini agar dapat tampil 
 >
 > Persyaratan tampil seperti ini
 
+#### Syntax MkDocs
 
+!!! format
+    
+    Format tampil seperti ini
+
+!!! syntax
+    
+    Bentuk sintaks tampil seperti ini
+
+!!! default-settings
+    
+    Pengaturan bawaan tampil seperti ini
+
+!!! requirements
+    
+    Persyaratan tampil seperti ini
 
 # Lambang
 
