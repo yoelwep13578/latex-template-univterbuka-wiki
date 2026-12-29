@@ -1,0 +1,55 @@
+name: Sync Wiki Content
+
+on:
+  schedule:
+    - cron: '0 * * * *'        # every hour
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Pull latest wiki
+        env:
+          MAIN_REPO: yoelwep13578/Latex-Template-UnivTerbuka
+        run: |
+          mkdir -p /tmp/preserve
+          [ -d docs/stylesheets ] && cp -r docs/stylesheets /tmp/preserve/ || true
+          [ -f docs/index.md ] && cp docs/index.md /tmp/preserve/ || true
+
+          rm -rf docs/*
+          mkdir -p docs
+
+          git clone --depth 1 https://github.com/${MAIN_REPO}.wiki.git temp-wiki
+          cp -r temp-wiki/* docs/ 2>/dev/null || true
+
+          [ -d /tmp/preserve/stylesheets ] && cp -r /tmp/preserve/stylesheets docs/ || true
+          [ -f /tmp/preserve/index.md ] && cp /tmp/preserve/index.md docs/ || true
+
+          if [ -f docs/Home.md ]; then
+            mv docs/Home.md docs/index.md
+          fi
+
+          rm -rf temp-wiki /tmp/preserve
+
+      - name: Commit if changed
+        run: |
+          git add docs/
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Actions: Sync wiki at $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

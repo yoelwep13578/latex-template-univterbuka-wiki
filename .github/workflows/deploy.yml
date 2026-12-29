@@ -1,14 +1,18 @@
-name: Sync Wiki & Deploy MkDocs
+name: Build & Deploy MkDocs
 
 on:
-  # Scheduled everyday at 2 AM
+  push:
+    paths:
+      - 'docs/**'
+      - 'mkdocs.yml'
+      - 'requirements.txt'
+      - '.github/workflows/deploy.yml'
   schedule:
-    - cron: '0 2 * * *'
-  # Manual trigger
+    - cron: '0 3 * * 0'        # every Sunday @ 03:00
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -17,63 +21,30 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-and-deploy:
+  deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
-      - name: Checkout this repo
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Cache MkDocs
-        uses: actions/cache@v4
+      - uses: actions/cache@v4
         with:
-          key: mkdocs-${{ hashFiles('requirements.txt') }}
-          path: ~/.cache
-          restore-keys: |
-            mkdocs-
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
 
-      - name: Install dependencies
-        run: |
-          pip install -r requirements.txt
+      - run: pip install -r requirements.txt
 
-      - name: Pull wiki from main repository
-        env:
-          MAIN_REPO: yoelwep13578/Latex-Template-UnivTerbuka
-        run: |
-          # Remove old doc files (except stylesheets & index)
-          find docs -mindepth 1 -maxdepth 1 ! -name 'stylesheets' ! -name 'index.md' -exec rm -rf {} +
+      - run: mkdocs build --clean
 
-          # Clone wiki
-          git clone --depth 1 https://github.com/${MAIN_REPO}.wiki.git temp-wiki
-
-          # Copy .md files & others to docs/ folder
-          cp -r temp-wiki/* docs/ || true
-          # Remove .git/ & Home.md
-          rm -rf docs/.git docs/Home.md 2>/dev/null || true
-
-          # If Home.md want as index.md
-          if [ -f temp-wiki/Home.md ]; then
-            cp temp-wiki/Home.md docs/index.md
-          fi
-
-          rm -rf temp-wiki
-
-      - name: Build MkDocs
-        run: mkdocs build --clean
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
-      - name: Deploy to GitHub Pages
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4
