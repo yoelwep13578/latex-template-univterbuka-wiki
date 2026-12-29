@@ -1,0 +1,4 @@
+mkdocs-material>=9.5
+mkdocs-enumerate-headings-plugin
+mkdocs-github-admonitions-plugin
+pymdown-extensions

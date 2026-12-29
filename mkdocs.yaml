@@ -1,0 +1,72 @@
+site_name: Wiki Template LaTeX UnivTerbuka
+site_url: https://yoelwep13578.github.io/latex-template-univterbuka-wiki/
+site_description: Wiki dan dokumentasi template LaTeX UnivTerbuka - didukung oleh MkDocs Material
+
+theme:
+  name: material
+  language: id
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Mode gelap
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Mode terang
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.expand
+    - navigation.indexes
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+  font:
+    text: Roboto
+    code: JetBrains Mono    # Custom subjective, load with CDN
+  icon:
+    admonition:
+      note: octicons/info-16
+      tip: octicons/light-bulb-16
+      important: octicons/report-16
+      warning: octicons/alert-16
+      caution: octicons/stop-16
+      # Custom
+      format: octicons/file-code-16
+      syntax: octicons/code-16
+      default-settings: octicons/gear-16
+
+plugins:
+  - search
+  - enumerate-headings:
+      toc_depth: 4
+  - gh-admonitions    # Replace > [!NOTE] thing stuff
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+      toc_depth: 4
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yoelwep13578/Latex-Template-UnivTerbuka
