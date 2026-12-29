@@ -40,11 +40,13 @@ theme:
       format: octicons/file-code-16
       syntax: octicons/code-16
       default-settings: octicons/gear-16
+      requirements: octicons/checklist-16
 
 plugins:
   - search
   - enumerate-headings:
       toc_depth: 4
+      increment_across_pages: false
   - gh-admonitions    # Replace > [!NOTE] thing stuff
 
 markdown_extensions:
