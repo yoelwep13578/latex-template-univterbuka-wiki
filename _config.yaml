@@ -1,5 +1,0 @@
-theme: jekyll-theme-cayman
-title: Wiki LaTeX Template UnivTerbuka
-exclude:
-  - README.md
-  - .github
