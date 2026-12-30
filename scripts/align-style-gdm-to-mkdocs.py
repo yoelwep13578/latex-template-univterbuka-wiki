@@ -1,4 +1,28 @@
+"""Convert GitHub Document Matters (GDM) alerts to MkDocs Material admonitions.
+
+Example:
+    > [!NOTE]
+    > Baris satu
+    > Baris dua
+
+    becomes:
+
+    !!! note "Catatan"
+        Baris satu
+        Baris dua
+
+Line structure inside the body is preserved verbatim: a single newline stays a
+single newline, and a blank line (including the `> ` separator right after the
+header) stays a blank line. By default blank lines are indented with 4 spaces;
+pass `--empty-blank-lines` to emit truly empty lines instead.
+"""
+
+from __future__ import annotations
+
+import argparse
+import difflib
 import re
+import sys
 from pathlib import Path
 
 # Mapping terms
@@ -19,51 +43,222 @@ MAPPING = {
     "ABSTRACT": ("abstract", "Ringkasan"),
     "SUMMARY": ("abstract", "Ringkasan"),
     "QUOTE": ("quote", "Kutipan"),
-    # Custom
+    # Custom 
     "FORMAT": ("format", "Format"),
     "SYNTAX": ("syntax", "Sintaks"),
     "DEFAULT-SETTINGS": ("default-settings", "Pengaturan Bawaan"),
     "REQUIREMENTS": ("requirements", "Persyaratan"),
 }
 
-def convert_content(content: str) -> str:
-    # Pattern to know blockquote alert
-    pattern = re.compile(
-        r'^> \[!([A-Z0-9-]+)\]\s*(.*?)\n((?:^>.*(?:\n|$))+)',
-        re.MULTILINE
-    )
+INDENT = "    "
 
-    def replacer(match):
-        raw_type = match.group(1).upper()
-        inline_title = match.group(2).strip()
-        body = match.group(3)
 
-        # Take mapping
-        if raw_type in MAPPING:
-            mkdocs_type, default_title = MAPPING[raw_type]
+HEADER_RE = re.compile(
+    r"^(?P<indent> {0,3})> \[!(?P<type>[A-Za-z0-9_-]+)\](?P<title>[^\n]*)$"
+)
+QUOTE_RE = re.compile(r"^ {0,3}> ?")
+FENCE_RE = re.compile(r"^(?P<indent> {0,3})(?P<fence>`{3,}|~{3,})")
+HEADING_RE = re.compile(r"^ {0,3}#{1,6}(?: |\t|$)")
+
+
+def normalize_type(raw_type: str) -> tuple[str, str]:
+    key = raw_type.upper().replace("_", "-")
+    if key in MAPPING:
+        return MAPPING[key]
+    return key.lower(), raw_type.replace("_", " ").title()
+
+
+def sanitize_title(title: str) -> str:
+    """Python-Markdown's admonition title regex has no escape for double quotes.
+
+    Replace `"` with `'` so the title cannot break `!!! type "Title"`.
+    """
+    return title.strip().replace('"', "'")
+
+
+def strip_quote_prefix(line: str) -> str:
+    m = QUOTE_RE.match(line)
+    return line[m.end():] if m else line
+
+
+def is_blank(line: str) -> bool:
+    return not line.strip()
+
+
+def is_fence_delimiter(line: str) -> re.Match[str] | None:
+    return FENCE_RE.match(line)
+
+
+def fence_closes(open_match: re.Match[str], line: str) -> bool:
+    m = FENCE_RE.match(line)
+    if not m:
+        return False
+    opening = open_match.group("fence")
+    closing = m.group("fence")
+    if m.group("indent") != open_match.group("indent"):
+        return False
+    if closing[0] != opening[0] or len(closing) < len(opening):
+        return False
+    # Backtick fences cannot have an info string on the closing line.
+    if opening[0] == "`" and line[m.end():].strip():
+        return False
+    return True
+
+
+def parse_alert(
+    lines: list[str], start: int, header: re.Match[str], *, indent_blanks: bool = True
+) -> tuple[str, int]:
+    """Consume one GDM alert starting at `start`; return (markdown, next_index)."""
+    prefix = header.group("indent")  # keep indentation when alert is inside a list
+    mkdocs_type, default_title = normalize_type(header.group("type"))
+    inline_title = sanitize_title(header.group("title"))
+    title = inline_title or default_title
+
+    i = start + 1
+    n = len(lines)
+    body: list[str] = []
+    in_quote = False
+
+    while i < n:
+        line = lines[i]
+
+        if QUOTE_RE.match(line):
+            body.append(strip_quote_prefix(line))
+            in_quote = True
+            i += 1
+            continue
+
+        if is_blank(line):
+            # Keep blank lines (including a bare blank separator between the
+            # header and body) ONLY when more alert content follows; trailing
+            # blank lines belong to the surrounding document.
+            j = i
+            while j < n and is_blank(lines[j]):
+                j += 1
+            if j < n and QUOTE_RE.match(lines[j]) and not HEADER_RE.match(lines[j]):
+                body.append("")
+                i += 1
+                continue
+            break
+
+        # CommonMark lazy continuation: a non-`>` line right after a `>` line,
+        # provided it isn't a new block that cannot be lazily continued.
+        if (
+            in_quote
+            and body
+            and not is_blank(body[-1])
+            and not HEADER_RE.match(line)
+            and not HEADING_RE.match(line)
+            and not is_fence_delimiter(line)
+            and not re.match(r"^(?: {0,3})(?:[-*_] *){3,}$", line)
+        ):
+            body.append(line)
+            i += 1
+            continue
+
+        break
+
+    # Trailing blank lines belong to the outside document, not the admonition.
+    while body and is_blank(body[-1]):
+        body.pop()
+
+    result = f'{prefix}!!! {mkdocs_type} "{title}"'
+    if body:
+        # Handle nested GDM alerts (e.g. `> > [!TIP]`) recursively.
+        converted_body = convert_content("\n".join(body))
+        indented = [
+            "" if (is_blank(line) and not indent_blanks) else prefix + INDENT + line
+            for line in converted_body.split("\n")
+        ]
+        result += "\n" + "\n".join(indented)
+    return result, i
+
+
+def convert_content(content: str, *, indent_blanks: bool = True) -> str:
+    """Convert all GDM alerts in a Markdown string, preserving line spacing."""
+    lines = content.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    out: list[str] = []
+    i = 0
+    n = len(lines)
+
+    while i < n:
+        line = lines[i]
+        fence = is_fence_delimiter(line)
+        if fence:
+            # Copy fenced code blocks verbatim: documentation often contains
+            # literal `> [!NOTE]` examples that must NOT be rewritten.
+            out.append(line)
+            i += 1
+            while i < n:
+                out.append(lines[i])
+                closed = fence_closes(fence, lines[i])
+                i += 1
+                if closed:
+                    break
+            continue
+
+        # An empty `>` line just before a new alert is a GDM separator, not text.
+        if QUOTE_RE.fullmatch(line.rstrip()):
+            j = i + 1
+            while j < n and is_blank(lines[j]):
+                j += 1
+            if j < n and HEADER_RE.match(lines[j]):
+                i += 1
+                continue
+
+        header = HEADER_RE.match(line)
+        if header:
+            block, i = parse_alert(lines, i, header, indent_blanks=indent_blanks)
+            out.append(block)
         else:
-            # Fallback for unknown types
-            mkdocs_type = raw_type.lower().replace("_", "-")
-            default_title = raw_type.title()
+            out.append(line)
+            i += 1
 
-        title = inline_title if inline_title else default_title
+    return "\n".join(out)
 
-        # Delete begining ">"
-        cleaned_body = "\n".join(
-            line[2:] if line.startswith("> ") else line[1:] if line.startswith(">") else line
-            for line in body.splitlines()
-        ).strip()
 
-        # Format it to Material syntax
-        return f'!!! {mkdocs_type} "{title}"\n    ' + cleaned_body.replace("\n", "\n    ") + "\n"
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--docs", type=Path, default=Path("docs"), help="Folder berisi file .md")
+    parser.add_argument("--dry-run", action="store_true", help="Tampilkan diff tanpa menulis file")
+    parser.add_argument("--check", action="store_true", help="Exit 1 bila ada perubahan (untuk CI)")
+    parser.add_argument(
+        "--empty-blank-lines",
+        action="store_true",
+        help="Baris kosong tanpa spasi indentation (default: 4 spasi)",
+    )
+    args = parser.parse_args(argv)
 
-    return pattern.sub(replacer, content)
+    if not args.docs.is_dir():
+        parser.error(f"Folder tidak ditemukan: {args.docs}")
 
-# Procced to all markdown files
-docs_path = Path("docs")
-for md_file in docs_path.rglob("*.md"):
-    original = md_file.read_text(encoding="utf-8")
-    converted = convert_content(original)
-    if converted != original:
-        md_file.write_text(converted, encoding="utf-8")
-        print(f"Converted: {md_file}")
+    indent_blanks = not args.empty_blank_lines
+    changed_files = 0
+    for md_file in sorted(args.docs.rglob("*.md")):
+        original = md_file.read_text(encoding="utf-8")
+        converted = convert_content(original, indent_blanks=indent_blanks)
+        if converted == original:
+            continue
+        changed_files += 1
+        diff = "".join(
+            difflib.unified_diff(
+                original.splitlines(keepends=True),
+                converted.splitlines(keepends=True),
+                fromfile=f"a/{md_file}",
+                tofile=f"b/{md_file}",
+            )
+        )
+        if args.dry_run or args.check:
+            print(diff, end="")
+        else:
+            md_file.write_text(converted, encoding="utf-8")
+            print(f"Converted: {md_file}")
+
+    if args.check and changed_files:
+        print(f"{changed_files} file(s) belum dikonversi", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
