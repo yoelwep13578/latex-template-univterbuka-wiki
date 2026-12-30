@@ -172,6 +172,52 @@ Tes _heading_.
     
     Persyaratan tampil seperti ini
 
+
+
+# Daftar
+
+## Daftar Berurut
+
+1. Baris ini merupakan isi daftar
+
+    1. Baris ini merupakan isi daftar
+
+    2. Baris ini merupakan isi daftar
+
+2. Baris ini merupakan isi daftar
+
+3. Baris ini merupakan isi daftar
+
+    1. Baris ini merupakan isi daftar
+
+        1. Baris ini merupakan isi daftar
+
+            1. Baris ini merupakan isi daftar
+
+                1. Baris ini merupakan isi daftar
+
+4. Baris ini merupakan isi daftar
+
+
+## Daftar Tidak Berurut
+
+- Baris ini merupakan isi daftar
+
+- Baris ini merupakan isi daftar
+
+    - Baris ini merupakan isi daftar
+
+        - Baris ini merupakan isi daftar
+
+            - Baris ini merupakan isi daftar
+
+                - Baris ini merupakan isi daftar
+
+- Baris ini merupakan isi daftar
+
+
+
+
 # Lambang
 
 ## Pemrograman & Makro
