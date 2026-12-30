@@ -27,6 +27,10 @@ body {
   font-style: italic !important;
 }
 
+.md-typeset h5 {
+  text-transform: none;
+}
+
 /* ===== Numbering multilevel (1.  1.1  1.1.1  1.1.1.1) ===== */
 /* Plugin enumerate-headings sudah menambahkan span.enumerate-headings-plugin */
 
