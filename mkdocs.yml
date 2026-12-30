@@ -47,7 +47,7 @@ plugins:
   - enumerate-headings:
       toc_depth: 4
       increment_across_pages: false
-  - gh-admonitions    # Replace > [!NOTE] thing stuff
+  #- gh-admonitions    # Replace > [!NOTE] thing stuff
 
 markdown_extensions:
   - admonition
