@@ -1,7 +1,8 @@
 !!! tip "Tips"
+    
     **Memakai LLM/AI untuk Memandu Anda Berdasarkan Sumber Dokumentasi _Template_**
     
-    <details>
+    <details markdown="1">
     <summary>Buka <i>prompt</i></summary>
     
     Gunakan _prompt_ di bawah ini kepada LLM favorit Anda agar bisa memandu Anda dalam menggunakan _template_ LaTeX ini, jika Anda tidak memiliki banyak waktu untuk membaca semua dokumentasinya.
@@ -326,18 +327,15 @@ Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek
 
 
 
-<h1 align="center">Menyiapkan <i>Template</i> ke <i>LaTeX Editor</i></h1>
-<img src="https://github.com/user-attachments/assets/9ba6ca7f-1098-4057-af44-b9a29e9150be" />
-
-
+# Menyiapkan _Template_ ke _LaTeX Editor_
 
 Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang mudah dijangkau, sekarang Anda siapkan _template_-nya ke _LaTeX editor_ agar bisa digunakan untuk menulis dokumen seperti yang Anda inginkan. Proses penyiapan ini dibagi menjadi dua jenis, yaitu untuk [metode _compile_ lewat layanan _online_](#%EF%B8%8F-metode-online-tanpa-instalasi) dan [metode _compile offline_/mandiri](#%EF%B8%8F-metode-offline-instalasi-mandiri) dengan seperangkat keperluan yang telah Anda instal.
 
 ## Metode _Online_
 
-### _Overleaf_
+### Overleaf
 
-1. Silakan kunjungi https://overleaf.com lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau dengan akun _e-campus_.
+1. Silakan kunjungi [https://overleaf.com](https://overleaf.com) lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau dengan akun _e-campus_.
 
 2. Buatlah proyek baru dengan mengeklik _**New Project**_ ⟶ _**Blank Project**_.
 
@@ -353,22 +351,22 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
     <img src="https://github.com/user-attachments/assets/eb735908-6890-4cf2-bdbf-43cfff8cb8fe" />
     </details>
 
-    > [!NOTE]
-    > Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
+!!! note "Catatan"
+    Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
+
+!!! tip "Tips"
+    Anda bisa mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
     
-    > [!TIP]
-    > Anda bisa mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
-    > 
-    > <details>
-    > <summary>Klik untuk melihat gambar</summary>
-    > <img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
-    > </details>
+    <details>
+    <summary>Klik untuk melihat gambar</summary>
+    <img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
+    </details>
 
 4. Klik _**Recompile**_ untuk melihat hasilnya.
 
-### _TeX Page_
+### TeX Page
 
-1. Kunjungi https://texpage.com lalu _sign in/login_ dengan _e-mail_, akun Google, akun Facebook, atau dengan akun VK.
+1. Kunjungi [https://texpage.com](https://texpage.com) lalu _sign in/login_ dengan _e-mail_, akun Google, akun Facebook, atau dengan akun VK.
 
 2. Buat proyek baru dengan mengeklik tombol **+ _New_** di pojok kiri atas ⟶ _**Blank Project**_ ⟶ berikan nama proyeknya sesuai keinginan Anda. 
 
@@ -386,15 +384,16 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
     <img src="https://github.com/user-attachments/assets/d61776ba-406e-42e8-bbfb-3bee55a120f9" />
     </details>
 
-    > [!NOTE]
-    > Pada _file_ `main.tex` akan ada keterangan _This file already exist!_ Jika ini terjadi, cukup klik tombol _**Overwrite**_ (timpa _file_)
+!!! note "Catatan"
+    Pada _file_ `main.tex` akan ada keterangan _This file already exist!_ Jika ini terjadi, cukup klik tombol _**Overwrite**_ (timpa _file_)
 
-    > [!TIP]
-    > Anda dapat mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
-    > <details>
-    > <summary>Klik untuk melihat gambar</summary>
-    > <img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
-    > </details>
+!!! tip "Tips"
+    Anda dapat mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+    
+    <details>
+    <summary>Klik untuk melihat gambar</summary>
+    <img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
+    </details>
 
 5. _Compile_ dokumennya dengan mengeklik tombol _**Compile**_.
 
@@ -430,12 +429,13 @@ TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ ber
     ```
 
 3. _Compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik tombol <img height="16pt" alt="2 segitiga kanan hijau" src="https://github.com/user-attachments/assets/2adb6680-8698-4660-9537-e3cbc719991a" />.
+
 !!! note "Catatan"
     Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan mengeklik _**simbol kertas**_ (di sebelah kanan dari simbol kotak merah).
 
 <img src="https://github.com/user-attachments/assets/8016f641-3298-4ca1-9375-999d826415aa" />
 
-### _TeX Maker_
+### TeX Maker
 
 TeX Maker perlu disetel terlebih dahulu agar:
 
@@ -459,25 +459,25 @@ Untuk menyetelnya, bukalah TeX Maker dan ikuti beberapa langkah berikut:
 
     - Cara 1: Salin dan _paste_ perintah di bawah ini.
     
-    > Jika mau memakai `pdflatex`
-    >
-    > ```
-    > pdflatex -interaction=nonstopmode %.tex|bibtex %.aux|pdflatex -interaction=nonstopmode %.tex|pdflatex -interaction=nonstopmode %.tex
-    > ```
+        > Jika mau memakai `pdflatex`
+        >
+        > ```
+        > pdflatex -interaction=nonstopmode %.tex|bibtex %.aux|pdflatex -interaction=nonstopmode %.tex|pdflatex -interaction=nonstopmode %.tex
+        > ```
 
-    > Jika mau memakai `lualatex`
-    > 
-    > ```
-    > lualatex -interaction=nonstopmode %.tex|bibtex %.aux|lualatex -interaction=nonstopmode %.tex|lualatex -interaction=nonstopmode %.tex
-    > ```
-     
-    <img width="600" src="https://github.com/user-attachments/assets/1530c14e-9329-4a89-9465-af71d8439fa5" />
+        > Jika mau memakai `lualatex`
+        > 
+        > ```
+        > lualatex -interaction=nonstopmode %.tex|bibtex %.aux|lualatex -interaction=nonstopmode %.tex|lualatex -interaction=nonstopmode %.tex
+        > ```
+
+        <img width="600" src="https://github.com/user-attachments/assets/1530c14e-9329-4a89-9465-af71d8439fa5" />
 
     - Cara 2: Klik tombol _**Wizard**_ pada pilihan _User_, lalu tambahkan prosesnya satu-satu, mulai dari PDFLaTeX, BibTeX, PDFLaTeX, PDFLaTeX, dan PDF Viewer. Jika ingin memakai LuaLaTeX, prosesnya bisa dibuat menjadi LuaLaTeX, BibTeX, LuaLaTeX, LuaLaTeX, dan PDF Viewer
 
-    <img width="520" src="https://github.com/user-attachments/assets/39818c16-e623-435f-b21d-b621a2049bb7" />
+        <img width="520" src="https://github.com/user-attachments/assets/39818c16-e623-435f-b21d-b621a2049bb7" />
 
-    Setelahnya, klik **OK**
+        Setelahnya, klik **OK**
 
 5. Penyetelan selesai, silakan klik **OK** untuk menyimpan setelannya.
 
