@@ -14,6 +14,14 @@ body {
   font-feature-settings: "tnum" 1;
 }
 
+/* Code font ligatures */
+.md-typeset code,
+.md-typeset kbd,
+.md-typeset pre {
+  font-variant-ligatures: normal;
+  font-feature-settings: "liga" 1, "calt" 1;
+}
+
 /* ===== APA-like heading font style ===== */
 .md-typeset h1,
 .md-typeset h2,
