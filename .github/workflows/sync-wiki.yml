@@ -44,6 +44,10 @@ jobs:
 
           rm -rf temp-wiki /tmp/preserve
 
+      - name: Convert GitHub Alerts to Material Admonitions
+        run: |
+          python3 scripts/align-style-gdm-to-mkdocs.py
+
       - name: Commit if changed
         run: |
           git add docs/
