@@ -38,8 +38,8 @@ Melalui penggunaan _template_ ini, diharapkan tercipta sebuah lingkungan akademi
 
 3. **Menuju Status Resmi**: Meskipun proyek ini bersifat independen, terdapat harapan besar agar format dan standar yang ditawarkan dapat diakui atau diadopsi sebagai standar resmi oleh Universitas Terbuka maupun instansi pendidikan terkait di masa mendatang.
 
-> [!NOTE]
-> _Template_ ini bersifat terbuka (_open source_). Masukan dan kontribusi dari rekan-rekan mahasiswa maupun pengajar sangat diharapkan guna penyempurnaan fitur agar lebih relevan dengan kebutuhan dan standar yang berlaku.
+!!! note "Catatan"
+    _Template_ ini bersifat terbuka (_open source_). Masukan dan kontribusi dari rekan-rekan mahasiswa maupun pengajar sangat diharapkan guna penyempurnaan fitur agar lebih relevan dengan kebutuhan dan standar yang berlaku.
 
 
 

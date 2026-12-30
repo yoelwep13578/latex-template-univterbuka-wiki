@@ -1,44 +1,42 @@
-> [!TIP]
-> **Memakai LLM/AI untuk Memandu Anda Berdasarkan Sumber Dokumentasi _Template_**
-> 
-> <details>
-> <summary>Buka <i>prompt</i></summary>
-> 
-> Gunakan _prompt_ di bawah ini kepada LLM favorit Anda agar bisa memandu Anda dalam menggunakan _template_ LaTeX ini, jika Anda tidak memiliki banyak waktu untuk membaca semua dokumentasinya.
-> 
-> Pastikan LLM yang Anda pakai dapat menjelajah _link_ dan isi _website_.
-> 
-> ```markdown
-> Anda adalah asisten yang ahli untuk menjelaskan dasar-dasar LaTeX dan salah satu proyek template LaTeX. Gunakan sumber dokumentasi berikut untuk menjawab pertanyaan user:
-> 
-> https://raw.githubusercontent.com/yoelwep13578/Latex-Template-UnivTerbuka/main/README.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Home.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Getting-Started.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Pengenalan-LaTeX.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Panduan-Pemakaian-Template-(Versi-2).md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Penyetelan-Dasar-Template.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Karakter,-Format-Teks,-dan-Paragraf.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Lingkungan-Matematika.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Gambar-&-Tabel.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Kode-Program,-Baris-Perintah,-dan-Istilah-Teknis-Sistem.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Daftar-Pustaka-&-Referensi-Silang.md
-> https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Warna‐Warna-di-LaTeX.md
-> 
-> Rule:
-> 
-> 1. Jawab menggunakan bahasa yang sama seperti yang disampaikan user.
-> 2. Jawab pertanyaan dengan mengacu pada informasi yang ditemukan di link dokumentasi tersebut.
-> 3. Selalu sertakan link untuk menuju dokumentasi yang relevan sehingga user dapat memeriksa detailnya untuk dibaca lebih lanjut.
-> 4. Jika jawabannya tidak ada di dokumentasi, sampaikan secara langsung dan jangan menebak-nebak (analisis diperbolehkan).
-> 5. Sebagai penanganan pada poin 4, jika ada bagian tertentu ada kesalahan (misalnya link di dalam yang rusak, typo, dll.) atau sebetulnya ada yang lebih baru daripada yang disediakan di dokumentasi (misal perbedaan perintah, format, atau kode di versi tertentu), sampaikan dengan keterangan dan tempatkan di posisi yang dekat dengan pembahasan yang berkenaan dengan bagian tertinggal tersebut.
-> 6. Sebagai penanganan pada poin 4, tidak ada larangan untuk memakai sumber tambahan selama relevan seperti yang user inginkan, yang tidak dimiliki di dokumentasi.
-> 7. Buat penjelasannya disampaikan dengan jelas dan sediakan kode atau contoh konfigurasi yang dapat di-copy-paste jika ada.
-> 8. Sederhanakan istilah atau jargon yang ada dalam dokumentasi, kecuali jika user mahir atau meminta mempertahankan istilah tersebut.
-> 
-> Saya siap. Tunggu pertanyaan saya.
-> ```
->
-> </details>
+!!! tip "> **Memakai LLM/AI untuk Memandu Anda Berdasarkan Sumber Dokumentasi _Template_**"
+    <details>
+    <summary>Buka <i>prompt</i></summary>
+    
+    Gunakan _prompt_ di bawah ini kepada LLM favorit Anda agar bisa memandu Anda dalam menggunakan _template_ LaTeX ini, jika Anda tidak memiliki banyak waktu untuk membaca semua dokumentasinya.
+    
+    Pastikan LLM yang Anda pakai dapat menjelajah _link_ dan isi _website_.
+    
+    ```markdown
+    Anda adalah asisten yang ahli untuk menjelaskan dasar-dasar LaTeX dan salah satu proyek template LaTeX. Gunakan sumber dokumentasi berikut untuk menjawab pertanyaan user:
+    
+    https://raw.githubusercontent.com/yoelwep13578/Latex-Template-UnivTerbuka/main/README.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Home.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Getting-Started.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Pengenalan-LaTeX.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Panduan-Pemakaian-Template-(Versi-2).md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Penyetelan-Dasar-Template.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Karakter,-Format-Teks,-dan-Paragraf.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Lingkungan-Matematika.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Gambar-&-Tabel.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Kode-Program,-Baris-Perintah,-dan-Istilah-Teknis-Sistem.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Daftar-Pustaka-&-Referensi-Silang.md
+    https://raw.githubusercontent.com/wiki/yoelwep13578/Latex-Template-UnivTerbuka/Warna‐Warna-di-LaTeX.md
+    
+    Rule:
+    
+    1. Jawab menggunakan bahasa yang sama seperti yang disampaikan user.
+    2. Jawab pertanyaan dengan mengacu pada informasi yang ditemukan di link dokumentasi tersebut.
+    3. Selalu sertakan link untuk menuju dokumentasi yang relevan sehingga user dapat memeriksa detailnya untuk dibaca lebih lanjut.
+    4. Jika jawabannya tidak ada di dokumentasi, sampaikan secara langsung dan jangan menebak-nebak (analisis diperbolehkan).
+    5. Sebagai penanganan pada poin 4, jika ada bagian tertentu ada kesalahan (misalnya link di dalam yang rusak, typo, dll.) atau sebetulnya ada yang lebih baru daripada yang disediakan di dokumentasi (misal perbedaan perintah, format, atau kode di versi tertentu), sampaikan dengan keterangan dan tempatkan di posisi yang dekat dengan pembahasan yang berkenaan dengan bagian tertinggal tersebut.
+    6. Sebagai penanganan pada poin 4, tidak ada larangan untuk memakai sumber tambahan selama relevan seperti yang user inginkan, yang tidak dimiliki di dokumentasi.
+    7. Buat penjelasannya disampaikan dengan jelas dan sediakan kode atau contoh konfigurasi yang dapat di-copy-paste jika ada.
+    8. Sederhanakan istilah atau jargon yang ada dalam dokumentasi, kecuali jika user mahir atau meminta mempertahankan istilah tersebut.
+    
+    Saya siap. Tunggu pertanyaan saya.
+    ```
+    
+    </details>
 
 
 
@@ -61,8 +59,8 @@ Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpan
 
 Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur kolaborasi _real-time_ untuk merevisi maupun menyaksikan perubahan dokumennya secara bersamaan.
 
-> [!NOTE]
-> Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) 10 detik. Dokumen yang terlalu besar atau kompleks berpotensi gagal diproses akibat pembatasan ini.
+!!! note "Catatan"
+    Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) 10 detik. Dokumen yang terlalu besar atau kompleks berpotensi gagal diproses akibat pembatasan ini.
 
 ### _[TeX Page](https://texpage.com)_
 
@@ -89,14 +87,12 @@ Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, baha
 
 Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, yang berarti Anda perlu menginstal _package_ LaTeX lain yang diperlukan. Instalasinya sangat mudah. Silakan klik tulisan MikTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
-> [!TIP]
-> MikTeX juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
-> 
-> **Windows** `winget`
-> 
-> ```
-> winget install MiKTeX.MiKTeX
-> ```
+!!! tip "> MikTeX juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:"
+    **Windows** `winget`
+    
+    ```
+    winget install MiKTeX.MiKTeX
+    ```
 
 Setelah instalasi MikTeX selesai, silakan aktifkan fitur instalasi otomatis dengan cara berikut:
 
@@ -113,26 +109,24 @@ Setelah setelan ini aktif, MikTeX akan langsung men-_download_ paket yang diperl
 
 Distribusi TeXLive memiliki versi yang beragam, dimulai dari versi dasar (_base_) hingga versi _full_. Instalasinya sangat mudah. Silakan klik tulisan TeXLive di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
-> [!TIP]
-> TeXLive juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
-> 
-> **Debian** dan turunannya
-> 
-> ```
-> sudo apt install texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-lang-other
-> ```
->
-> **Fedora**
-> 
-> ```
-> sudo dnf install texlive-scheme-medium
-> ```
->
-> **Arch** dan turunannya
-> 
-> ```
-> sudo pacman -S texlive-most texlive-latex-extra
-> ```
+!!! tip "> TeXLive juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:"
+    **Debian** dan turunannya
+    
+    ```
+    sudo apt install texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-lang-other
+    ```
+    
+    **Fedora**
+    
+    ```
+    sudo dnf install texlive-scheme-medium
+    ```
+    
+    **Arch** dan turunannya
+    
+    ```
+    sudo pacman -S texlive-most texlive-latex-extra
+    ```
 
 #### [MacTeX](https://www.tug.org/mactex/mactex-download.html)
 ![Mac Recommended](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&label=Direkomendasikan%20untuk&color=333333)
@@ -157,28 +151,26 @@ TeXstudio dikenal sebagai editor LaTeX yang kaya fitur dan paling ramah bagi pem
 <p align="center"><a href="https://www.texstudio.org/#download" target="_blank"><img alt="Download TeX Studio" src="https://img.shields.io/badge/Download%20TeX%20Studio-s?style=for-the-badge&color=%23330088" /></a>
 </p>
 
-> [!TIP]
-> Anda juga dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
-> 
-> **Windows**
-> ```
-> winget install -e --id TeXstudio.TeXstudio
-> ```
->
-> **Debian** dan turunannya
-> ```
-> sudo apt install texstudio
-> ```
->
-> **Fedora**
-> ```
-> sudo dnf install texstudio
-> ```
-> 
-> **Arch** dan turunannya
-> ```
-> sudo pacman -Sy texstudio
-> ```
+!!! tip "> Anda juga dapat menginstalnya melalui terminal dengan menjalankan perintah berikut."
+    **Windows**
+    ```
+    winget install -e --id TeXstudio.TeXstudio
+    ```
+    
+    **Debian** dan turunannya
+    ```
+    sudo apt install texstudio
+    ```
+    
+    **Fedora**
+    ```
+    sudo dnf install texstudio
+    ```
+    
+    **Arch** dan turunannya
+    ```
+    sudo pacman -Sy texstudio
+    ```
 
 
 #### [TeX Maker](https://www.xm1math.net/texmaker/download.html)
@@ -195,28 +187,26 @@ Editor legendaris yang menjadi basis pengembangan awal TeXstudio. Memiliki tampi
 <p align="center"><a href="https://www.xm1math.net/texmaker/download.html" target="_blank"><img alt="Download TeX Maker" src="https://img.shields.io/badge/Download%20TeX%20Maker-s?style=for-the-badge&color=%23333333" /></a>
 </p>
 
-> [!TIP]
-> Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
-> 
-> **Windows**
-> ```
-> winget install -e --id Texmaker.Texmaker
-> ```
->
-> **Debian** dan turunannya
-> ```
-> sudo apt install texmaker
-> ```
->
-> **Fedora**
-> ```
-> sudo dnf install texmaker
-> ```
-> 
-> **Arch** dan turunannya
-> ```
-> sudo pacman -Sy texmaker
-> ```
+!!! tip "> Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut."
+    **Windows**
+    ```
+    winget install -e --id Texmaker.Texmaker
+    ```
+    
+    **Debian** dan turunannya
+    ```
+    sudo apt install texmaker
+    ```
+    
+    **Fedora**
+    ```
+    sudo dnf install texmaker
+    ```
+    
+    **Arch** dan turunannya
+    ```
+    sudo pacman -Sy texmaker
+    ```
 
 #### [VS Code/yang Serupa + _Extension_ LaTeX Workshop](https://code.visualstudio.com/download)
 ![Windows](https://img.shields.io/badge/Windows-k?style=flat-square&logo=windows&color=blue)
@@ -232,34 +222,32 @@ VS Code (Visual Studio Code) umumnya dipakai oleh kalangan _coder_, _programmer_
 <p align="center"><a href="https://code.visualstudio.com/download" target="_blank"><img alt="Download VS Code" src="https://img.shields.io/badge/Download%20Visual%20Studio%20Code-s?style=for-the-badge&color=blue" /></a>
 </p>
 
-> [!TIP]
-> Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
-> 
-> **Windows**
-> ```
-> winget install Microsoft.VisualStudioCode
-> ```
->
-> **Basis Linux** via `flatpak`
-> ```
-> flatpak install flathub com.visualstudio.code
-> ```
-> 
-> **Arch** dan turunannya --- Tersedia VS Code edisi OSS dan edisi Microsoft
-> ```bash
-> # Code OSS
-> sudo pacman -Sy code
-> ```
->
-> ```bash
-> # VS Code by Microsoft
-> yay -Sy visual-studio-code-bin
-> ```
+!!! tip "> Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut."
+    **Windows**
+    ```
+    winget install Microsoft.VisualStudioCode
+    ```
+    
+    **Basis Linux** via `flatpak`
+    ```
+    flatpak install flathub com.visualstudio.code
+    ```
+    
+    **Arch** dan turunannya --- Tersedia VS Code edisi OSS dan edisi Microsoft
+    ```bash
+    # Code OSS
+    sudo pacman -Sy code
+    ```
+    
+    ```bash
+    # VS Code by Microsoft
+    yay -Sy visual-studio-code-bin
+    ```
 
 Setelah VS Code terinstal, silakan pasang _extension_ LaTeX Workspace.
 
-> [!NOTE]
-> VS Code dan sejenisnya merupakan _editor_ berbasis _web_ serta menjalankan _Language Server Protocol_ sebagai penunjang _auto-complete_-nya. Memakai VS Code untuk menulis dokumen LaTeX mungkin terasa _overkill_ karena alat ini memiliki banyak fitur (di luar kebutuhan LaTeX) dan memerlukan _resource_ komputer yang agak besar.
+!!! note "Catatan"
+    VS Code dan sejenisnya merupakan _editor_ berbasis _web_ serta menjalankan _Language Server Protocol_ sebagai penunjang _auto-complete_-nya. Memakai VS Code untuk menulis dokumen LaTeX mungkin terasa _overkill_ karena alat ini memiliki banyak fitur (di luar kebutuhan LaTeX) dan memerlukan _resource_ komputer yang agak besar.
 
 
 
@@ -304,11 +292,10 @@ Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek
 [![Clone Main sebagai Zip](https://img.shields.io/badge/Main-Clone_sebagai_Zip-303030?style=for-the-badge&logoColor=white&logo=git)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/archive/refs/heads/main.zip)
 [![Download dari Release](https://img.shields.io/github/v/tag/yoelwep13578/Latex-Template-UnivTerbuka?style=for-the-badge&logo=github&label=Download%20dari%20Release&color=EF2D5E)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest)
 
-> [!TIP]
-> _Source template_ ini juga dapat di-_clone_ dengan menggunakan perintah Git.
-> ```bash
-> git clone https://github.com/yoelwep13578/Latex-Template-UnivTerbuka.git ~/Downloads/Latex-Template-UnivTerbuka
-> ```
+!!! tip "> _Source template_ ini juga dapat di-_clone_ dengan menggunakan perintah Git."
+    ```bash
+    git clone https://github.com/yoelwep13578/Latex-Template-UnivTerbuka.git ~/Downloads/Latex-Template-UnivTerbuka
+    ```
 
 ### _Dari Release_
 
@@ -353,16 +340,14 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
    <img src="https://github.com/user-attachments/assets/eb735908-6890-4cf2-bdbf-43cfff8cb8fe" />
    </details>
 
-> [!NOTE]
-> Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
+!!! note "Catatan"
+    Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
 
-> [!TIP]
-> Anda bisa mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
-> 
-> <details>
-> <summary>Klik untuk melihat gambar</summary>
-> <img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
-> </details>
+!!! tip "> Anda bisa mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`."
+    <details>
+    <summary>Klik untuk melihat gambar</summary>
+    <img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
+    </details>
 
 4. Klik _**Recompile**_ untuk melihat hasilnya.
 
@@ -386,15 +371,14 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
    <img src="https://github.com/user-attachments/assets/d61776ba-406e-42e8-bbfb-3bee55a120f9" />
    </details>
 
-> [!NOTE]
-> Pada _file_ `main.tex` akan ada keterangan _This file already exist!_ Jika ini terjadi, cukup klik tombol _**Overwrite**_ (timpa _file_)
+!!! note "Catatan"
+    Pada _file_ `main.tex` akan ada keterangan _This file already exist!_ Jika ini terjadi, cukup klik tombol _**Overwrite**_ (timpa _file_)
 
-> [!TIP]
-> Anda dapat mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
-> <details>
-> <summary>Klik untuk melihat gambar</summary>
-> <img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
-> </details>
+!!! tip "> Anda dapat mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`."
+    <details>
+    <summary>Klik untuk melihat gambar</summary>
+    <img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
+    </details>
 
 5. _Compile_ dokumennya dengan mengeklik tombol _**Compile**_.
 
@@ -406,8 +390,8 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 
 ## Metode _Offiline_
 
-> [!IMPORTANT]
-> Pastikan Anda telah menginstal [distribusi LaTeX](#distribusi-latex). Dokumen LaTeX tidak dapat di-_compile_ tanpa distribusi LaTeX.
+!!! important "Penting"
+    Pastikan Anda telah menginstal [distribusi LaTeX](#distribusi-latex). Dokumen LaTeX tidak dapat di-_compile_ tanpa distribusi LaTeX.
 
 ### _TeX Studio_
 
@@ -422,16 +406,14 @@ TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ ber
    <img src="https://github.com/user-attachments/assets/429a91e5-550e-47a4-8214-f99f01e9b5b8" />
    </details>
 
-> [!TIP]
-> Anda juga dapat mengganti mesin kompilasinya menjadi `lualatex` dengan menulis _comment_ ini di bagian paling atas dalam _file_ `main.tex`
->
-> ```latex
-> % !TeX program = lualatex
-> ```
+!!! tip "> Anda juga dapat mengganti mesin kompilasinya menjadi `lualatex` dengan menulis _comment_ ini di bagian paling atas dalam _file_ `main.tex`"
+    ```latex
+    % !TeX program = lualatex
+    ```
 
 3. _Compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik tombol <img height="16pt" alt="2 segitiga kanan hijau" src="https://github.com/user-attachments/assets/2adb6680-8698-4660-9537-e3cbc719991a" />.
-> [!NOTE]
-> Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan mengeklik _**simbol kertas**_ (di sebelah kanan dari simbol kotak merah).
+!!! note "Catatan"
+    Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan mengeklik _**simbol kertas**_ (di sebelah kanan dari simbol kotak merah).
 
 <img src="https://github.com/user-attachments/assets/8016f641-3298-4ca1-9375-999d826415aa" />
 
@@ -480,11 +462,10 @@ Bukalah _folder template_ yang Anda miliki, lalu pilih _file_ `main.tex` (atau _
 
 Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F1` di _keyboard_ atau mengeklik _**Tools**_ ⟶ _**Quick Build**_. 
 
-> [!NOTE]
-> Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan salah satu cara ini.
-> - Menekan `F7` di _keyboard_ (_View PDF_)
-> - Di bagian _menubar_, klik **_Tools_** ⟶ _**View PDF**_.
-> - Di bagian _toolbar_ atas, klik ▶ di dekat tulisan _View PDF_.
+!!! note "> Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan salah satu cara ini."
+    - Menekan `F7` di _keyboard_ (_View PDF_)
+    - Di bagian _menubar_, klik **_Tools_** ⟶ _**View PDF**_.
+    - Di bagian _toolbar_ atas, klik ▶ di dekat tulisan _View PDF_.
 
 <img alt="image" src="https://github.com/user-attachments/assets/b8cf30de-2205-4657-919c-17d3cde79d0f" />
 

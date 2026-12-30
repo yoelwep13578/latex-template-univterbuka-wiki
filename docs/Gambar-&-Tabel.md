@@ -210,38 +210,36 @@ Lihatlah \autoref{fig:rel-kereta}.
 <img width="70%" src="https://github.com/user-attachments/assets/83b86761-c483-44f4-9867-0e114a34a464" />
 </p>
 
-> [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber gambar harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia gambar di dalam daftar pustaka, kemudian referensikan silang di dalam `\figuresource` dengan perintah:
-> 
-> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
-> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
-> 
-> **Contoh di `reference.bib`: Sumber Gambar dari Lembaga Transportasi Negara**
-> ```tex
-> @online{US-departement-transportation,
->     author = {{U.S. Departement of Transportation}},
->     title = {Track},
->     url = {https://railroads.dot.gov/railroad-safety/divisions/track/track}
-> }
-> ```
-> 
-> **Contoh di Isian Dokumen**
-> ```tex
-> Lihatlah \autoref{fig:rel-kereta}.
-> 
-> \begin{figure}[H]
->     \centering
->     \includegraphics[width=.7\linewidth]{image/Rail Track.jpeg}
->     \caption{Rel Kereta Api}
->     \label{fig:rel-kereta}
->     \figuresource{\citeauthor{US-departement-transportation}}
-> \end{figure}
-> ```
-> 
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/f7b92291-33e3-4bbf-b664-7e7fc2fb6e90" />
-> </p>
+!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber gambar harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia gambar di dalam daftar pustaka, kemudian referensikan silang di dalam `\figuresource` dengan perintah:"
+    - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+    - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+    - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+    
+    **Contoh di `reference.bib`: Sumber Gambar dari Lembaga Transportasi Negara**
+    ```tex
+    @online{US-departement-transportation,
+        author = {{U.S. Departement of Transportation}},
+        title = {Track},
+        url = {https://railroads.dot.gov/railroad-safety/divisions/track/track}
+    }
+    ```
+    
+    **Contoh di Isian Dokumen**
+    ```tex
+    Lihatlah \autoref{fig:rel-kereta}.
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=.7\linewidth]{image/Rail Track.jpeg}
+        \caption{Rel Kereta Api}
+        \label{fig:rel-kereta}
+        \figuresource{\citeauthor{US-departement-transportation}}
+    \end{figure}
+    ```
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/f7b92291-33e3-4bbf-b664-7e7fc2fb6e90" />
+    </p>
 
 
 
@@ -279,8 +277,8 @@ Pembuatan tabel di _LaTeX_ umumnya menggunakan format seperti ini.
 
 Format di atas mungkin terlihat sulit bagi Anda yang baru memulai menulis dokumen LaTeX. Anda dapat menggunakan alat bantu [TablesGenerator](https://www.tablesgenerator.com/) untuk memudahkan proses pembuatan tabelnya.
 
-> [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, jangan pernah mengubah/mengonversi tabel menjadi bentuk gambar!
+!!! caution "Waspada"
+    Dalam aturan penulisan karya tulis ilmiah, jangan pernah mengubah/mengonversi tabel menjadi bentuk gambar!
 
 
 ## Tabel Konvensional `tabular`
@@ -648,52 +646,50 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/fade5252-57bc-43da-8533-eb8b42de051b" />
 </p>
 
-> [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
-> 
-> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
-> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
-> 
-> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
-> ```tex
-> @online{BPS-2025:jumlah-jemaah-24,
->     author = {{Badan Pusat Statistik Indonesia}},
->     year = 2025,
->     month = {Januari},
->     day = 14,
->     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
->     urldate = {Juli 31, 2025},
->     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
-> } 
-> ```
-> 
-> **Contoh di Isian Dokumen**
-> ```tex
-> Lihatlah \autoref{table:BPS-jemaah-haji}.
-> 
-> \begin{table}[H]
->     \centering
->     \caption{Jemaah Haji Berdasarkan Provinsi}
->     \label{table:BPS-jemaah-haji}
->     \begin{tabular}{c l r}
->         \hline
->         No. & Provinsi & Jemaah Haji \\
->         \hline
->         1 & Jawa Barat & 39753 \\
->         2 & Jawa Timur & 36980 \\
->         3 & Jawa Tengah & 31757 \\
->         4 & Banten & 10244 \\
->         5 & Sumatera Utara & 8516 \\
->         \hline
->     \end{tabular}
->     \tablesource{\citeA{BPS-2025:jumlah-jemaah-24}}
-> \end{table}
-> ```
-> 
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/ce9e5e4c-830f-49d5-a560-c6b1f7469830" />
-> </p>
+!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+    - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+    - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+    - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+    
+    **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+    ```tex
+    @online{BPS-2025:jumlah-jemaah-24,
+        author = {{Badan Pusat Statistik Indonesia}},
+        year = 2025,
+        month = {Januari},
+        day = 14,
+        title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+        urldate = {Juli 31, 2025},
+        url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+    } 
+    ```
+    
+    **Contoh di Isian Dokumen**
+    ```tex
+    Lihatlah \autoref{table:BPS-jemaah-haji}.
+    
+    \begin{table}[H]
+        \centering
+        \caption{Jemaah Haji Berdasarkan Provinsi}
+        \label{table:BPS-jemaah-haji}
+        \begin{tabular}{c l r}
+            \hline
+            No. & Provinsi & Jemaah Haji \\
+            \hline
+            1 & Jawa Barat & 39753 \\
+            2 & Jawa Timur & 36980 \\
+            3 & Jawa Tengah & 31757 \\
+            4 & Banten & 10244 \\
+            5 & Sumatera Utara & 8516 \\
+            \hline
+        \end{tabular}
+        \tablesource{\citeA{BPS-2025:jumlah-jemaah-24}}
+    \end{table}
+    ```
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/ce9e5e4c-830f-49d5-a560-c6b1f7469830" />
+    </p>
 
 
 ## Tabel Tabularray ![tabularray](https://img.shields.io/badge/tabularray-package?style=flat-square&logo=hackthebox&logoColor=black&color=gold)
@@ -1070,49 +1066,47 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/8a25d0cf-bbe5-44a5-8bc2-5dcc8205a399" />
 </p>
 
-> [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
-> 
-> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
-> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
-> 
-> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
-> ```tex
-> @online{BPS-2025:jumlah-jemaah-24,
->     author = {{Badan Pusat Statistik Indonesia}},
->     year = 2025,
->     month = {Januari},
->     day = 14,
->     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
->     urldate = {Juli 31, 2025},
->     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
-> } 
-> ```
-> 
-> **Contoh di Isian Dokumen**
-> ```tex
-> Lihatlah \autoref{table:BPS-jemaah-haji}.
-> 
-> \begin{table}[H]
->     \centering
->     \caption{Jemaah Haji Berdasarkan Provinsi}
->     \label{table:BPS-jemaah-haji}
->     \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
->         No. & Provinsi & Jemaah Haji \\
->         1 & Jawa Barat & 39753 \\
->         2 & Jawa Timur & 36980 \\
->         3 & Jawa Tengah & 31757 \\
->         4 & Banten & 10244 \\
->         5 & Sumatera Utara & 8516 \\
->     \end{tblr}
->     \tablesource{\citeNP{BPS-2025:jumlah-jemaah-24}}
-> \end{table}
-> ```
-> 
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/363f0dbe-b4b4-4bc7-87d2-9b7c89569b68" />
-> </p>
+!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+    - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+    - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+    - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+    
+    **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+    ```tex
+    @online{BPS-2025:jumlah-jemaah-24,
+        author = {{Badan Pusat Statistik Indonesia}},
+        year = 2025,
+        month = {Januari},
+        day = 14,
+        title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+        urldate = {Juli 31, 2025},
+        url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+    } 
+    ```
+    
+    **Contoh di Isian Dokumen**
+    ```tex
+    Lihatlah \autoref{table:BPS-jemaah-haji}.
+    
+    \begin{table}[H]
+        \centering
+        \caption{Jemaah Haji Berdasarkan Provinsi}
+        \label{table:BPS-jemaah-haji}
+        \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
+            No. & Provinsi & Jemaah Haji \\
+            1 & Jawa Barat & 39753 \\
+            2 & Jawa Timur & 36980 \\
+            3 & Jawa Tengah & 31757 \\
+            4 & Banten & 10244 \\
+            5 & Sumatera Utara & 8516 \\
+        \end{tblr}
+        \tablesource{\citeNP{BPS-2025:jumlah-jemaah-24}}
+    \end{table}
+    ```
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/363f0dbe-b4b4-4bc7-87d2-9b7c89569b68" />
+    </p>
 
 
 ### Tabel Standar `talltblr`
@@ -1324,55 +1318,53 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/2896bc60-a2a5-45aa-9fdb-d667dbe0ecca" />
 </p>
 
-> [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
-> 
-> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
-> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
-> 
-> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
-> ```tex
-> @online{BPS-2025:jumlah-jemaah-24,
->     author = {{Badan Pusat Statistik Indonesia}},
->     year = 2025,
->     month = {Januari},
->     day = 14,
->     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
->     urldate = {Juli 31, 2025},
->     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
-> } 
-> ```
-> 
-> **Contoh di Isian Dokumen**
-> ```tex
-> Lihatlah \autoref{table:BPS-jemaah-haji}.
-> 
-> \begin{table}[H]
->     \centering
->     \begin{talltblr}[
->         caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
->         label={table:BPS-jemaah-haji},
->         remark{Sumber}={\citeNP{BPS-2025:jumlah-jemaah-24}}
->     ]{colspec={c l l}, hline{1-2,Z}={solid}}
->         No. & Provinsi & Jemaah Haji \\
->         1 & Aceh & 4593 \\
->         2 & Bali & 725 \\
->         3 & Banten & 10244 \\
->         4 & Bengkulu & 1685 \\
->         5 & DI Yogyakarta & 3306 \\
->         6 & DKI Jakarta & 7885 \\
->         7 & Gorontalo & 999 \\
->         8 & Jambi & 3051 \\
->         9 & Jawa Barat & 39753 \\
->         10 & Jawa Tengah & 31757 \\
->     \end{talltblr}
-> \end{table}
-> ```
-> 
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/45773a62-2a31-4407-a5e2-22aa7059d150" />
-> </p>
+!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+    - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+    - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+    - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+    
+    **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+    ```tex
+    @online{BPS-2025:jumlah-jemaah-24,
+        author = {{Badan Pusat Statistik Indonesia}},
+        year = 2025,
+        month = {Januari},
+        day = 14,
+        title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+        urldate = {Juli 31, 2025},
+        url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+    } 
+    ```
+    
+    **Contoh di Isian Dokumen**
+    ```tex
+    Lihatlah \autoref{table:BPS-jemaah-haji}.
+    
+    \begin{table}[H]
+        \centering
+        \begin{talltblr}[
+            caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+            label={table:BPS-jemaah-haji},
+            remark{Sumber}={\citeNP{BPS-2025:jumlah-jemaah-24}}
+        ]{colspec={c l l}, hline{1-2,Z}={solid}}
+            No. & Provinsi & Jemaah Haji \\
+            1 & Aceh & 4593 \\
+            2 & Bali & 725 \\
+            3 & Banten & 10244 \\
+            4 & Bengkulu & 1685 \\
+            5 & DI Yogyakarta & 3306 \\
+            6 & DKI Jakarta & 7885 \\
+            7 & Gorontalo & 999 \\
+            8 & Jambi & 3051 \\
+            9 & Jawa Barat & 39753 \\
+            10 & Jawa Tengah & 31757 \\
+        \end{talltblr}
+    \end{table}
+    ```
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/45773a62-2a31-4407-a5e2-22aa7059d150" />
+    </p>
 
 ### Tabel Panjang `longtblr`
 
@@ -1569,75 +1561,73 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/1bc31096-e196-4557-9d6d-14c26acf97f5" />
 </p>
 
-> [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
-> 
-> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
-> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
-> 
-> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
-> ```tex
-> @online{BPS-2025:jumlah-jemaah-24,
->     author = {{Badan Pusat Statistik Indonesia}},
->     year = 2025,
->     month = {Januari},
->     day = 14,
->     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
->     urldate = {Juli 31, 2025},
->     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
-> } 
-> ```
-> 
-> **Contoh di Isian Dokumen**
-> ```tex
-> Lihatlah \autoref{table:BPS-jemaah-haji}.
-> 
-> \begin{longtblr}[
->     caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
->     label={table:BPS-jemaah-haji},
->     remark{Sumber}={\citeNP{BPS-2025:jumlah-jemaah-24}}
-> ]{colspec={c l l}, hline{1-2,Z}={solid}, rowhead=1}
->     No. & Provinsi & Jemaah Haji \\
->     1 & Aceh & 4593 \\
->     2 & Bali & 725 \\
->     3 & Banten & 10244 \\
->     4 & Bengkulu & 1685 \\
->     5 & DI Yogyakarta & 3306 \\
->     6 & DKI Jakarta & 7885 \\
->     7 & Gorontalo & 999 \\
->     8 & Jambi & 3051 \\
->     9 & Jawa Barat & 39753 \\
->     10 & Jawa Tengah & 31757 \\
->     11 & Jawa Timur & 36980 \\
->     12 & Kalimantan Barat & 2588 \\
->     13 & Kalimantan Selatan & 4040 \\
->     14 & Kalimantan Tengah & 1672 \\
->     15 & Kalimantan Timur & 2716 \\
->     16 & Kalimantan Utara & 436 \\
->     17 & Kepulauan Bangka Belitung & 1098 \\
->     18 & Kepulauan Riau & 1305 \\
->     19 & Lampung & 7152 \\
->     20 & Maluku & 1080 \\
->     21 & Maluku Utara & 1102 \\
->     22 & Nusa Tenggara Barat & 4750 \\
->     23 & Nusa Tenggara Timur & 689 \\
->     24 & Papua & 1070 \\
->     25 & Papua Barat & 739 \\
->     26 & Riau & 5252 \\
->     27 & Sulawesi Barat & 1508 \\
->     28 & Sulawesi Selatan & 7758 \\
->     29 & Sulawesi Tengah & 2055 \\
->     30 & Sulawesi Tenggara & 2098 \\
->     31 & Sulawesi Utara & 711 \\
->     32 & Sumatera Barat & 4780 \\
->     33 & Sumatera Selatan & 7205 \\
->     34 & Sumatera Utara & 8516 \\
->     & Indonesia & 211298 
-> \end{longtblr}
-> ```
-> 
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/3301c41c-ba30-45e2-ac90-16c0d35c9517" />
-> <img width="70%" src="https://github.com/user-attachments/assets/32e7515d-5a92-4a17-a5b8-6fc57a60ffbc" />
-> </p>
+!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+    - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+    - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+    - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+    
+    **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+    ```tex
+    @online{BPS-2025:jumlah-jemaah-24,
+        author = {{Badan Pusat Statistik Indonesia}},
+        year = 2025,
+        month = {Januari},
+        day = 14,
+        title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+        urldate = {Juli 31, 2025},
+        url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+    } 
+    ```
+    
+    **Contoh di Isian Dokumen**
+    ```tex
+    Lihatlah \autoref{table:BPS-jemaah-haji}.
+    
+    \begin{longtblr}[
+        caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+        label={table:BPS-jemaah-haji},
+        remark{Sumber}={\citeNP{BPS-2025:jumlah-jemaah-24}}
+    ]{colspec={c l l}, hline{1-2,Z}={solid}, rowhead=1}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Aceh & 4593 \\
+        2 & Bali & 725 \\
+        3 & Banten & 10244 \\
+        4 & Bengkulu & 1685 \\
+        5 & DI Yogyakarta & 3306 \\
+        6 & DKI Jakarta & 7885 \\
+        7 & Gorontalo & 999 \\
+        8 & Jambi & 3051 \\
+        9 & Jawa Barat & 39753 \\
+        10 & Jawa Tengah & 31757 \\
+        11 & Jawa Timur & 36980 \\
+        12 & Kalimantan Barat & 2588 \\
+        13 & Kalimantan Selatan & 4040 \\
+        14 & Kalimantan Tengah & 1672 \\
+        15 & Kalimantan Timur & 2716 \\
+        16 & Kalimantan Utara & 436 \\
+        17 & Kepulauan Bangka Belitung & 1098 \\
+        18 & Kepulauan Riau & 1305 \\
+        19 & Lampung & 7152 \\
+        20 & Maluku & 1080 \\
+        21 & Maluku Utara & 1102 \\
+        22 & Nusa Tenggara Barat & 4750 \\
+        23 & Nusa Tenggara Timur & 689 \\
+        24 & Papua & 1070 \\
+        25 & Papua Barat & 739 \\
+        26 & Riau & 5252 \\
+        27 & Sulawesi Barat & 1508 \\
+        28 & Sulawesi Selatan & 7758 \\
+        29 & Sulawesi Tengah & 2055 \\
+        30 & Sulawesi Tenggara & 2098 \\
+        31 & Sulawesi Utara & 711 \\
+        32 & Sumatera Barat & 4780 \\
+        33 & Sumatera Selatan & 7205 \\
+        34 & Sumatera Utara & 8516 \\
+        & Indonesia & 211298 
+    \end{longtblr}
+    ```
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/3301c41c-ba30-45e2-ac90-16c0d35c9517" />
+    <img width="70%" src="https://github.com/user-attachments/assets/32e7515d-5a92-4a17-a5b8-6fc57a60ffbc" />
+    </p>

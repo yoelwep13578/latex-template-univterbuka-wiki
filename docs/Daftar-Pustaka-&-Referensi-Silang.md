@@ -26,8 +26,8 @@ BibLaTeX adalah program yang lebih baru dan lebih fleksibel yang ditujukan untuk
 
 BibLaTeX memerlukan `biber` sebagai program tambahan (harus tersedia di distribusi TeX Anda, umumnya sudah ada di TeX Live/MiKTeX modern). Anda perlu mempertimbangkan untuk kembali memakai BibTeX jika karya tulis Anda mau diterbitkan dengan menyerahkan transkrip LaTeX-nya.
 
-> [!IMPORTANT]
-> BibTeX klasik (dan gaya-gayanya seperti `apacite`, `IEEEtran`, `IEEEtranN`) berjalan lancar di pdfLaTeX maupun LuaLaTeX. BibLaTeX dengan Biber juga kompatibel dengan kedua mesin tersebut, namun beberapa gaya BibLaTeX (misalnya yang memakai simbol Unicode lanjutan) bekerja lebih optimal di LuaLaTeX.
+!!! important "Penting"
+    BibTeX klasik (dan gaya-gayanya seperti `apacite`, `IEEEtran`, `IEEEtranN`) berjalan lancar di pdfLaTeX maupun LuaLaTeX. BibLaTeX dengan Biber juga kompatibel dengan kedua mesin tersebut, namun beberapa gaya BibLaTeX (misalnya yang memakai simbol Unicode lanjutan) bekerja lebih optimal di LuaLaTeX.
 
 ## Perbedaan BibTeX dan BibLaTeX
 
@@ -56,56 +56,54 @@ Pada _template_ ini, langkah 2 dapat disederhanakan dengan memasang setelan `bib
 
 ### _Cara Memakai BibLaTeX (termasuk_ `biblatex-apa`, `biblatex-ieee`_)_
 
-> [!IMPORTANT]
-> Penyediaan BibLaTeX pada _template_ ini memerlukan mesin pemroses Biber, jadi pastikan dulu bahwa Biber sudah terpasang.
-> 
-> <details>
-> <summary>Cara instal Biber di MikTeX (Windows)</summary>
-> 
-> Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
-> 
-> 1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
-> 2. Pada _sidebar_ kiri, pilih **_Packages_**
-> 3. Cari `biber` atau `biber-windows-x64` di pencarian
-> 4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
-> </details>
->
-> <details>
-> <summary>Cara instal Biber di TeXLive</summary>
-> 
-> Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
-> 
-> ```bash
-> tlmgr install biber
-> ```
-> </details>
->
-> <details>
-> <summary>Cara instal Biber di distribusi Linux</summary>
-> 
-> Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
-> 
-> **Debian dan Turunannya**
-> ```bash
-> sudo apt install biber
-> ```
->
-> **Arch**
-> ```bash
-> sudo pacman -S biber
-> ```
->
-> **Fedora**
-> ```bash
-> sudo dnf install biber
-> ```
->
-> **openSUSE**
-> ```bash
-> sudo zypper install biber
-> ```
->
-> </details>
+!!! important "> Penyediaan BibLaTeX pada _template_ ini memerlukan mesin pemroses Biber, jadi pastikan dulu bahwa Biber sudah terpasang."
+    <details>
+    <summary>Cara instal Biber di MikTeX (Windows)</summary>
+    
+    Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
+    
+    1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
+    2. Pada _sidebar_ kiri, pilih **_Packages_**
+    3. Cari `biber` atau `biber-windows-x64` di pencarian
+    4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
+    </details>
+    
+    <details>
+    <summary>Cara instal Biber di TeXLive</summary>
+    
+    Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
+    
+    ```bash
+    tlmgr install biber
+    ```
+    </details>
+    
+    <details>
+    <summary>Cara instal Biber di distribusi Linux</summary>
+    
+    Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
+    
+    **Debian dan Turunannya**
+    ```bash
+    sudo apt install biber
+    ```
+    
+    **Arch**
+    ```bash
+    sudo pacman -S biber
+    ```
+    
+    **Fedora**
+    ```bash
+    sudo dnf install biber
+    ```
+    
+    **openSUSE**
+    ```bash
+    sudo zypper install biber
+    ```
+    
+    </details>
 
 Beberapa hal berikut perlu dilakukan saat memakai LaTeX murni:
 
@@ -243,8 +241,8 @@ Setelah memilih gaya selingkung sitasi & referensi, ada situasi yang mengharuska
 
 Namun, bahasa pada BibLaTeX sepenuhnya dikendalikan dari setelan bahasa di `babel` (dalam _file_ `main.tex`). _Template_ ini menggunakan `indonesian` sebagai bawaannya.
 
-> [!NOTE]
-> Setelan `biblang` pada _document class_ untuk BibLaTeX akan diabaikan.
+!!! note "Catatan"
+    Setelan `biblang` pada _document class_ untuk BibLaTeX akan diabaikan.
 
 
 ## Format Dasar
@@ -666,8 +664,8 @@ Beberapa _field_ berganti nama saat berpindah dari BibTeX ke BibLaTeX. Tabel ber
 | `school` | `institution` | Berlaku khusus untuk _entry_ `@thesis` (padanan `@mastersthesis`/`@phdthesis`). |
 | `urldate` | `urldate` | Tetap sama namanya, namun format tanggal mengikuti aturan `date` (ISO), misalnya `urldate={2025-09-14}` alih-alih `urldate={September 14, 2025}`. |
 
-> [!NOTE]
-> _Field_ dengan nama sama (`author`, `title`, dst.) tetap mengikuti aturan pengisian yang telah dijelaskan di bagian **Contoh Isian _Field_** sebelumnya, misalnya cara menulis nama lembaga dengan `{{}}` atau menjaga huruf kapital judul dengan `{}` tetap berlaku sama persis di BibLaTeX.
+!!! note "Catatan"
+    _Field_ dengan nama sama (`author`, `title`, dst.) tetap mengikuti aturan pengisian yang telah dijelaskan di bagian **Contoh Isian _Field_** sebelumnya, misalnya cara menulis nama lembaga dengan `{{}}` atau menjaga huruf kapital judul dengan `{}` tetap berlaku sama persis di BibLaTeX.
 
 ## Contoh Isian _Field_
 
@@ -679,8 +677,8 @@ Sebagian besar _field_ dapat diisi dengan teks biasa. Contoh yang dibahas di baw
 
 Nama lengkap penulis dalam APA biasanya diawali dengan nama belakang, lalu singkatan dari bagian nama depan ke bagian nama belakang.
 
-> [!CAUTION]
-> Jangan masukkan gelar (S.Pd., M.Sc., dsb.) ke dalam field `author`. Cukup nama asli saja.
+!!! caution "Waspada"
+    Jangan masukkan gelar (S.Pd., M.Sc., dsb.) ke dalam field `author`. Cukup nama asli saja.
 
 Untuk penulis satu orang, Anda cukup tuliskan nama lengkapnya seperti biasa.
 
@@ -831,21 +829,19 @@ Langkah untuk memperoleh kode Bib dari pustaka/referensi biasanya seperti ini:
 3. Pilih format BibTeX (.bib).
 4. Salin kodenya ke dalam _file_ `reference.bib`.
 
-> [!NOTE]
-> Sebagian aplikasi _reference manager_ akan menambahkan `file` di dalam kodenya seperti ini.
-> 
-> ```
-> @article{amin1993Jump,
->     ....
->     publisher = {{[American Finance Association, Wiley]}},
->     issn = {0022-1082},
->     doi = {10.2307/2329069},
->     annotation = {ZSCC: 0000519},
->     file = {C\:\\Alex\\Desktop\\Thesis\\Put\\Reference\\ref\\[1993][Amin]Jump Diffusion Option Valuation in Discrete Time.pdf}
-> }
-> ```
-> 
-> Buanglah baris `file` tersebut. Bagian `file` tidak akan berguna setelah dokumennya di-_compile_.
+!!! note "> Sebagian aplikasi _reference manager_ akan menambahkan `file` di dalam kodenya seperti ini."
+    ```
+    @article{amin1993Jump,
+        ....
+        publisher = {{[American Finance Association, Wiley]}},
+        issn = {0022-1082},
+        doi = {10.2307/2329069},
+        annotation = {ZSCC: 0000519},
+        file = {C\:\\Alex\\Desktop\\Thesis\\Put\\Reference\\ref\\[1993][Amin]Jump Diffusion Option Valuation in Discrete Time.pdf}
+    }
+    ```
+    
+    Buanglah baris `file` tersebut. Bagian `file` tidak akan berguna setelah dokumennya di-_compile_.
 
 
 ## Memperoleh Kode dari Sumber Publikasi
@@ -854,16 +850,16 @@ Hampir semua penyedia jurnal (seperti Google Scholar, IEEE, ScienceDirect, Zoter
 
 Carilah opsi BibTeX untuk mendapatkan kode yang siap pakai, kemudian _paste_ ke dalam _file_ `reference.bib`. Bagi yang menggunakan BibLaTeX namun tidak menemukan kode untuk BibLaTeX, pakai saja kode BibTeX dan sesuaikan sedikit pada _entry_ dan _field_-nya seperti yang sudah dijelaskan dalam [_Entry_ BibLaTeX](#entry-biblatex) dan [Padanan _Field_ BibTeX ke BibLaTeX](#padanan-field-bibtex-ke-biblatex).
 
-> [!NOTE]
-> Harap periksa lagi kode yang Anda peroleh dari penyedia sumber referensinya. Beberapa di antaranya mungkin tidak memiliki kode BibTeX yang seharusnya, entah itu salah _entry_, kurang lengkap, maupun isian _field_-nya yang tidak beres.
+!!! note "Catatan"
+    Harap periksa lagi kode yang Anda peroleh dari penyedia sumber referensinya. Beberapa di antaranya mungkin tidak memiliki kode BibTeX yang seharusnya, entah itu salah _entry_, kurang lengkap, maupun isian _field_-nya yang tidak beres.
 
 
 ## Menulis Secara Manual
 
 Ada kalanya Anda perlu sedikit memahami penulisan kode BibTeX secara manual, baik untuk menulisnya sendiri maupun untuk memperbaiki isian yang tidak lengkap dari sumber kodenya. Contoh-contohnya bisa dilihat di bawah ini.
 
-> [!NOTE]
-> Hasil berbahasa Inggris/Indonesia pada beberapa contoh BibLaTeX di bawah ini diatur lewat setelan bahasa `babel` di `main.tex`, bukan `biblang` (yang khusus BibTeX). Lihat lagi [Bahasa Gaya Selingkung Sitasi & Referensi](#bahasa-gaya-selingkung-sitasi--referensi) untuk detailnya.
+!!! note "Catatan"
+    Hasil berbahasa Inggris/Indonesia pada beberapa contoh BibLaTeX di bawah ini diatur lewat setelan bahasa `babel` di `main.tex`, bukan `biblang` (yang khusus BibTeX). Lihat lagi [Bahasa Gaya Selingkung Sitasi & Referensi](#bahasa-gaya-selingkung-sitasi--referensi) untuk detailnya.
 
 ### _Buku (Keseluruhan dan Sebagian)_
 
@@ -873,8 +869,8 @@ Anda dapat menggunakan `@book` untuk setiap karya terbitan lengkap yang memiliki
 
 Jika memakai isi dalam buku (`@inbook`/`@incollection`), _field_-sama saja, tapi pakailah `title` untuk mengisi judul bab/bagian, kemudian tambahkan `booktitle` yang diisi dengan judul bukunya.
 
-> [!NOTE]
-> Untuk mengutip sebagian buku (satu bab/bagian saja) pada gaya selingkung referensi IEEE, gantilah _entry_ `@inbook` dengan `@incollection`.
+!!! note "Catatan"
+    Untuk mengutip sebagian buku (satu bab/bagian saja) pada gaya selingkung referensi IEEE, gantilah _entry_ `@inbook` dengan `@incollection`.
 
 #### Format Sesuai LaTeX (Disarankan)
 
@@ -1151,14 +1147,12 @@ _Bahasa Indonesia_
 
 Tesis magister menggunakan _entry_ `@mastersthesis`.
 
-> [!NOTE]
-> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal.
-> 
-> **Ciri Utama**: Tersedia di repositori kampus (seperti _e-prints_), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
-> 
-> Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
-> 
-> **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan atau _Press_ Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
+!!! note "> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal."
+    **Ciri Utama**: Tersedia di repositori kampus (seperti _e-prints_), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
+    
+    Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
+    
+    **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan atau _Press_ Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
 
 Format dari pedoman UT tidak bertentangan dengan format LaTeX/Bib.
 
@@ -1204,14 +1198,12 @@ di Bursa Efek Jakarta_ (Tesis magister tidak diterbitkan). Universitas Terbuka.
 
 Disertasi doktor menggunakan _entry_ `@phdthesis`.
 
-> [!NOTE]
-> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal.
-> 
-> **Ciri Utama**: Tersedia di repositori kampus (seperti e-prints), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
-> 
-> Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
-> 
-> **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan seperti Springer, Elsevier, atau Press Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
+!!! note "> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal."
+    **Ciri Utama**: Tersedia di repositori kampus (seperti e-prints), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
+    
+    Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
+    
+    **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan seperti Springer, Elsevier, atau Press Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
 
 Format dari pedoman UT tidak bertentangan dengan format LaTeX/Bib.
 
@@ -1595,14 +1587,12 @@ _Bahasa Indonesia_
 
 Sebelum masuk ke perintah-perintah sitasi, ada dua hal penting soal kompatibilitas perintah sitasi di _template_ ini.
 
-> [!IMPORTANT]
-> **Perintah `natbib` dapat dipakai di BibTeX atau BibLaTeX.** 
-> 
-> Perintah seperti `\citet`, `\citep`, dst. dapat digunakan di BibTeX yang dikombinasikan dengan `natbib` maupun BibLaTeX (dengan opsi `natbib=true`, sudah aktif secara bawaan untuk `biblatex-apa`/`biblatex-ieee` pada _template_ ini). Perintah tersebut berbeda dari perintah _native_ `apacite` (`\citeA`, dst.) atau _native_ BibLaTeX (`\textcite`, dst.) yang masing-masing hanya berfungsi di mesinnya sendiri. Jika Anda memakai BibLaTeX, Anda bebas memilih pemakaian perintah `natbib` atau perintah _native_ BibLaTeX.
-> 
-> **Data pustaka BibTeX bisa diproses oleh BibLaTeX, namun tidak kebalikannya.** 
->
-> BibLaTeX dapat memproses `reference.bib` yang ditulis dengan _syntax_ BibTeX lama (`year`/`month`/`day` terpisah, `@techreport`, `address`, dst.) karena field lama bisa dikenali sebagai padanan otomatis. Akan tetapi, BibTeX klasik tidak dapat memproses _syntax_ khusus BibLaTeX (`date={...}`, `@online`, `@thesis`, `journaltitle`, dst.) dan akan menghasilkan _error_.
+!!! important "> **Perintah `natbib` dapat dipakai di BibTeX atau BibLaTeX.**"
+    Perintah seperti `\citet`, `\citep`, dst. dapat digunakan di BibTeX yang dikombinasikan dengan `natbib` maupun BibLaTeX (dengan opsi `natbib=true`, sudah aktif secara bawaan untuk `biblatex-apa`/`biblatex-ieee` pada _template_ ini). Perintah tersebut berbeda dari perintah _native_ `apacite` (`\citeA`, dst.) atau _native_ BibLaTeX (`\textcite`, dst.) yang masing-masing hanya berfungsi di mesinnya sendiri. Jika Anda memakai BibLaTeX, Anda bebas memilih pemakaian perintah `natbib` atau perintah _native_ BibLaTeX.
+    
+    **Data pustaka BibTeX bisa diproses oleh BibLaTeX, namun tidak kebalikannya.** 
+    
+    BibLaTeX dapat memproses `reference.bib` yang ditulis dengan _syntax_ BibTeX lama (`year`/`month`/`day` terpisah, `@techreport`, `address`, dst.) karena field lama bisa dikenali sebagai padanan otomatis. Akan tetapi, BibTeX klasik tidak dapat memproses _syntax_ khusus BibLaTeX (`date={...}`, `@online`, `@thesis`, `journaltitle`, dst.) dan akan menghasilkan _error_.
 
 ## Perintah Pengutipan (Sitasi)
 
@@ -1637,8 +1627,8 @@ Perintah berikut tersedia bila memuat paket `natbib`, yang dapat dipakai di BibT
 | `\citealt{key}` | Seperti `\citet`, tanpa kurung otomatis | Sucipto 2025 | Sucipto 1 |
 | `\citealp{key}` | Seperti `\citep`, tanpa kurung terluar | Sucipto, 2025 | 1 |
 
-> [!NOTE]
-> `\citeyear{key}` selalu menampilkan tahun walau sedang memakai `IEEEtranN` dengan opsi `numbers`.
+!!! note "Catatan"
+    `\citeyear{key}` selalu menampilkan tahun walau sedang memakai `IEEEtranN` dengan opsi `numbers`.
 
 
 ### _Perintah Sitasi Native BibLaTeX_
@@ -1669,8 +1659,8 @@ Tabel berikut adalah padanan fungsi yang setara untuk APA Cite, NatBib, dan BibL
 | Tahun saja | `\citeyear{key}` | `\citeyear{key}` | `\citeyear{key}` |
 | Kutipan lengkap | `\fullcite{key}` | — | `\fullcite{key}` |
 
-> [!NOTE]
-> Karena `natbib` dapat dipakai bersama BibLaTeX, perintah pada kolom `natbib` dan kolom BibLaTeX **sama-sama berfungsi** ketika memakai `biblatex-apa`/`biblatex-ieee` di _template_ ini. Silakan pilih sesuai kenyamanan.
+!!! note "Catatan"
+    Karena `natbib` dapat dipakai bersama BibLaTeX, perintah pada kolom `natbib` dan kolom BibLaTeX **sama-sama berfungsi** ketika memakai `biblatex-apa`/`biblatex-ieee` di _template_ ini. Silakan pilih sesuai kenyamanan.
 
 
 ## Kutipan: Sitasi Naratif
@@ -1757,42 +1747,40 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 
 #### Contoh dengan `blockquote`
 
-> [!IMPORTANT]
-> `blockquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
-> 
-> <details>
-> <summary>Panduan</summary>
-> 
-> Buka _file_ `main.tex` dan temukan keterangan ini:
-> 
-> ```latex
-> %===========================================%
-> %     Package yang Aman untuk Dimatikan     %
-> %===========================================%
-> ```
->
-> Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
->
-> ```latex
-> % --- Text Box [On/Off] ---
-> %
-> %     Environment yang terpengaruh:
-> %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
-> %     - lstcodecap ---┘
-> %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
-> %     - indentbquote -┘
-> %     - textbox --- Kotak teks
-> %     - theorembox ---┐ Kotak teorema
-> %     - lemmabox      |
-> %     - definitionbox |
-> %     - example ------┘
-> %
-> \usepackage[most]{tcolorbox}
-> ```
-> </details>
+!!! important "> `blockquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu."
+    <details>
+    <summary>Panduan</summary>
+    
+    Buka _file_ `main.tex` dan temukan keterangan ini:
+    
+    ```latex
+    %===========================================%
+    %     Package yang Aman untuk Dimatikan     %
+    %===========================================%
+    ```
+    
+    Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
+    
+    ```latex
+    % --- Text Box [On/Off] ---
+    %
+    %     Environment yang terpengaruh:
+    %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
+    %     - lstcodecap ---┘
+    %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
+    %     - indentbquote -┘
+    %     - textbox --- Kotak teks
+    %     - theorembox ---┐ Kotak teorema
+    %     - lemmabox      |
+    %     - definitionbox |
+    %     - example ------┘
+    %
+    \usepackage[most]{tcolorbox}
+    ```
+    </details>
 
-> [!NOTE]
-> Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
+!!! note "Catatan"
+    Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
 
 > **Contoh dalam `reference.bib`**
 > 
@@ -1826,42 +1814,40 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 
 #### Contoh dengan `indentbquote`
 
-> [!IMPORTANT]
-> `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
-> 
-> <details>
-> <summary>Panduan</summary>
-> 
-> Buka _file_ `main.tex` dan temukan keterangan ini:
-> 
-> ```latex
-> %===========================================%
-> %     Package yang Aman untuk Dimatikan     %
-> %===========================================%
-> ```
->
-> Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
->
-> ```latex
-> % --- Text Box [On/Off] ---
-> %
-> %     Environment yang terpengaruh:
-> %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
-> %     - lstcodecap ---┘
-> %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
-> %     - indentbquote -┘
-> %     - textbox --- Kotak teks
-> %     - theorembox ---┐ Kotak teorema
-> %     - lemmabox      |
-> %     - definitionbox |
-> %     - example ------┘
-> %
-> \usepackage[most]{tcolorbox}
-> ```
-> </details>
+!!! important "> `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu."
+    <details>
+    <summary>Panduan</summary>
+    
+    Buka _file_ `main.tex` dan temukan keterangan ini:
+    
+    ```latex
+    %===========================================%
+    %     Package yang Aman untuk Dimatikan     %
+    %===========================================%
+    ```
+    
+    Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
+    
+    ```latex
+    % --- Text Box [On/Off] ---
+    %
+    %     Environment yang terpengaruh:
+    %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
+    %     - lstcodecap ---┘
+    %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
+    %     - indentbquote -┘
+    %     - textbox --- Kotak teks
+    %     - theorembox ---┐ Kotak teorema
+    %     - lemmabox      |
+    %     - definitionbox |
+    %     - example ------┘
+    %
+    \usepackage[most]{tcolorbox}
+    ```
+    </details>
 
-> [!NOTE]
-> Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
+!!! note "Catatan"
+    Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
 
 > **Contoh dalam `reference.bib`**
 > 
@@ -2160,14 +2146,12 @@ Kemudian bagian tersebut dapat dirujuk dengan menggunakan:
 - perintah `\eqref{KATA_TUNJUK}` untuk memunculkan nomornya saja dalam kurung, seperti `(1)`
 - perintah `\ref{KATA_TUNJUK}` untuk memunculkan nomornya saja, seperti `1`
 
-> [!IMPORTANT]
-> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
-> 
-> - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
-> - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
-> - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
->
-> Untuk memenuhi aturan di atas, silakan gunakan:
-> 
-> - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
-> - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
+!!! important "> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika."
+    - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
+    - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
+    - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
+    
+    Untuk memenuhi aturan di atas, silakan gunakan:
+    
+    - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
+    - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`

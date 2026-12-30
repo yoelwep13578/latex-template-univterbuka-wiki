@@ -1,5 +1,5 @@
-> [!IMPORTANT]
-> Penyederhanaan setelan ini hanya ada untuk _template_ versi 2.
+!!! important "Penting"
+    Penyederhanaan setelan ini hanya ada untuk _template_ versi 2.
 
 <h1 align="center">Pengantar</h1>
 <img src="https://github.com/user-attachments/assets/e7cc08a5-a2f3-49ec-9605-80e0aa970bba" />
@@ -48,8 +48,8 @@ Hasilnya akan sama saja.
 
 Pengaturan ini digunakan untuk membuat _heading level_ 1 menjadi tidak bernomor dan rata tengah. Sengaja dibuat begitu karena dalam lembar jawaban atau buku tugas, _heading level_ 1 hanya dipakai untuk bagian **"Soal"** dan **"Jawaban"** yang tidak membutuhkan penomoran.
 
-> [!NOTE]
-> Jika Anda memiliki rasa penasaran untuk menggunakan `soaljawab` pada _template_ Makalah, Skripsi, atau Artikel, lebih bagus Anda mengubur rasa penasaran itu dan jangan melakukannya.
+!!! note "Catatan"
+    Jika Anda memiliki rasa penasaran untuk menggunakan `soaljawab` pada _template_ Makalah, Skripsi, atau Artikel, lebih bagus Anda mengubur rasa penasaran itu dan jangan melakukannya.
 
 
 
@@ -157,8 +157,8 @@ heading=multi-mag
 
 _Heading_ tanpa nomor seperti APA 7. _Heading level_ 1 menggunakan teks rata tengah, _level_ 2-3 menggunakan teks rata kiri, serta _level_ 4-5 menggunakan teks paragraf.
 
-> [!NOTE]
-> APA 7 hanya sampai 5 _level_ saja. Jika digunakan dalam _template_ berbasis makalah, pastikan Anda hanya menulis sampai _level_ `paragraph` saja.
+!!! note "Catatan"
+    APA 7 hanya sampai 5 _level_ saja. Jika digunakan dalam _template_ berbasis makalah, pastikan Anda hanya menulis sampai _level_ `paragraph` saja.
 
 **Cara Pakai**
 
@@ -184,8 +184,8 @@ Ketika `seccaps` digunakan, semua huruf pada _heading level_ pertama akan menggu
 
 Hal ini sangat lumrah digunakan pada Makalah karena Bab selalu ditulis dalam huruf KAPITAL SEMUA, seperti "BAB I PENDAHULUAN".
 
-> [!TIP]
-> Guna menjaga estetika karya tulis Artikel, sebaiknya `seccaps` jangan digunakan untuk _template_ Artikel, kecuali jika Anda benar-benar dipaksa untuk menggunakannya.
+!!! tip "Tips"
+    Guna menjaga estetika karya tulis Artikel, sebaiknya `seccaps` jangan digunakan untuk _template_ Artikel, kecuali jika Anda benar-benar dipaksa untuk menggunakannya.
 
 <details>
 <summary><b>Tanpa <code>seccaps</code></b></summary>
@@ -223,8 +223,8 @@ Hal ini sangat lumrah digunakan pada Makalah karena Bab selalu ditulis dalam hur
 
 Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `seccompact` cocok digunakan untuk dokumen pendek (seperti Makalah atau Artikel sederhana) agar tetap hemat ruang, proporsional, dan sedikit lebih luas.
 
-> [!IMPORTANT]
-> `seccompact` tidak bisa digunakan untuk jenis penomoran _heading_ versi _Magazine_ `alpha-mag` atau `multi-mag`.
+!!! important "Penting"
+    `seccompact` tidak bisa digunakan untuk jenis penomoran _heading_ versi _Magazine_ `alpha-mag` atau `multi-mag`.
 
 <details>
 <summary><b>Tanpa <code>seccompact</code></b></summary>
@@ -262,8 +262,8 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 
 Judul _heading_, keterangan (pada gambar, tabel, dan kode), dan catatan tambahan tabel akan menggunakan huruf _sans serif_. Anda dapat menggunakan `sansstructure` supaya bagian yang sudah disebut tadi tidak bercampur dengan narasi.
 
-> [!TIP]
-> Huruf _sans serif_ yang ditunjukkan ini adalah Latin Modern Sans. Anda dapat menggantinya sesuai selera dengan membaca panduan bagian [Pilihan Huruf _Sans Serif_](#pilihan-huruf-sans-serif-----sansfont).
+!!! tip "Tips"
+    Huruf _sans serif_ yang ditunjukkan ini adalah Latin Modern Sans. Anda dapat menggantinya sesuai selera dengan membaca panduan bagian [Pilihan Huruf _Sans Serif_](#pilihan-huruf-sans-serif-----sansfont).
 
 <details>
 <summary><b>Tanpa <code>sansstructure</code></b></summary>
@@ -352,10 +352,8 @@ Gambar 5.1   Prototipe Desain Rekayasa Lampu Lalu Lintas dengan Penghitung Waktu
              Mundur  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
 ```
 
-> [!TIP]
-> Label sebaiknya tidak perlu dimunculkan dalam Daftar Gambar, Tabel, Kode, atau Lampiran. Bila halaman sudah tertulis "Daftar Gambar", isi di dalamnya sudah pasti berhubungan dengan gambar sehingga nomor sisipan seperti 2.1 tanpa tambahan tulisan "Gambar" sudah jelas maksudnya.
->
-> Abaikan saran ini jika bertentangan dengan gaya selingkung atau arahan pembimbing.
+!!! tip "> Label sebaiknya tidak perlu dimunculkan dalam Daftar Gambar, Tabel, Kode, atau Lampiran. Bila halaman sudah tertulis "Daftar Gambar", isi di dalamnya sudah pasti berhubungan dengan gambar sehingga nomor sisipan seperti 2.1 tanpa tambahan tulisan "Gambar" sudah jelas maksudnya."
+    Abaikan saran ini jika bertentangan dengan gaya selingkung atau arahan pembimbing.
 
 
 
@@ -365,13 +363,11 @@ Gambar 5.1   Prototipe Desain Rekayasa Lampu Lalu Lintas dengan Penghitung Waktu
 
 ## Pilihan Huruf Utama (Roman) --- `mainfont`
 
-> [!NOTE]
-> Huruf utama dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf utama, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
->
-> | Huruf di `lualatex`         | Pengganti untuk `pdflatex` |
-> |:----------------------------|:---------------------------|
-> | Times Roman/Times New Roman | New TX                     |
-> | XITS                        | New TX                     |
+!!! note "> Huruf utama dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf utama, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`."
+    | Huruf di `lualatex`         | Pengganti untuk `pdflatex` |
+    |:----------------------------|:---------------------------|
+    | Times Roman/Times New Roman | New TX                     |
+    | XITS                        | New TX                     |
 
 Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga ikut mengubah huruf matematika (_math mode_) supaya tetap serasi dengan huruf utama.
 
@@ -391,14 +387,12 @@ Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga iku
 <img alt="Font Times New Roman" src="https://github.com/user-attachments/assets/9535612f-10c3-4519-bf4f-4dcacae29f80" />
 </p>
 
-> [!CAUTION]
-> Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**.
-> 
-> <p align="center">
-> <img width="60%" src="https://github.com/user-attachments/assets/d11a798f-bf9d-41b3-8d89-1f74b8597b48" />
-> </p>
-> 
-> Jika hasil kompilasinya menunjukkan huruf `fi` yang bertabrakan (seperti gambar di atas), sebaiknya ganti dengan _typeface/font_ alternatif yang serupa (TeX Gyre Termes, XITS) atau gunakan mesin `pdflatex`.
+!!! caution "> Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**."
+    <p align="center">
+    <img width="60%" src="https://github.com/user-attachments/assets/d11a798f-bf9d-41b3-8d89-1f74b8597b48" />
+    </p>
+    
+    Jika hasil kompilasinya menunjukkan huruf `fi` yang bertabrakan (seperti gambar di atas), sebaiknya ganti dengan _typeface/font_ alternatif yang serupa (TeX Gyre Termes, XITS) atau gunakan mesin `pdflatex`.
 
 </details>
 
@@ -424,8 +418,8 @@ Huruf alternatif yang mirip dengan Times Roman atau Times New Roman.
 
 ### _XITS_ --- `xits` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
-> [!NOTE]
-> XITS merupakan huruf berjenis _Open Type_ yang hanya bisa digunakan untuk `lualatex`.
+!!! note "Catatan"
+    XITS merupakan huruf berjenis _Open Type_ yang hanya bisa digunakan untuk `lualatex`.
 
 Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & mirip dengan Times Roman/Times New Roman.
 
@@ -447,34 +441,32 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 ### _Garamond_ --- `garamond` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
-> [!NOTE]
-> Huruf Garamond pada _template_ ini digantikan dengan EB Garamond.
->
-> <details>
-> <summary><i>Mengapa template ini tidak memakai Garamond bawaan komputer Windows?</i></summary>
->
-> Huruf Garamond tampak seperti huruf rusak saat ditulis dengan _italic_ dan bersanding dengan huruf kapital. Hal ini bisa terjadi karena sejarah dan filosofi yang cukup panjang. Anda juga bisa mengetahuinya di [Why is Garamond Italic all wonky?](https://graphicdesign.stackexchange.com/questions/47050/why-is-garamond-italic-all-wonky/48395#48395)
->
-> <table>
-> <thead>
->   <tr>
->     <th>Garamond</th>
->     <th>EB Garamond</th>
->   </tr>
-> </thead>
-> <tbody>
->   <tr>
->     <td>
->       <img width="300" alt="Garamond Biasa" src="https://github.com/user-attachments/assets/1126fd44-205c-4102-8adb-01a348951008" />
->     </td>
->     <td>
->       <img width="300" alt="EB Garamond" src="https://github.com/user-attachments/assets/0568d317-d2f4-4da6-8f12-41474fd68a01" />
->     </td>
->   </tr>
-> </tbody>
-> </table>
->
-> </details>
+!!! note "> Huruf Garamond pada _template_ ini digantikan dengan EB Garamond."
+    <details>
+    <summary><i>Mengapa template ini tidak memakai Garamond bawaan komputer Windows?</i></summary>
+    
+    Huruf Garamond tampak seperti huruf rusak saat ditulis dengan _italic_ dan bersanding dengan huruf kapital. Hal ini bisa terjadi karena sejarah dan filosofi yang cukup panjang. Anda juga bisa mengetahuinya di [Why is Garamond Italic all wonky?](https://graphicdesign.stackexchange.com/questions/47050/why-is-garamond-italic-all-wonky/48395#48395)
+    
+    <table>
+    <thead>
+      <tr>
+        <th>Garamond</th>
+        <th>EB Garamond</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <img width="300" alt="Garamond Biasa" src="https://github.com/user-attachments/assets/1126fd44-205c-4102-8adb-01a348951008" />
+        </td>
+        <td>
+          <img width="300" alt="EB Garamond" src="https://github.com/user-attachments/assets/0568d317-d2f4-4da6-8f12-41474fd68a01" />
+        </td>
+      </tr>
+    </tbody>
+    </table>
+    
+    </details>
 
 <details>
 <summary><b>Cara Pakai:</b> <code>mainfont=garamond</code></summary>
@@ -528,8 +520,8 @@ Computer Modern Roman atau Latin Modern Roman merupakan huruf utama dan huruf ma
 
 ### _Setel Sendiri_ --- `mainfont` _Tidak Digunakan_
 
-> [!NOTE]
-> Panduan memilih huruf utama manual hanya untuk `lualatex`.
+!!! note "Catatan"
+    Panduan memilih huruf utama manual hanya untuk `lualatex`.
 
 Jika semua pilihan huruf roman di atas kurang sesuai dengan selera Anda, Anda dapat menyetelnya dengan menggunakan `\setmainfont`.
 
@@ -634,13 +626,11 @@ Pengaturan huruf Times New Roman bawaan komputer yang disiapkan _template_ ini m
 
 ## Pilihan Huruf _Sans Serif_ --- `sansfont`
 
-> [!NOTE]
-> Huruf _sans serif_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _sans serif_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
->
-> | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
-> |:--------------------|:---------------------------|
-> | Aptos               | Source Sans Pro            |
-> | Calibri             | Carlito                    |
+!!! note "> Huruf _sans serif_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _sans serif_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`."
+    | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
+    |:--------------------|:---------------------------|
+    | Aptos               | Source Sans Pro            |
+    | Calibri             | Carlito                    |
 
 Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, langkah-langkah, atau bagian lain agar teksnya tidak bercampur dengan narasi.
 
@@ -648,25 +638,23 @@ Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, langkah-langkah, a
 
 Huruf bawaan yang dipilih pada Microsoft Office versi terbaru.
 
-> [!NOTE]
-> Aptos hanya tersedia dalam Microsoft Office _Cloud_. Jika memakai `lualatex`, Aptos harus diinstal sendiri di komputer.
->
-> <details>
-> <summary>Panduan pemasangan ke komputer</summary>
->
-> 1. Kunjungi https://www.microsoft.com/en-us/download/details.aspx?id=106087 atau langsung saja klik [Download Aptos](https://download.microsoft.com/download/8/6/0/860a94fa-7feb-44ef-ac79-c072d9113d69/Microsoft%20Aptos%20Fonts.zip).
-> 2. Buka _archive_ Aptos yang sudah di-_download_.
-> 3. Ekstrak semua isinya ke tempat sementara (bebas).
-> 4. Instal
->    - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
->    - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
->    - Linux:
->      ```bash
->      sudo mkdir /usr/share/fonts/Windows
->      sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/Windows
->      fc-cache -f -v
->      ```
-> </details>
+!!! note "> Aptos hanya tersedia dalam Microsoft Office _Cloud_. Jika memakai `lualatex`, Aptos harus diinstal sendiri di komputer."
+    <details>
+    <summary>Panduan pemasangan ke komputer</summary>
+    
+    1. Kunjungi https://www.microsoft.com/en-us/download/details.aspx?id=106087 atau langsung saja klik [Download Aptos](https://download.microsoft.com/download/8/6/0/860a94fa-7feb-44ef-ac79-c072d9113d69/Microsoft%20Aptos%20Fonts.zip).
+    2. Buka _archive_ Aptos yang sudah di-_download_.
+    3. Ekstrak semua isinya ke tempat sementara (bebas).
+    4. Instal
+       - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
+       - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
+       - Linux:
+         ```bash
+         sudo mkdir /usr/share/fonts/Windows
+         sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/Windows
+         fc-cache -f -v
+         ```
+    </details>
 
 <details>
 <summary><b>Cara Pakai:</b> <code>sansfont=aptos</code></summary>
@@ -742,8 +730,8 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Office terdahulu.
 
 ### _Computer Modern Sans/Latin Modern Sans_ --- `sansfont` _Tidak Digunakan_ <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
-> [!NOTE]
-> Huruf _sans serif_ ini tidak memiliki varian khusus _Italic_. Saat menggunakan huruf _italic_, huruf akan dimiringkan paksa (_slanted_).
+!!! note "Catatan"
+    Huruf _sans serif_ ini tidak memiliki varian khusus _Italic_. Saat menggunakan huruf _italic_, huruf akan dimiringkan paksa (_slanted_).
 
 **Contoh Penyetelan**
 
@@ -761,14 +749,12 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Office terdahulu.
 
 ## Pilihan Huruf _Mono_ --- `monofont`
 
-> [!NOTE]
-> Huruf _monospace_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _monospace_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
->
-> | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
-> |:--------------------|:---------------------------|
-> | Courier New         | Courier                    |
-> | Consolas            | Inconsolata                |
-> | JetBrains Mono      | Bera Mono                  |
+!!! note "> Huruf _monospace_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _monospace_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`."
+    | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
+    |:--------------------|:---------------------------|
+    | Courier New         | Courier                    |
+    | Consolas            | Inconsolata                |
+    | JetBrains Mono      | Bera Mono                  |
 
 Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syntax_, alamat URL/_website_, nama _file_, direktori _folder_, atau perintah terminal. Lebar hurufnya berukuran sama sehingga sangat membantu agar kode atau teks yang "penting" mudah dibaca.
 
@@ -810,8 +796,8 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 ### _Cascadia Mono_ --- `cascadia` <img alt="Tersedia di Win 11" src="https://img.shields.io/badge/Tersedia%20di-Windows%2011-%230078D4?style=flat-square">
 
-> [!TIP]
-> Huruf Cascadia Code dan Cascadia Mono juga tersedia sepaket dengan Windows Terminal. Anda dapat memperoleh Cascadia Mono di Windows 10 dengan menginstal Windows Terminal.
+!!! tip "Tips"
+    Huruf Cascadia Code dan Cascadia Mono juga tersedia sepaket dengan Windows Terminal. Anda dapat memperoleh Cascadia Mono di Windows 10 dengan menginstal Windows Terminal.
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=cascadia</code></summary>
@@ -849,25 +835,23 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 ### _JetBrains Mono_ --- `jetbrains`
 
-> [!IMPORTANT]
-> Jika memakai `lualatex`, JetBrains Mono harus diinstal sendiri di komputer.
->
-> <details>
-> <summary>Panduan pemasangan ke komputer</summary>
->
-> 1. Kunjungi https://www.jetbrains.com/lp/mono/ atau langsung saja klik [Download JetBrains Mono](https://download.jetbrains.com/fonts/JetBrainsMono-2.304.zip).
-> 2. Buka _archive_ JetBrains Mono yang sudah di-_download_.
-> 3. Ekstrak semua isinya ke tempat sementara (bebas).
-> 4. Instal
->    - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
->    - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
->    - Linux:
->      ```bash
->      sudo mkdir /usr/share/fonts/JetBrains
->      sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/JetBrains
->      fc-cache -f -v
->      ```
-> </details>
+!!! important "> Jika memakai `lualatex`, JetBrains Mono harus diinstal sendiri di komputer."
+    <details>
+    <summary>Panduan pemasangan ke komputer</summary>
+    
+    1. Kunjungi https://www.jetbrains.com/lp/mono/ atau langsung saja klik [Download JetBrains Mono](https://download.jetbrains.com/fonts/JetBrainsMono-2.304.zip).
+    2. Buka _archive_ JetBrains Mono yang sudah di-_download_.
+    3. Ekstrak semua isinya ke tempat sementara (bebas).
+    4. Instal
+       - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
+       - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
+       - Linux:
+         ```bash
+         sudo mkdir /usr/share/fonts/JetBrains
+         sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/JetBrains
+         fc-cache -f -v
+         ```
+    </details>
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=jetbrains</code></summary>
@@ -940,11 +924,10 @@ indent=50pt
 \documentclass[indent=1cm]{artikelmakalah}
 ```
 
-> [!TIP]
-> Ukuran _indent_ yang umum dipakai biasanya seperti ini:
-> - `0.5in` atau `1.27cm` seperti standar APA _Style_ dan karya tulis pada umumnya.
-> - `1cm` seperti format jurnal ilmiah, makalah, atau panduan penulisan spesifik dari institusi tertentu.
-> - `0.6cm`-`0.8cm` bila ingin membuat paragrafnya terlihat lebih padat.
+!!! tip "> Ukuran _indent_ yang umum dipakai biasanya seperti ini:"
+    - `0.5in` atau `1.27cm` seperti standar APA _Style_ dan karya tulis pada umumnya.
+    - `1cm` seperti format jurnal ilmiah, makalah, atau panduan penulisan spesifik dari institusi tertentu.
+    - `0.6cm`-`0.8cm` bila ingin membuat paragrafnya terlihat lebih padat.
 
 
 
@@ -954,15 +937,13 @@ _Link_ atau URL pada LaTeX biasanya menggunakan huruf _monospace_ supaya teksnya
 
 `urlroman` digunakan untuk memaksa _link_ atau URL menggunakan huruf utama.
 
-> [!TIP]
-> Ada baiknya _link_/URL tetap ditampilkan dengan huruf _monospace_ agar memudahkan orang membaca teks dari kertas atau layar untuk diketikkan kembali. Huruf _monospace_ juga disarankan untuk menulis alamat _email_.
->
-> _Masih belum yakin?_ Coba lihatlah perbandingan ini manakah teks yang paling ramah untuk diteliti, dari huruf besar, huruf kecil, angka, dan tanda baca.
->
-> | Teks Normal | Teks _Monospace_ |
-> |:------------|:-----------------|
-> | https://mainnyahebat.l1l1nterang.net | `https://mainnyahebat.l1l1nterang.net` |
-> | yoeruSandaru0OlI1_76-9C@emailpribadi.co | `yoeruSandaru0OlI1_76-9C@emailpribadi.co` |
+!!! tip "> Ada baiknya _link_/URL tetap ditampilkan dengan huruf _monospace_ agar memudahkan orang membaca teks dari kertas atau layar untuk diketikkan kembali. Huruf _monospace_ juga disarankan untuk menulis alamat _email_."
+    _Masih belum yakin?_ Coba lihatlah perbandingan ini manakah teks yang paling ramah untuk diteliti, dari huruf besar, huruf kecil, angka, dan tanda baca.
+    
+    | Teks Normal | Teks _Monospace_ |
+    |:------------|:-----------------|
+    | https://mainnyahebat.l1l1nterang.net | `https://mainnyahebat.l1l1nterang.net` |
+    | yoeruSandaru0OlI1_76-9C@emailpribadi.co | `yoeruSandaru0OlI1_76-9C@emailpribadi.co` |
 
 <details>
 <summary><b>Tanpa <code>urlroman</code></b></summary>
@@ -1011,9 +992,8 @@ Anda dapat melihat gambaran _microtype_ di bawah ini. Sebelah kiri tidak menggun
 
 <p align="center">Sumber: <a href="https://setyourtext.com/en/blog/microtypography">Set your Text</a></p>
 
-> [!CAUTION]
-> - Karena _microtype_ mengoptimalkan spasi kata untuk mencegah ruang kosong berlebih, panjang dokumen Anda bisa menyusut. Hal ini perlu diwaspadai jika Anda mengejar batas minimal halaman pengerjaan tugas, makalah, atau skripsi.
-> - Waktu kompilasi bisa lebih lama, kurang cocok digunakan saat Anda masih mengerjakan dokumen. Gunakanlah _microtype_ saat dokumen Anda sudah selesai (_final_) dan siap diserahkan.
+!!! caution "> - Karena _microtype_ mengoptimalkan spasi kata untuk mencegah ruang kosong berlebih, panjang dokumen Anda bisa menyusut. Hal ini perlu diwaspadai jika Anda mengejar batas minimal halaman pengerjaan tugas, makalah, atau skripsi."
+    - Waktu kompilasi bisa lebih lama, kurang cocok digunakan saat Anda masih mengerjakan dokumen. Gunakanlah _microtype_ saat dokumen Anda sudah selesai (_final_) dan siap diserahkan.
 
 
 
@@ -1216,56 +1196,54 @@ Selayaknya LaTeX yang menjadi penerus modern dari TeX, ada pula mesin pengolah `
 
 > Anda dibolehkan memakai BibLaTeX jika karya tulisnya mulai dibuat dengan tangan Anda sendiri, dihasilkan dengan perangkat sendiri, dan hanya diserahkan dalam hasil jadinya saja (PDF). Akan tetapi, jangan coba-coba pakai BibLaTeX jika pada akhirnya Anda disuruh menyerahkan transkrip LaTeX untuk diterbitkan.
 
-> [!IMPORTANT]
-> BibLaTeX membutuhkan Biber sebagai _backend_ pemrosesnya. Pastikan Anda memiliki Biber di distribusi LaTeX dan mengatur di _LaTeX editor_ agar _bibliography manager_-nya memakai Biber.
-> 
-> <details>
-> <summary>Cara instal Biber di MikTeX (Windows)</summary>
-> 
-> Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
-> 
-> 1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
-> 2. Pada _sidebar_ kiri, pilih **_Packages_**
-> 3. Cari `biber` atau `biber-windows-x64` di pencarian
-> 4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
-> </details>
->
-> <details>
-> <summary>Cara instal Biber di TeXLive</summary>
-> 
-> Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
-> 
-> ```bash
-> tlmgr install biber
-> ```
-> </details>
->
-> <details>
-> <summary>Cara instal Biber di distribusi Linux</summary>
-> 
-> Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
-> 
-> **Debian dan Turunannya**
-> ```bash
-> sudo apt install biber
-> ```
->
-> **Arch**
-> ```bash
-> sudo pacman -S biber
-> ```
->
-> **Fedora**
-> ```bash
-> sudo dnf install biber
-> ```
->
-> **openSUSE**
-> ```bash
-> sudo zypper install biber
-> ```
->
-> </details>
+!!! important "> BibLaTeX membutuhkan Biber sebagai _backend_ pemrosesnya. Pastikan Anda memiliki Biber di distribusi LaTeX dan mengatur di _LaTeX editor_ agar _bibliography manager_-nya memakai Biber."
+    <details>
+    <summary>Cara instal Biber di MikTeX (Windows)</summary>
+    
+    Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
+    
+    1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
+    2. Pada _sidebar_ kiri, pilih **_Packages_**
+    3. Cari `biber` atau `biber-windows-x64` di pencarian
+    4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
+    </details>
+    
+    <details>
+    <summary>Cara instal Biber di TeXLive</summary>
+    
+    Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
+    
+    ```bash
+    tlmgr install biber
+    ```
+    </details>
+    
+    <details>
+    <summary>Cara instal Biber di distribusi Linux</summary>
+    
+    Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
+    
+    **Debian dan Turunannya**
+    ```bash
+    sudo apt install biber
+    ```
+    
+    **Arch**
+    ```bash
+    sudo pacman -S biber
+    ```
+    
+    **Fedora**
+    ```bash
+    sudo dnf install biber
+    ```
+    
+    **openSUSE**
+    ```bash
+    sudo zypper install biber
+    ```
+    
+    </details>
 
 
 
@@ -1273,8 +1251,8 @@ Selayaknya LaTeX yang menjadi penerus modern dari TeX, ada pula mesin pengolah `
 
 Sebagian besar karya tulis biasanya menggunakan _APA style_, dengan edisi terbaru APA 7. Namun ada kalanya juga gaya selingkung yang masih setia dengan APA 6, termasuk Universitas Terbuka (berdasarkan pedoman MKKI4450). Pada _template_ ini, gaya sitasi dan referensi yang dipilih adalah APA 6 sebagai bawaan (mesin BibTeX). Opsi `bibstyle` menentukan gaya selingkungnya, sementara opsi `biblatex` (terpisah) menentukan mesin pemrosesnya.
 
-> [!NOTE]
-> Penjelasan lengkap soal BibTeX vs BibLaTeX, perbedaan _entry_/_field_, serta seluruh perintah sitasi (`\citeA`, `\citet`, `\textcite`, dst.) ada di halaman [Daftar Pustaka & Referensi Silang](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Daftar-Pustaka-%26-Referensi-Silang). Bagian ini hanya merangkum opsi `bibstyle`/`biblang` di _document class_.
+!!! note "Catatan"
+    Penjelasan lengkap soal BibTeX vs BibLaTeX, perbedaan _entry_/_field_, serta seluruh perintah sitasi (`\citeA`, `\citet`, `\textcite`, dst.) ada di halaman [Daftar Pustaka & Referensi Silang](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Daftar-Pustaka-%26-Referensi-Silang). Bagian ini hanya merangkum opsi `bibstyle`/`biblang` di _document class_.
 
 ### _American Psychological Association 6th Edition_ --- `bibstyle=apa6`
 
@@ -1288,8 +1266,8 @@ Format lawas yang dirilis tahun 2009 dan masih banyak dipakai meski sudah ada ve
 
 ### _American Psychological Association 7th Edition_ --- `bibstyle=apa`
 
-> [!NOTE]
-> APA 7 tidak didukung oleh `apacite`, sehingga hanya bisa diperoleh dengan menambahkan setelan `biblatex` (mesin BibLaTeX) bersamaan dengan `bibstyle=apa`. Tanpa `biblatex`, gaya selingkungnya akan otomatis kembali ke APA 6.
+!!! note "Catatan"
+    APA 7 tidak didukung oleh `apacite`, sehingga hanya bisa diperoleh dengan menambahkan setelan `biblatex` (mesin BibLaTeX) bersamaan dengan `bibstyle=apa`. Tanpa `biblatex`, gaya selingkungnya akan otomatis kembali ke APA 6.
 
 Edisi yang terbaru sejak 2019 untuk menyederhanakan aturan dari APA 6 dan dibuat lebih sah untuk dipakai merujuk media di era digital.
 

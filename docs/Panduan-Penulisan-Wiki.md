@@ -99,45 +99,36 @@ Halaman ini adalah pedoman penulisan wiki pada repositori ini agar dapat tampil 
 
 ### Bawaan
 
-> [!TIP]
->
-> Tip/saran tampil seperti ini
+!!! tip ">"
+    Tip/saran tampil seperti ini
 
-> [!NOTE]
->
-> Catatan tampil seperti ini
+!!! note ">"
+    Catatan tampil seperti ini
 
-> [!WARNING]
->
-> Peringatan biasa tampil seperti ini
+!!! warning ">"
+    Peringatan biasa tampil seperti ini
 
-> [!CAUTION]
->
-> Peringatan waspada tampil seperti ini
+!!! caution ">"
+    Peringatan waspada tampil seperti ini
 
-> [!IMPORTANT]
->
-> Peringatan penting tampil seperti ini
+!!! important ">"
+    Peringatan penting tampil seperti ini
 
 ### Tambahan untuk di MkDocs
 
 #### Syntax GFM
 
-> [!FORMAT]
->
-> Format tampil seperti ini
+!!! format ">"
+    Format tampil seperti ini
 
-> [!SYNTAX]
->
-> Bentuk sintaks tampil seperti ini
+!!! syntax ">"
+    Bentuk sintaks tampil seperti ini
 
-> [!DEFAULT-SETTINGS]
->
-> Pengaturan bawaan tampil seperti ini
+!!! default-settings ">"
+    Pengaturan bawaan tampil seperti ini
 
-> [!REQUIREMENTS]
->
-> Persyaratan tampil seperti ini
+!!! requirements ">"
+    Persyaratan tampil seperti ini
 
 #### Syntax MkDocs
 

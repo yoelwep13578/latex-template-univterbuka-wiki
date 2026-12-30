@@ -1,12 +1,11 @@
-> [!IMPORTANT]
-> Perubahan di _template_ versi 2:
-> - Perintah `\verbinlinesnippet{}` dihapus karena tidak stabil. Gunakan `\inlinesnippet{}` sebagai gantinya.
-> - Sisipan blok kode program yang berintegrasi dengan `tcolorbox`. Dapat digunakan dengan _environment_:
->   - `lstcode` untuk blok kode tanpa keterangan
->   - `lstcodecap` untuk blok kode yang disertai keterangan
-> - Style kode bernomor
->   - `[style=numbered]` hanya untuk _environment_ `lstlisting`
->   - `[style=lstcodenumbered]` hanya untuk _environment_ `lstcode` dan `lstcodecap`
+!!! important "> Perubahan di _template_ versi 2:"
+    - Perintah `\verbinlinesnippet{}` dihapus karena tidak stabil. Gunakan `\inlinesnippet{}` sebagai gantinya.
+    - Sisipan blok kode program yang berintegrasi dengan `tcolorbox`. Dapat digunakan dengan _environment_:
+      - `lstcode` untuk blok kode tanpa keterangan
+      - `lstcodecap` untuk blok kode yang disertai keterangan
+    - Style kode bernomor
+      - `[style=numbered]` hanya untuk _environment_ `lstlisting`
+      - `[style=lstcodenumbered]` hanya untuk _environment_ `lstcode` dan `lstcodecap`
 
 # 1. Istilah Sistem, Baris Perintah, dan Kode Sebaris
 
@@ -31,8 +30,8 @@ sudah ketinggalan zaman.
 <img width="70%" src="https://github.com/user-attachments/assets/44f7cc56-742c-4962-a7ca-0996b43f45c2" />
 </p>
 
-> [!NOTE]
-> Perintah `\texttt` hanya mengubah _font_-nya menjadi _monospace_, tetapi tidak mengisolasi karakter yang memicu bentrok dengan bahasa kode LaTeX. Cara lain untuk menyisipkan istilah sistem atau baris perintah yang ramah untuk dilihat & disalin adalah dengan menggunakan perintah `\verb`.
+!!! note "Catatan"
+    Perintah `\texttt` hanya mengubah _font_-nya menjadi _monospace_, tetapi tidak mengisolasi karakter yang memicu bentrok dengan bahasa kode LaTeX. Cara lain untuk menyisipkan istilah sistem atau baris perintah yang ramah untuk dilihat & disalin adalah dengan menggunakan perintah `\verb`.
 
 ## 1.2 Teks _Monospace_ yang Aman dengan Karakter Kode LaTeX (`\verb`)
 
@@ -109,8 +108,8 @@ penggunaan penyimpanan secara detail per kontainer, Anda bisa menggunakan perint
 
 ## 1.4 Teks _Monospace_ Berbungkus Kotak Seperti _Markdown_ (`\inlinesnippet{}`)
 
-> [!IMPORTANT]
-> `\inlinesnippet` tidak mendukung _word-wrap_. Jadi, perhatikan panjang baris perintah yang Anda masukkan dengan hasil yang tampil di PDF kompilasi LaTeX supaya baris perintah tidak menembus margin kertas.
+!!! important "Penting"
+    `\inlinesnippet` tidak mendukung _word-wrap_. Jadi, perhatikan panjang baris perintah yang Anda masukkan dengan hasil yang tampil di PDF kompilasi LaTeX supaya baris perintah tidak menembus margin kertas.
 
 Istilah sistem dan baris perintah yang ditampilkan akan di-_highlight_ seolah-olah mirip _markdown_ `seperti teks ini`. Gunakan perintah `\inlinesnippet{}` untuk memakainya.
 
@@ -141,8 +140,8 @@ kita tidak lagi memakai \inlinesnippet{apt-get} karena perintah itu sudah keting
 
 _Environment_ `verbatim` digunakan untuk menampilkan teks apa adanya dengan sederhana, menggunakan _font monospace_, dan tidak ada pemrosesan warna atau nomor baris.
 
-> [!NOTE]
-> _Environment_ `verbatim` tidak mendukung pemutusan baris/_word-wrap_. Perhatikan lagi kode yang ditulis agar jangan terlalu lebar sampai menembus margin.
+!!! note "Catatan"
+    _Environment_ `verbatim` tidak mendukung pemutusan baris/_word-wrap_. Perhatikan lagi kode yang ditulis agar jangan terlalu lebar sampai menembus margin.
 
 > <picture>
 > <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/6e1ebaf8-2b21-43d4-8c7c-361563f31e8e" />
@@ -353,56 +352,54 @@ data:    Mon, 27 Aug 2012 00:33:00 GMT two
 <img width="70%" src="https://github.com/user-attachments/assets/8f8f492a-5a43-495e-a584-3b88b4ee733b" />
 </p>
 
-> [!IMPORTANT]
-> Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:
-> 
-> - `\citeA` (apacite), `\citet` (natbib), atau `\textcite` (biblatex murni) untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
-> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` (apacite), `\citealp` (natbib), atau `\nptextcite` (biblatex murni) untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
-> 
-> **Contoh di `reference.bib`: Sumber Kode dari GitHub Gist**
-> ```tex
-> @online{jlank-2012:sample-log-output,
->     author = {John Lancaster},
->     year = 2012,
->     month = aug,
->     day = 27,
->     title = {Sample log output},
->     publisher = {GitHub Gist},
->     url = {https://gist.github.com/jlank/3484684}
-> }
-> ```
-> 
-> **Contoh di Isian Dokumen**
-> ```tex
-> Lihatlah \autoref{code:port-firewall-terbuka}.
-> 
-> \begin{lstlisting}[caption={Daftar \textit{Port} yang Terbuka pada \textit{Firewall}}, label={code:port-firewall-terbuka}]
-> info:    Showing logs for out.js
-> data:    Mon, 27 Aug 2012 00:32:51 GMT one
-> data:    Mon, 27 Aug 2012 00:32:53 GMT one
-> data:    Mon, 27 Aug 2012 00:32:54 GMT one
-> ... 97 more lines
-> info:    Showing logs for out.js
-> data:    Mon, 27 Aug 2012 00:32:57 GMT two
-> data:    Mon, 27 Aug 2012 00:32:59 GMT two
-> data:    Mon, 27 Aug 2012 00:33:00 GMT two
-> ...97 more lines
-> \end{lstlisting}
-> \lstsource{\citeNP{jlank-2012:sample-log-output}} %<-- referensi silang sumber
-> ```
-> 
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/2f511b1f-29fa-44d8-9ff9-a166381dd238" />
-> </p>
+!!! important "> Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:"
+    - `\citeA` (apacite), `\citet` (natbib), atau `\textcite` (biblatex murni) untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+    - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+    - `\citeNP` (apacite), `\citealp` (natbib), atau `\nptextcite` (biblatex murni) untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+    
+    **Contoh di `reference.bib`: Sumber Kode dari GitHub Gist**
+    ```tex
+    @online{jlank-2012:sample-log-output,
+        author = {John Lancaster},
+        year = 2012,
+        month = aug,
+        day = 27,
+        title = {Sample log output},
+        publisher = {GitHub Gist},
+        url = {https://gist.github.com/jlank/3484684}
+    }
+    ```
+    
+    **Contoh di Isian Dokumen**
+    ```tex
+    Lihatlah \autoref{code:port-firewall-terbuka}.
+    
+    \begin{lstlisting}[caption={Daftar \textit{Port} yang Terbuka pada \textit{Firewall}}, label={code:port-firewall-terbuka}]
+    info:    Showing logs for out.js
+    data:    Mon, 27 Aug 2012 00:32:51 GMT one
+    data:    Mon, 27 Aug 2012 00:32:53 GMT one
+    data:    Mon, 27 Aug 2012 00:32:54 GMT one
+    ... 97 more lines
+    info:    Showing logs for out.js
+    data:    Mon, 27 Aug 2012 00:32:57 GMT two
+    data:    Mon, 27 Aug 2012 00:32:59 GMT two
+    data:    Mon, 27 Aug 2012 00:33:00 GMT two
+    ...97 more lines
+    \end{lstlisting}
+    \lstsource{\citeNP{jlank-2012:sample-log-output}} %<-- referensi silang sumber
+    ```
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/2f511b1f-29fa-44d8-9ff9-a166381dd238" />
+    </p>
 
 
 ## 2.3 _Listing_ Berintegrasi _Tcolorbox_ ![listings](https://img.shields.io/badge/listings-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslatewhite) ![tcolorbox](https://img.shields.io/badge/tcolorbox-package?style=flat-square&logo=hackthebox&logoColor=white&color=dodgerblue)
 
 _Listing_ dapat dipakaikan di dalam _Tcolorbox_ untuk mendekorasi blok kode dengan lebih bebas lagi. Gunakan blok kode seperti ini untuk menampilkan blok kode yang dikelilingi kotak dan _background_ berwarna samar.
 
-> [!NOTE]
-> Jika ingin digunakan dalam karya tulis ilmiah, diskusikan terlebih dulu dengan pembimbing Anda, lalu perlihatkan contoh hasil _Listing_ berintegrasi _Tcolorbox_ di bawah ini agar Anda tahu apakah sisipan blok kode seperti ini dibolehkan.
+!!! note "Catatan"
+    Jika ingin digunakan dalam karya tulis ilmiah, diskusikan terlebih dulu dengan pembimbing Anda, lalu perlihatkan contoh hasil _Listing_ berintegrasi _Tcolorbox_ di bawah ini agar Anda tahu apakah sisipan blok kode seperti ini dibolehkan.
 
 ### 2.3.1 _Tanpa Keterangan_
 
@@ -688,15 +685,13 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 
 ## 3.2 Memunculkan & Mengatur Tampilan Nomor Baris
 
-> [!NOTE]
-> 1. Pilih salah satu cara untuk memunculkan nomor baris `lstlisting` antara: 
->    
->    - Memakai pengaturan _style_ bernomor yang disediakan _template_, atau
->    - Memakai pengaturan `numbers=left` bawaan _Listing_
->
->    Jangan menggunakan dua-duanya.
->
-> 2. Jangan menggunakan pengaturan `numbers=left` untuk _environment_ `lstcode` atau `lstcodecap`
+!!! note "> 1. Pilih salah satu cara untuk memunculkan nomor baris `lstlisting` antara:"
+    - Memakai pengaturan _style_ bernomor yang disediakan _template_, atau
+       - Memakai pengaturan `numbers=left` bawaan _Listing_
+    
+       Jangan menggunakan dua-duanya.
+    
+    2. Jangan menggunakan pengaturan `numbers=left` untuk _environment_ `lstcode` atau `lstcodecap`
 
 ### 3.2.1 _Memunculkan Nomor Baris dengan Pengaturan Style Bernomor yang Disediakan Template (Disarankan)_
 
@@ -741,22 +736,20 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 <img width="70%" src="https://github.com/user-attachments/assets/9788ff14-30c8-4f9c-a47b-a9d1fb18bf63" />
 </p>
 
-> [!TIP]
-> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`
->
-> Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
-> 
-> ```tex
-> \lstset{
->     % pengaturan lainnya...,
->     style=numbered
-> }
-> ``` 
->
-> 1. Buka _file_ `main.tex` Anda
-> 2. _Scroll_ sampai menemui tanda komentar kode "Konfigurasi Sendiri" (sebelum `begin{document}`)
-> 3. Salin kode di atas ini, atau salin `style=numbered` saja jika sudah ada `\lstset`
-> 4. _Paste_/tempatkan di situ
+!!! tip "> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`"
+    Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
+    
+    ```tex
+    \lstset{
+        % pengaturan lainnya...,
+        style=numbered
+    }
+    ``` 
+    
+    1. Buka _file_ `main.tex` Anda
+    2. _Scroll_ sampai menemui tanda komentar kode "Konfigurasi Sendiri" (sebelum `begin{document}`)
+    3. Salin kode di atas ini, atau salin `style=numbered` saja jika sudah ada `\lstset`
+    4. _Paste_/tempatkan di situ
 
 #### _Listing_ Berintegrasi _Tcolorbox_
 
@@ -814,22 +807,20 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 <img width="70%" src="https://github.com/user-attachments/assets/de18194d-b7a1-4bfa-85f9-5b3d53955ae1" />
 </p>
 
-> [!TIP]
-> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ berintegrasi _Tcolorbox_ (`lstcode` atau `lstcodecap`)
->
-> Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
-> 
-> ```tex
-> \lstset{
->     % pengaturan lainnya...,
->     style=lstcodenumbered
-> }
-> ``` 
->
-> 1. Buka _file_ `main.tex` Anda
-> 2. _Scroll_ sampai menemui tanda komentar kode "Konfigurasi Sendiri" (sebelum `begin{document}`)
-> 3. Salin kode di atas ini, atau salin `style=lstcodenumbered` saja jika sudah ada `\lstset`
-> 4. _Paste_/tempatkan di situ
+!!! tip "> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ berintegrasi _Tcolorbox_ (`lstcode` atau `lstcodecap`)"
+    Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
+    
+    ```tex
+    \lstset{
+        % pengaturan lainnya...,
+        style=lstcodenumbered
+    }
+    ``` 
+    
+    1. Buka _file_ `main.tex` Anda
+    2. _Scroll_ sampai menemui tanda komentar kode "Konfigurasi Sendiri" (sebelum `begin{document}`)
+    3. Salin kode di atas ini, atau salin `style=lstcodenumbered` saja jika sudah ada `\lstset`
+    4. _Paste_/tempatkan di situ
 
 ### 3.2.2 _Memunculkan Nomor Baris dengan Pengaturan Bawaan Listing_
 
@@ -872,22 +863,20 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 <img width="70%" src="https://github.com/user-attachments/assets/dd279901-70d9-44b3-be61-d75306b89b40" />
 </p>
 
-> [!TIP]
-> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`
->
-> Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
-> 
-> ```tex
-> \lstset{
->     % pengaturan lainnya...,
->     numbers=left
-> }
-> ``` 
->
-> 1. Buka _file_ `main.tex` Anda
-> 2. _Scroll_ sampai menemui tanda komentar kode "Konfigurasi Sendiri" (sebelum `begin{document}`)
-> 3. Salin kode di atas ini, atau salin `numbers=left` saja jika sudah ada `\lstset`
-> 4. _Paste_/tempatkan di situ
+!!! tip "> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`"
+    Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
+    
+    ```tex
+    \lstset{
+        % pengaturan lainnya...,
+        numbers=left
+    }
+    ``` 
+    
+    1. Buka _file_ `main.tex` Anda
+    2. _Scroll_ sampai menemui tanda komentar kode "Konfigurasi Sendiri" (sebelum `begin{document}`)
+    3. Salin kode di atas ini, atau salin `numbers=left` saja jika sudah ada `\lstset`
+    4. _Paste_/tempatkan di situ
 
 ### 3.2.3 _Mengatur Ukuran, Jenis Huruf, dan Warna Nomor Baris_
 
@@ -1274,8 +1263,8 @@ Kepekatan warna dapat diatur dengan menulis `WARNA!ANGKA` (0 sampai 100). Misaln
 
 </details>
 
-> [!NOTE]
-> Pemilihan warna untuk membuat karya tulis ilmiah sebaiknya dibatasi dan jangan terlalu nge-jreng atau mencolok. Bila tidak yakin, pilih saja rentang warna dari hitam (`black`) sampai abu-abu yang sangat samar (`black!1` atau `gray!2`).
+!!! note "Catatan"
+    Pemilihan warna untuk membuat karya tulis ilmiah sebaiknya dibatasi dan jangan terlalu nge-jreng atau mencolok. Bila tidak yakin, pilih saja rentang warna dari hitam (`black`) sampai abu-abu yang sangat samar (`black!1` atau `gray!2`).
 
 <details>
 <summary><b>Contoh <i>Listing</i> Berbingkai Garis Atas dan Bawah, Warna Merah, Kepekatan 20%</b></summary>

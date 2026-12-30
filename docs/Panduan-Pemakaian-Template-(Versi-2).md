@@ -1,5 +1,5 @@
-> [!NOTE]
-> Anda sedang membaca panduan _template_ untuk versi 2. Jika masih menggunakan versi 1 (`1.3.2` atau di bawahnya), kunjungi panduan pemakaian _template_ versi 1.
+!!! note "Catatan"
+    Anda sedang membaca panduan _template_ untuk versi 2. Jika masih menggunakan versi 1 (`1.3.2` atau di bawahnya), kunjungi panduan pemakaian _template_ versi 1.
 
 Setelah membaca halaman Pengenalan LaTeX mengenai istilah-istilah dasarnya, kini Anda siap untuk menyusun dokumen LaTeX dengan _template_ ini.
 
@@ -410,8 +410,8 @@ Pilihan huruf (`mainfont`, `sansfont`, `monofont`) dimuat lewat _package_ yang b
 | `jetbrains` | `beramono` (pengganti) |
 | _(kosong)_ | Tidak ada _package_ tambahan |
  
-> [!NOTE]
-> Beberapa huruf digantikan dengan _package_ yang paling mendekati saat memakai `pdflatex` (misalnya `times`/`xits` sama-sama jatuh ke New TX, `aptos` ke Source Sans Pro, `calibri` ke Carlito, `consolas` ke Inconsolata, `jetbrains` ke Bera Mono), sesuai tabel padanan yang lebih lengkap di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
+!!! note "Catatan"
+    Beberapa huruf digantikan dengan _package_ yang paling mendekati saat memakai `pdflatex` (misalnya `times`/`xits` sama-sama jatuh ke New TX, `aptos` ke Source Sans Pro, `calibri` ke Carlito, `consolas` ke Inconsolata, `jetbrains` ke Bera Mono), sesuai tabel padanan yang lebih lengkap di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
  
 #### Untuk `xelatex`/`lualatex`
  
@@ -420,8 +420,8 @@ Pilihan huruf (`mainfont`, `sansfont`, `monofont`) dimuat lewat _package_ yang b
 | `fontspec` | Pembaca _font_ terinstal agar bisa memakai huruf sistem (`.otf`/`.ttf`) langsung lewat nama hurufnya. | [CTAN](https://www.ctan.org/pkg/fontspec) |
 | `unicode-math` | Menggunakan _font Unicode_ untuk matematika. | [CTAN](https://www.ctan.org/pkg/unicode-math) |
  
-> [!TIP]
-> Berbeda dari `pdflatex`, huruf yang dipilih di `xelatex`/`lualatex` (Times New Roman, XITS Math, EB Garamond, Aptos, Cascadia Code, dsb.) dimuat langsung sebagai huruf sistem (terinstal) lewat `\setmainfont`, `\setmathfont`, `\setsansfont`, dan `\setmonofont` dan tidak memakai _package_ CTAN terpisah seperti pada `pdflatex`. Karena itu, kualitas dan ketersediaan hurufnya bergantung pada apakah huruf tersebut sudah terpasang di komputer Anda. Panduan pemasangan huruf yang belum tersedia secara bawaan (seperti Aptos dan JetBrains Mono) ada di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
+!!! tip "Tips"
+    Berbeda dari `pdflatex`, huruf yang dipilih di `xelatex`/`lualatex` (Times New Roman, XITS Math, EB Garamond, Aptos, Cascadia Code, dsb.) dimuat langsung sebagai huruf sistem (terinstal) lewat `\setmainfont`, `\setmathfont`, `\setsansfont`, dan `\setmonofont` dan tidak memakai _package_ CTAN terpisah seperti pada `pdflatex`. Karena itu, kualitas dan ketersediaan hurufnya bergantung pada apakah huruf tersebut sudah terpasang di komputer Anda. Panduan pemasangan huruf yang belum tersedia secara bawaan (seperti Aptos dan JetBrains Mono) ada di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
 
 
 
@@ -477,34 +477,32 @@ Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda 
 %\lstlistoflistings
 ```
 
-> [!IMPORTANT]
-> Khusus Daftar Kode, Anda harus memuat _package_ `listings` terlebih dulu. Buka _file_ `main.tex`, temukan kode bagian ini dan muat _package_-nya dengan membuang _comment_ `\usepackage{listings}` menjadi seperti ini:
->
-> ```latex
-> %===========================================%
-> %     Package yang Aman untuk Dimatikan     %
-> %===========================================%
-> 
-> % --- Sisipan Kode Program [On/Off] ---
-> %
-> %     Environment yang terpengaruh:
-> %     - lstlisting --- Kode program berbentuk blok (codeblock)
-> %     - lstcode --- lstlisting yang terintegrasi tcolorbox
-> %
-> %     Perintah yang terpengaruh:
-> %     - lstinline --- Kode sebaris
-> %     - inlinesnippet --- Kode sebaris berwarna seperti
-> %                         markdown
-> %
-> \usepackage{listings}
-> ```
-> 
-> Setelahnya Daftar Kode baru bisa dimunculkan.
->
-> ```latex
-> % Daftar Kode/Listings
-> \lstlistoflistings
-> ```
+!!! important "> Khusus Daftar Kode, Anda harus memuat _package_ `listings` terlebih dulu. Buka _file_ `main.tex`, temukan kode bagian ini dan muat _package_-nya dengan membuang _comment_ `\usepackage{listings}` menjadi seperti ini:"
+    ```latex
+    %===========================================%
+    %     Package yang Aman untuk Dimatikan     %
+    %===========================================%
+    
+    % --- Sisipan Kode Program [On/Off] ---
+    %
+    %     Environment yang terpengaruh:
+    %     - lstlisting --- Kode program berbentuk blok (codeblock)
+    %     - lstcode --- lstlisting yang terintegrasi tcolorbox
+    %
+    %     Perintah yang terpengaruh:
+    %     - lstinline --- Kode sebaris
+    %     - inlinesnippet --- Kode sebaris berwarna seperti
+    %                         markdown
+    %
+    \usepackage{listings}
+    ```
+    
+    Setelahnya Daftar Kode baru bisa dimunculkan.
+    
+    ```latex
+    % Daftar Kode/Listings
+    \lstlistoflistings
+    ```
 
 ## Ragam Konfigurasi Bab Makalah
 
@@ -515,8 +513,8 @@ Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda 
 | Makalah Penelitian Biasa  | 4 | Pendahuluan, Metode, Temuan/Pembahasan, Penutup               |
 | Makalah Penelitian Formal | 5 | Pendahuluan, Kajian Pustaka, Metode, Pembahasan, Penutup      |
 
-> [!NOTE]
-> Konfigurasi 5 bab pada template Makalah ini berbeda dari template Makalah Lanjutan (Skripsi). Makalah Lanjutan dilengkapi rangkaian halaman peresmian (lembar pengesahan, lembar pernyataan, abstrak bermetadata, dsb.) yang tidak dimiliki Makalah biasa, serta halaman sampulnya dirancang untuk bisa menyesuaikan gaya selingkung Universitas Terbuka dan gaya selingkung standar bila digunakan sebagai basis oleh institusi lain. Template Makalah dibuat untuk kebutuhan tugas yang lebih umum.
+!!! note "Catatan"
+    Konfigurasi 5 bab pada template Makalah ini berbeda dari template Makalah Lanjutan (Skripsi). Makalah Lanjutan dilengkapi rangkaian halaman peresmian (lembar pengesahan, lembar pernyataan, abstrak bermetadata, dsb.) yang tidak dimiliki Makalah biasa, serta halaman sampulnya dirancang untuk bisa menyesuaikan gaya selingkung Universitas Terbuka dan gaya selingkung standar bila digunakan sebagai basis oleh institusi lain. Template Makalah dibuat untuk kebutuhan tugas yang lebih umum.
 
 _Template_ makalah ini menggunakan 4 bab dengan jenis Makalah Analitis, yang lumrah digunakan sebagai syarat penuntasan tugas mata kuliah wajib umum karena mengandalkan teori tambahan. _Template_ makalah juga menyediakan _file_ tambahan untuk bab Metode jika sewaktu-waktu dibutuhkan, baik untuk ditukarkan dengan Kajian Teori/Kajian Pustaka maupun dipakai bersamaan.
 
@@ -775,22 +773,20 @@ Isilah data-data penting yang dibutuhkan di dalam _file_ `variable.tex`. Isi var
 
 Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai dari judul karya tulis, mata kuliah, sesi, tugas, tutor, hingga informasi mahasiswa (Anda) sendiri.
 
-> [!TIP]
-> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini
-> 
-> ```tex
-> \newcommand{\emailKorespondensi}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
-> ```
-> 
-> Isian bawaan di atas akan memakai akun _e-campus_ berdasarkan Nomor Induk Mahasiswa. Jika Anda memiliki _e-mail_ pribadi ataupun spesial, Anda dapat menggantinya menjadi seperti contoh ini.
->
-> ```tex
-> \newcommand{\emailKorespondensi}{sandaruyoe13@gmail.com}
-> ```
->
-> ```tex
-> \newcommand{\emailKorespondensi}{yoe@ecampus.ut.ac.id}
-> ```
+!!! tip "> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini"
+    ```tex
+    \newcommand{\emailKorespondensi}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
+    ```
+    
+    Isian bawaan di atas akan memakai akun _e-campus_ berdasarkan Nomor Induk Mahasiswa. Jika Anda memiliki _e-mail_ pribadi ataupun spesial, Anda dapat menggantinya menjadi seperti contoh ini.
+    
+    ```tex
+    \newcommand{\emailKorespondensi}{sandaruyoe13@gmail.com}
+    ```
+    
+    ```tex
+    \newcommand{\emailKorespondensi}{yoe@ecampus.ut.ac.id}
+    ```
 
 
 ## Mulai Menulis di _File_ `.tex` dalam _Folder_ `section`

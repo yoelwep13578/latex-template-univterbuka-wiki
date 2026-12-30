@@ -132,11 +132,9 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Spasi besar empat | `\quad` | <img alt="quad-space" src="https://github.com/user-attachments/assets/3aed1947-0abd-459a-87a9-89553d9b0dc4" /> |
 | Spasi negatif | `\!` | <img alt="neg-space" src="https://github.com/user-attachments/assets/e83845e0-dfd3-43cd-81ce-2e2c5d32d8b4" /> |
 
-> [!NOTE]
-> Saat menggunakan simbol koma `,` untuk memisahkan bilangan desimal, gunakanlah `{,}` agar tidak ada spasi tambahan setelah tanda koma.
->
-> - Menulis `9,95\%` akan menghasilkan 9, 95%
-> - Menulis `9{,}95\%` akan menghasilkan 9,95%
+!!! note "> Saat menggunakan simbol koma `,` untuk memisahkan bilangan desimal, gunakanlah `{,}` agar tidak ada spasi tambahan setelah tanda koma."
+    - Menulis `9,95\%` akan menghasilkan 9, 95%
+    - Menulis `9{,}95\%` akan menghasilkan 9,95%
 
 ## Aturan Dasar: Tulisan _Italic_ Hanya untuk Variabel
 
@@ -175,12 +173,10 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 ![](https://latex.codecogs.com/svg.latex?\mathrm{c}) | Kecepatan Cahaya | `\mathrm{c}` | `\upc`
 ![](https://latex.codecogs.com/svg.latex?m_\mathrm{e}) | Massa Elektron | `_\mathrm{e}` | `_\upe`
 
-> [!TIP]
-> Untuk huruf lain, Anda dapat memakai:
-> 
-> - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
-> - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
-> - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
+!!! tip "> Untuk huruf lain, Anda dapat memakai:"
+    - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
+    - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
+    - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
 
 ### _Operator Ditulis Tegak_
 
@@ -213,12 +209,10 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Im}) atau ![](https://latex.codecogs.com/svg.latex?\Im) | Bagian Imajiner | `\mathrm{Im}`/`\Im` |
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Res}) | Residu | `\mathrm{Res}` | 
 
-> [!TIP]
-> Untuk huruf lain, Anda dapat memakai:
-> 
-> - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
-> - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
-> - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
+!!! tip "> Untuk huruf lain, Anda dapat memakai:"
+    - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
+    - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
+    - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
 
 ### _Unit/Satuan Pengukuran Ditulis Tegak_
 
@@ -277,8 +271,8 @@ Matematika \(\displaystyle \int 6x + 2\, \mathrm{d}x\) dalam kalimat sebaris.
 <img width="70%" src="https://github.com/user-attachments/assets/56a52521-ea5a-46fc-98bf-8d6aa839731b" />
 </p>
 
-> [!NOTE]
-> _Inline math displaystyle_ hanya bagus untuk ditulis di kalimat pendek satu baris.
+!!! note "Catatan"
+    _Inline math displaystyle_ hanya bagus untuk ditulis di kalimat pendek satu baris.
 
 ```latex
 Ini adalah contoh pecahan biasa \(\displaystyle \frac{1}{2}\) dalam kalimat. Ini adalah contoh pendekatan limit \(\displaystyle \lim_{x \to 2} 3x^2 + 2x + 1\). Ini adalah contoh integral \(\displaystyle \int 6x + 2\, \mathrm{d}x\). Ini adalah contoh notasi penjumlahan \(\displaystyle \sum^{3}_{i = 1} (2i - 1)\). Ini adalah paragraf biasa yang dapat Anda baca untuk membandingkan perubahan jarak barisannya. Penulisan matematika yang bijak di dalam paragraf adalah menggunakan mode \textit{inline}, sebab simbol-simbol besar akan diperkecil sehingga tidak menggeser jarak baris yang ada.
@@ -355,17 +349,15 @@ Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi
 <img width="70%" src="https://github.com/user-attachments/assets/4ed6b35d-401a-4137-a29b-359c27add06a" />
 </p>
 
-> [!IMPORTANT]
-> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
-> 
-> - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
-> - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
-> - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
->
-> Untuk memenuhi aturan di atas, silakan gunakan:
-> 
-> - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
-> - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
+!!! important "> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika."
+    - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
+    - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
+    - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
+    
+    Untuk memenuhi aturan di atas, silakan gunakan:
+    
+    - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
+    - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
 
 #### Tidak Bernomor
 
@@ -456,17 +448,15 @@ Turunan pertama \(f(x) = 3x^2 + 5x − 7\) dapat ditentukan dengan:
 <img width="70%" src="https://github.com/user-attachments/assets/f30ffa28-a55b-4a2a-accd-54c09bd793b4" />
 </p>
 
-> [!IMPORTANT]
-> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
-> 
-> - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
-> - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
-> - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
->
-> Untuk memenuhi aturan di atas, silakan gunakan:
-> 
-> - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
-> - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
+!!! important "> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika."
+    - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
+    - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
+    - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
+    
+    Untuk memenuhi aturan di atas, silakan gunakan:
+    
+    - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
+    - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
 
 #### Tidak Bernomor
 

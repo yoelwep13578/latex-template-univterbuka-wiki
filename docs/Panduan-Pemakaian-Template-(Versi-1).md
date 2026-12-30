@@ -164,10 +164,8 @@ Isian _folder template_ yang telah Anda siapkan sebelumnya akan terlihat seperti
 | `lastpage` | Digunakan untuk mengetahui nomor halaman terakhir dari dokumen. | [CTAN](https://www.ctan.org/pkg/lastpage) |
 | `tcolorbox` | Membuat _box_ dan _frame_ dengan teks di dalamnya. | [CTAN](https://ctan.org/pkg/tcolorbox) |
 
-> [!NOTE]
-> Di versi _template_ saat ini, ada beberapa _package_ yang di-_comment_ karena kurang diperlukan, namun Anda tetap bisa memuat _package_ tersebut saat benar-benar diperlukan.
-> 
-> - `lstfiracode` tidak dimuat sejak adanya perubahan _typeface/font monospace_ bawaan menjadi Latin Modern Mono.
+!!! note "> Di versi _template_ saat ini, ada beberapa _package_ yang di-_comment_ karena kurang diperlukan, namun Anda tetap bisa memuat _package_ tersebut saat benar-benar diperlukan."
+    - `lstfiracode` tidak dimuat sejak adanya perubahan _typeface/font monospace_ bawaan menjadi Latin Modern Mono.
 
 
 # Penyetelan _Template_ Sederhana
@@ -246,14 +244,12 @@ Kode di atas terdiri dari setelan _font_ utama/serif, _font sans-serif_, _font m
   %\setmainfont{XITS}                           % Alternatif Mirip TNR (ada di TeXLive)
 
   ```
-> [!CAUTION]
-> Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**.
-> 
-> <p align="center">
-> <img width="60%" src="https://github.com/user-attachments/assets/d11a798f-bf9d-41b3-8d89-1f74b8597b48" />
-> </p>
-> 
-> Jika hasil kompilasinya menunjukkan huruf `fi` yang bertabrakan (seperti gambar di atas), sebaiknya Anda ganti dengan _typeface/font_ alternatif yang serupa.
+!!! caution "> Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**."
+    <p align="center">
+    <img width="60%" src="https://github.com/user-attachments/assets/d11a798f-bf9d-41b3-8d89-1f74b8597b48" />
+    </p>
+    
+    Jika hasil kompilasinya menunjukkan huruf `fi` yang bertabrakan (seperti gambar di atas), sebaiknya Anda ganti dengan _typeface/font_ alternatif yang serupa.
 
 - **Computer Modern Roman**. CMR adalah _typeface/font_ _default_-nya LaTeX (yang masih murni). Untuk memilih Computer Modern Roman, berikan tanda `%` pada semua _typeface/font_ yang tersedia sehingga kodenya menjadi seperti ini.
 
@@ -645,8 +641,8 @@ Anda dapat memilih penomoran _alphanumeric_ dengan membuang tanda `%` pada `\inp
 
 ### _Alphanuneric Numbering Big First_
 
-> [!NOTE]
-> Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
+!!! note "Catatan"
+    Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
 
 Penomoran _alphanumeric big first_ hanyalah _alphanumeric_ dengan ukuran _font heading level_ 1 yang dibuat besar.
 
@@ -708,8 +704,8 @@ Anda dapat memilih penomoran _multilevel_ dengan membuang tanda `%` pada `\input
 
 ### _Multilevel Numbering Big First_
 
-> [!NOTE]
-> Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
+!!! note "Catatan"
+    Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
 
 Penomoran _multilevel big first_ hanyalah _multilevel_ dengan ukuran _font heading level_ 1 yang dibuat besar.
 
@@ -733,8 +729,8 @@ Anda dapat memilih penomoran _multilevel big first_ dengan membuang tanda `%` pa
 
 ### _Low Level Numbering_
 
-> [!NOTE]
-> Penomoran _low level_ hanya tersedia untuk _template_ Artikel Ilmiah.
+!!! note "Catatan"
+    Penomoran _low level_ hanya tersedia untuk _template_ Artikel Ilmiah.
 
 Pada penomoran _low level_, semua _heading_ yang tidak berparagraf tidak memiliki nomor, sedangkan penomoran hanya dipakai untuk _heading_ berparagraf.
 
@@ -814,8 +810,8 @@ Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
 `\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
 
 
-> [!NOTE]
-> Penerjemahan istilah dan singkatan APA dalam Bahasa Indonesia bersifat tidak sempurna. Contohnya bilangan ordinal pada `1st ed.`, `2nd ed.`, `3rd ed.`, `4th ed.` akan tetap tampil seperti itu.
+!!! note "Catatan"
+    Penerjemahan istilah dan singkatan APA dalam Bahasa Indonesia bersifat tidak sempurna. Contohnya bilangan ordinal pada `1st ed.`, `2nd ed.`, `3rd ed.`, `4th ed.` akan tetap tampil seperti itu.
 
 Untuk memakai APA Bahasa Indonesia, buatlah kodenya menjadi seperti ini.
 
@@ -960,8 +956,8 @@ Sedangkan pada _template_ **Artikel Ilmiah**, bagian `variable.tex` yang perlu d
 \newcommand{\emailDosen}{bowo@ecampus.ut.ac.id}
 ```
 
-> [!NOTE]
-> Anda tidak perlu mengubah isi variabel `\judul` pada _template_ **Lembar Jawaban Diskusi** dan **Buku Tugas Tutorial**.
+!!! note "Catatan"
+    Anda tidak perlu mengubah isi variabel `\judul` pada _template_ **Lembar Jawaban Diskusi** dan **Buku Tugas Tutorial**.
 
 > Format perintahnya adalah seperti ini.
 > ```tex
@@ -977,22 +973,20 @@ Sedangkan pada _template_ **Artikel Ilmiah**, bagian `variable.tex` yang perlu d
 
 Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai dari judul karya tulis, mata kuliah, sesi, tugas, tutor, hingga informasi mahasiswa (Anda) sendiri.
 
-> [!TIP]
-> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini
-> 
-> ```tex
-> \newcommand{\emailMahasiswa}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
-> ```
-> 
-> Isian bawaan di atas akan memakai akun _e-campus_ berdasarkan Nomor Induk Mahasiswa. Jika Anda memiliki _e-mail_ pribadi ataupun spesial, Anda dapat menggantinya menjadi seperti contoh ini.
->
-> ```tex
-> \newcommand{\emailMahasiswa}{sandaruyoe13@gmail.com}
-> ```
->
-> ```tex
-> \newcommand{\emailMahasiswa}{yoe@ecampus.ut.ac.id}
-> ```
+!!! tip "> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini"
+    ```tex
+    \newcommand{\emailMahasiswa}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
+    ```
+    
+    Isian bawaan di atas akan memakai akun _e-campus_ berdasarkan Nomor Induk Mahasiswa. Jika Anda memiliki _e-mail_ pribadi ataupun spesial, Anda dapat menggantinya menjadi seperti contoh ini.
+    
+    ```tex
+    \newcommand{\emailMahasiswa}{sandaruyoe13@gmail.com}
+    ```
+    
+    ```tex
+    \newcommand{\emailMahasiswa}{yoe@ecampus.ut.ac.id}
+    ```
 
 ## Mulai Menulis di _File_ `.tex` dalam _Folder_ `section`
 
@@ -1153,18 +1147,16 @@ Tulis di sini.
 \vfill
 ```
 
-> [!CAUTION]
-> Jangan hapus bagian akhir ini karena digunakan untuk menampilkan nama kota, tanggal, dan nama Anda.
-> 
-> ```tex
-> \vfill
-> \hfill \daearhMahasiswa, \tanggalLengkap
-> 
-> \linesskip{1}
-> 
-> \hfill \namaMahasiswa
-> \vfill
-> ```
+!!! caution "> Jangan hapus bagian akhir ini karena digunakan untuk menampilkan nama kota, tanggal, dan nama Anda."
+    ```tex
+    \vfill
+    \hfill \daearhMahasiswa, \tanggalLengkap
+    
+    \linesskip{1}
+    
+    \hfill \namaMahasiswa
+    \vfill
+    ```
 
 
 ### Pendahuluan, Kajian Teori, Pembahasan, Penutup, dan Bagian Lainnya
@@ -1181,32 +1173,26 @@ Tulis di sini.
 
 ```
 
-> [!TIP]
-> Untuk _template_ **Makalah**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini.
-> 
-> ```tex
-> \chapter{Kajian Teori}
-> ```
-> 
-> Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
+!!! tip "> Untuk _template_ **Makalah**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini."
+    ```tex
+    \chapter{Kajian Teori}
+    ```
+    
+    Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
 
-> [!TIP]
-> Untuk _template_ **Artikel**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini.
-> 
-> ```tex
-> \section{Kajian Teori}
-> ```
-> 
-> Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
+!!! tip "> Untuk _template_ **Artikel**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini."
+    ```tex
+    \section{Kajian Teori}
+    ```
+    
+    Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
 
-> [!TIP]
-> Untuk _template_ **Artikel Ilmiah**, ada kalanya bagian kedua memakai nama **Kerangka Pikir**, **Kajian Pustaka**, **Kajian Teori**, atau lainnya alih-alih **Metode**. Nama bagian tersebut berada di baris 1 seperti ini.
-> 
-> ```tex
-> \section{Metode}
-> ```
-> 
-> Anda dapat mengganti `Metode` dengan nama lain sesuai keperluan.
+!!! tip "> Untuk _template_ **Artikel Ilmiah**, ada kalanya bagian kedua memakai nama **Kerangka Pikir**, **Kajian Pustaka**, **Kajian Teori**, atau lainnya alih-alih **Metode**. Nama bagian tersebut berada di baris 1 seperti ini."
+    ```tex
+    \section{Metode}
+    ```
+    
+    Anda dapat mengganti `Metode` dengan nama lain sesuai keperluan.
 
 ---
 
