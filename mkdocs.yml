@@ -6,13 +6,21 @@ theme:
   name: material
   language: id
   palette:
-    - scheme: default
+    - media: "(prefers-color-scheme)"
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/contrast-circle
+        name: Otomatis
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: indigo
       accent: indigo
       toggle:
         icon: octicons/sun-16
         name: Mode gelap
-    - scheme: slate
+    - media: "(prefers-color-scheme: light)"
+      scheme: slate
       primary: indigo
       accent: indigo
       toggle:
@@ -23,6 +31,8 @@ theme:
     - navigation.tracking
     - navigation.expand
     - navigation.indexes
+    - navigation.top
+    - navigation.footer
     - content.code.copy
     - content.code.annotate
     - toc.follow
