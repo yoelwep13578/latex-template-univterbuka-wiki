@@ -352,7 +352,9 @@ Gambar 5.1   Prototipe Desain Rekayasa Lampu Lalu Lintas dengan Penghitung Waktu
              Mundur  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
 ```
 
-!!! tip "> Label sebaiknya tidak perlu dimunculkan dalam Daftar Gambar, Tabel, Kode, atau Lampiran. Bila halaman sudah tertulis "Daftar Gambar", isi di dalamnya sudah pasti berhubungan dengan gambar sehingga nomor sisipan seperti 2.1 tanpa tambahan tulisan "Gambar" sudah jelas maksudnya."
+!!! tip "Tips"
+    Label sebaiknya tidak perlu dimunculkan dalam Daftar Gambar, Tabel, Kode, atau Lampiran. Bila halaman sudah tertulis "Daftar Gambar", isi di dalamnya sudah pasti berhubungan dengan gambar sehingga nomor sisipan seperti 2.1 tanpa tambahan tulisan "Gambar" sudah jelas maksudnya.
+    
     Abaikan saran ini jika bertentangan dengan gaya selingkung atau arahan pembimbing.
 
 
@@ -363,7 +365,9 @@ Gambar 5.1   Prototipe Desain Rekayasa Lampu Lalu Lintas dengan Penghitung Waktu
 
 ## Pilihan Huruf Utama (Roman) --- `mainfont`
 
-!!! note "> Huruf utama dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf utama, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`."
+!!! note "Catatan"
+    Huruf utama dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf utama, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
+    
     | Huruf di `lualatex`         | Pengganti untuk `pdflatex` |
     |:----------------------------|:---------------------------|
     | Times Roman/Times New Roman | New TX                     |
@@ -387,7 +391,9 @@ Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga iku
 <img alt="Font Times New Roman" src="https://github.com/user-attachments/assets/9535612f-10c3-4519-bf4f-4dcacae29f80" />
 </p>
 
-!!! caution "> Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**."
+!!! caution "Waspada"
+    Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**.
+    
     <p align="center">
     <img width="60%" src="https://github.com/user-attachments/assets/d11a798f-bf9d-41b3-8d89-1f74b8597b48" />
     </p>
@@ -441,7 +447,9 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 ### _Garamond_ --- `garamond` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
-!!! note "> Huruf Garamond pada _template_ ini digantikan dengan EB Garamond."
+!!! note "Catatan"
+    Huruf Garamond pada _template_ ini digantikan dengan EB Garamond.
+    
     <details>
     <summary><i>Mengapa template ini tidak memakai Garamond bawaan komputer Windows?</i></summary>
     
@@ -626,7 +634,9 @@ Pengaturan huruf Times New Roman bawaan komputer yang disiapkan _template_ ini m
 
 ## Pilihan Huruf _Sans Serif_ --- `sansfont`
 
-!!! note "> Huruf _sans serif_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _sans serif_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`."
+!!! note "Catatan"
+    Huruf _sans serif_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _sans serif_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
+    
     | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
     |:--------------------|:---------------------------|
     | Aptos               | Source Sans Pro            |
@@ -638,7 +648,9 @@ Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, langkah-langkah, a
 
 Huruf bawaan yang dipilih pada Microsoft Office versi terbaru.
 
-!!! note "> Aptos hanya tersedia dalam Microsoft Office _Cloud_. Jika memakai `lualatex`, Aptos harus diinstal sendiri di komputer."
+!!! note "Catatan"
+    Aptos hanya tersedia dalam Microsoft Office _Cloud_. Jika memakai `lualatex`, Aptos harus diinstal sendiri di komputer.
+    
     <details>
     <summary>Panduan pemasangan ke komputer</summary>
     
@@ -749,7 +761,9 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Office terdahulu.
 
 ## Pilihan Huruf _Mono_ --- `monofont`
 
-!!! note "> Huruf _monospace_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _monospace_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`."
+!!! note "Catatan"
+    Huruf _monospace_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _monospace_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
+    
     | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
     |:--------------------|:---------------------------|
     | Courier New         | Courier                    |
@@ -835,7 +849,9 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 ### _JetBrains Mono_ --- `jetbrains`
 
-!!! important "> Jika memakai `lualatex`, JetBrains Mono harus diinstal sendiri di komputer."
+!!! important "Penting"
+    Jika memakai `lualatex`, JetBrains Mono harus diinstal sendiri di komputer.
+    
     <details>
     <summary>Panduan pemasangan ke komputer</summary>
     
@@ -924,7 +940,8 @@ indent=50pt
 \documentclass[indent=1cm]{artikelmakalah}
 ```
 
-!!! tip "> Ukuran _indent_ yang umum dipakai biasanya seperti ini:"
+!!! tip "Tips"
+    Ukuran _indent_ yang umum dipakai biasanya seperti ini:
     - `0.5in` atau `1.27cm` seperti standar APA _Style_ dan karya tulis pada umumnya.
     - `1cm` seperti format jurnal ilmiah, makalah, atau panduan penulisan spesifik dari institusi tertentu.
     - `0.6cm`-`0.8cm` bila ingin membuat paragrafnya terlihat lebih padat.
@@ -937,7 +954,9 @@ _Link_ atau URL pada LaTeX biasanya menggunakan huruf _monospace_ supaya teksnya
 
 `urlroman` digunakan untuk memaksa _link_ atau URL menggunakan huruf utama.
 
-!!! tip "> Ada baiknya _link_/URL tetap ditampilkan dengan huruf _monospace_ agar memudahkan orang membaca teks dari kertas atau layar untuk diketikkan kembali. Huruf _monospace_ juga disarankan untuk menulis alamat _email_."
+!!! tip "Tips"
+    Ada baiknya _link_/URL tetap ditampilkan dengan huruf _monospace_ agar memudahkan orang membaca teks dari kertas atau layar untuk diketikkan kembali. Huruf _monospace_ juga disarankan untuk menulis alamat _email_.
+    
     _Masih belum yakin?_ Coba lihatlah perbandingan ini manakah teks yang paling ramah untuk diteliti, dari huruf besar, huruf kecil, angka, dan tanda baca.
     
     | Teks Normal | Teks _Monospace_ |
@@ -992,7 +1011,8 @@ Anda dapat melihat gambaran _microtype_ di bawah ini. Sebelah kiri tidak menggun
 
 <p align="center">Sumber: <a href="https://setyourtext.com/en/blog/microtypography">Set your Text</a></p>
 
-!!! caution "> - Karena _microtype_ mengoptimalkan spasi kata untuk mencegah ruang kosong berlebih, panjang dokumen Anda bisa menyusut. Hal ini perlu diwaspadai jika Anda mengejar batas minimal halaman pengerjaan tugas, makalah, atau skripsi."
+!!! caution "Waspada"
+    - Karena _microtype_ mengoptimalkan spasi kata untuk mencegah ruang kosong berlebih, panjang dokumen Anda bisa menyusut. Hal ini perlu diwaspadai jika Anda mengejar batas minimal halaman pengerjaan tugas, makalah, atau skripsi.
     - Waktu kompilasi bisa lebih lama, kurang cocok digunakan saat Anda masih mengerjakan dokumen. Gunakanlah _microtype_ saat dokumen Anda sudah selesai (_final_) dan siap diserahkan.
 
 
@@ -1196,7 +1216,9 @@ Selayaknya LaTeX yang menjadi penerus modern dari TeX, ada pula mesin pengolah `
 
 > Anda dibolehkan memakai BibLaTeX jika karya tulisnya mulai dibuat dengan tangan Anda sendiri, dihasilkan dengan perangkat sendiri, dan hanya diserahkan dalam hasil jadinya saja (PDF). Akan tetapi, jangan coba-coba pakai BibLaTeX jika pada akhirnya Anda disuruh menyerahkan transkrip LaTeX untuk diterbitkan.
 
-!!! important "> BibLaTeX membutuhkan Biber sebagai _backend_ pemrosesnya. Pastikan Anda memiliki Biber di distribusi LaTeX dan mengatur di _LaTeX editor_ agar _bibliography manager_-nya memakai Biber."
+!!! important "Penting"
+    BibLaTeX membutuhkan Biber sebagai _backend_ pemrosesnya. Pastikan Anda memiliki Biber di distribusi LaTeX dan mengatur di _LaTeX editor_ agar _bibliography manager_-nya memakai Biber.
+    
     <details>
     <summary>Cara instal Biber di MikTeX (Windows)</summary>
     

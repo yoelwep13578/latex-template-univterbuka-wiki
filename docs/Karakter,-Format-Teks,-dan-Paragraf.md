@@ -160,7 +160,9 @@ Untuk membuat teks bergaris bawah, gunakan perintah `\underline`.
 <img width="70%" src="https://github.com/user-attachments/assets/a4705744-d53f-4fa6-88c6-03a6423109e2" />
 </p>
 
-!!! note "> Huruf-huruf _descender_ seperti g, j, p, q, dan y akan mendorong garisnya lebih ke bawah lagi sehingga garisnya tidak memiliki posisi ketinggian yang sama dengan lainnya."
+!!! note "Catatan"
+    Huruf-huruf _descender_ seperti g, j, p, q, dan y akan mendorong garisnya lebih ke bawah lagi sehingga garisnya tidak memiliki posisi ketinggian yang sama dengan lainnya.
+    
     Untuk mengatasi masalah ini, gunakan perintah `\smash`, baik pada huruf _descender_ saja maupun untuk semua teks yang bergaris bawah.
     
     ```tex
@@ -305,7 +307,9 @@ Teks ini adalah baris ketiga.
 <img width="70%" src="https://github.com/user-attachments/assets/aa36f114-771e-4299-9524-859cda64d7d3" />
 </p>
 
-!!! caution "> `\linebreak` dapat merusak tampilan spasi saat digunakan pada kalimat yang terlalu pendek."
+!!! caution "Waspada"
+    `\linebreak` dapat merusak tampilan spasi saat digunakan pada kalimat yang terlalu pendek.
+    
     ```tex
     Teks ini adalah baris pertama. \linebreak
     Teks ini adalah baris kedua. \linebreak

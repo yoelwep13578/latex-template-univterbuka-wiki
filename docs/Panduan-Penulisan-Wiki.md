@@ -1,5 +1,20 @@
 Halaman ini adalah pedoman penulisan wiki pada repositori ini agar dapat tampil dengan baik di Markdown GitHub dan di MkDocs.
 
+Tes _heading_.
+
+# Heading _Level_ 1 Tampil Begini
+
+## Heading _Level_ 2 Tampil Begini
+
+### Heading _Level_ 3 Tampil Begini
+
+#### Heading _Level_ 4 Tampil Begini
+
+##### Heading _Level_ 5 Tampil Begini
+
+###### Heading _Level_ 6 Tampil Begini
+
+
 # _Alternative Align Style_
 
 ## Imitasi dan Polos
@@ -99,35 +114,44 @@ Halaman ini adalah pedoman penulisan wiki pada repositori ini agar dapat tampil 
 
 ### Bawaan
 
-!!! tip ">"
+!!! tip "Tips"
+    
     Tip/saran tampil seperti ini
 
-!!! note ">"
+!!! note "Catatan"
+    
     Catatan tampil seperti ini
 
-!!! warning ">"
+!!! warning "Peringatan"
+    
     Peringatan biasa tampil seperti ini
 
-!!! caution ">"
+!!! caution "Waspada"
+    
     Peringatan waspada tampil seperti ini
 
-!!! important ">"
+!!! important "Penting"
+    
     Peringatan penting tampil seperti ini
 
 ### Tambahan untuk di MkDocs
 
 #### Syntax GFM
 
-!!! format ">"
+!!! format "Format"
+    
     Format tampil seperti ini
 
-!!! syntax ">"
+!!! syntax "Sintaks"
+    
     Bentuk sintaks tampil seperti ini
 
-!!! default-settings ">"
+!!! default-settings "Pengaturan Bawaan"
+    
     Pengaturan bawaan tampil seperti ini
 
-!!! requirements ">"
+!!! requirements "Persyaratan"
+    
     Persyaratan tampil seperti ini
 
 #### Syntax MkDocs

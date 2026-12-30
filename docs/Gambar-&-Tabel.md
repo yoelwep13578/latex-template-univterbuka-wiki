@@ -210,7 +210,9 @@ Lihatlah \autoref{fig:rel-kereta}.
 <img width="70%" src="https://github.com/user-attachments/assets/83b86761-c483-44f4-9867-0e114a34a464" />
 </p>
 
-!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber gambar harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia gambar di dalam daftar pustaka, kemudian referensikan silang di dalam `\figuresource` dengan perintah:"
+!!! caution "Waspada"
+    Dalam aturan penulisan karya tulis ilmiah, sumber gambar harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia gambar di dalam daftar pustaka, kemudian referensikan silang di dalam `\figuresource` dengan perintah:
+    
     - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
     - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
     - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
@@ -646,7 +648,9 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/fade5252-57bc-43da-8533-eb8b42de051b" />
 </p>
 
-!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+!!! caution "Waspada"
+    Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+    
     - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
     - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
     - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
@@ -1066,7 +1070,9 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/8a25d0cf-bbe5-44a5-8bc2-5dcc8205a399" />
 </p>
 
-!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+!!! caution "Waspada"
+    Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+    
     - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
     - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
     - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
@@ -1318,7 +1324,9 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/2896bc60-a2a5-45aa-9fdb-d667dbe0ecca" />
 </p>
 
-!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+!!! caution "Waspada"
+    Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+    
     - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
     - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
     - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
@@ -1561,7 +1569,9 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 <img width="70%" src="https://github.com/user-attachments/assets/1bc31096-e196-4557-9d6d-14c26acf97f5" />
 </p>
 
-!!! caution "> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:"
+!!! caution "Waspada"
+    Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+    
     - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
     - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
     - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024

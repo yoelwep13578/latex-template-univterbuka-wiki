@@ -477,7 +477,9 @@ Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda 
 %\lstlistoflistings
 ```
 
-!!! important "> Khusus Daftar Kode, Anda harus memuat _package_ `listings` terlebih dulu. Buka _file_ `main.tex`, temukan kode bagian ini dan muat _package_-nya dengan membuang _comment_ `\usepackage{listings}` menjadi seperti ini:"
+!!! important "Penting"
+    Khusus Daftar Kode, Anda harus memuat _package_ `listings` terlebih dulu. Buka _file_ `main.tex`, temukan kode bagian ini dan muat _package_-nya dengan membuang _comment_ `\usepackage{listings}` menjadi seperti ini:
+    
     ```latex
     %===========================================%
     %     Package yang Aman untuk Dimatikan     %
@@ -773,7 +775,9 @@ Isilah data-data penting yang dibutuhkan di dalam _file_ `variable.tex`. Isi var
 
 Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai dari judul karya tulis, mata kuliah, sesi, tugas, tutor, hingga informasi mahasiswa (Anda) sendiri.
 
-!!! tip "> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini"
+!!! tip "Tips"
+    Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini
+    
     ```tex
     \newcommand{\emailKorespondensi}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
     ```

@@ -56,7 +56,9 @@ Pada _template_ ini, langkah 2 dapat disederhanakan dengan memasang setelan `bib
 
 ### _Cara Memakai BibLaTeX (termasuk_ `biblatex-apa`, `biblatex-ieee`_)_
 
-!!! important "> Penyediaan BibLaTeX pada _template_ ini memerlukan mesin pemroses Biber, jadi pastikan dulu bahwa Biber sudah terpasang."
+!!! important "Penting"
+    Penyediaan BibLaTeX pada _template_ ini memerlukan mesin pemroses Biber, jadi pastikan dulu bahwa Biber sudah terpasang.
+    
     <details>
     <summary>Cara instal Biber di MikTeX (Windows)</summary>
     
@@ -829,7 +831,9 @@ Langkah untuk memperoleh kode Bib dari pustaka/referensi biasanya seperti ini:
 3. Pilih format BibTeX (.bib).
 4. Salin kodenya ke dalam _file_ `reference.bib`.
 
-!!! note "> Sebagian aplikasi _reference manager_ akan menambahkan `file` di dalam kodenya seperti ini."
+!!! note "Catatan"
+    Sebagian aplikasi _reference manager_ akan menambahkan `file` di dalam kodenya seperti ini.
+    
     ```
     @article{amin1993Jump,
         ....
@@ -1147,7 +1151,9 @@ _Bahasa Indonesia_
 
 Tesis magister menggunakan _entry_ `@mastersthesis`.
 
-!!! note "> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal."
+!!! note "Catatan"
+    Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal.
+    
     **Ciri Utama**: Tersedia di repositori kampus (seperti _e-prints_), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
     
     Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
@@ -1198,7 +1204,9 @@ di Bursa Efek Jakarta_ (Tesis magister tidak diterbitkan). Universitas Terbuka.
 
 Disertasi doktor menggunakan _entry_ `@phdthesis`.
 
-!!! note "> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal."
+!!! note "Catatan"
+    Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal.
+    
     **Ciri Utama**: Tersedia di repositori kampus (seperti e-prints), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
     
     Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
@@ -1587,7 +1595,9 @@ _Bahasa Indonesia_
 
 Sebelum masuk ke perintah-perintah sitasi, ada dua hal penting soal kompatibilitas perintah sitasi di _template_ ini.
 
-!!! important "> **Perintah `natbib` dapat dipakai di BibTeX atau BibLaTeX.**"
+!!! important "Penting"
+    **Perintah `natbib` dapat dipakai di BibTeX atau BibLaTeX.** 
+    
     Perintah seperti `\citet`, `\citep`, dst. dapat digunakan di BibTeX yang dikombinasikan dengan `natbib` maupun BibLaTeX (dengan opsi `natbib=true`, sudah aktif secara bawaan untuk `biblatex-apa`/`biblatex-ieee` pada _template_ ini). Perintah tersebut berbeda dari perintah _native_ `apacite` (`\citeA`, dst.) atau _native_ BibLaTeX (`\textcite`, dst.) yang masing-masing hanya berfungsi di mesinnya sendiri. Jika Anda memakai BibLaTeX, Anda bebas memilih pemakaian perintah `natbib` atau perintah _native_ BibLaTeX.
     
     **Data pustaka BibTeX bisa diproses oleh BibLaTeX, namun tidak kebalikannya.** 
@@ -1747,7 +1757,9 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 
 #### Contoh dengan `blockquote`
 
-!!! important "> `blockquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu."
+!!! important "Penting"
+    `blockquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
+    
     <details>
     <summary>Panduan</summary>
     
@@ -1781,40 +1793,42 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 
 !!! note "Catatan"
     Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
-
-> **Contoh dalam `reference.bib`**
-> 
-> ```bibtex
-> @online{soekatno-2021:konjungsi-dimana,
->     author  = {Revi Soekatno},
->     year    = {2021},
->     month   = {Mei},
->     day     = 11,
->     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
->     urldate = {September 14, 2025},
->     url     = {https://qr.ae/p2iXdi}
-> }
-> ```
-> 
-> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
-> 
-> ```tex
-> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citet{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
-> 
-> \begin{blockquote}
->     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
-> \end{blockquote}
-> ```
-> 
-> **Hasil**
->
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/cab079ee-ed59-4ba9-af2c-1e2621ab7c54" />
-> </p>
+    
+    **Contoh dalam `reference.bib`**
+    
+    ```bibtex
+    @online{soekatno-2021:konjungsi-dimana,
+        author  = {Revi Soekatno},
+        year    = {2021},
+        month   = {Mei},
+        day     = 11,
+        title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+        urldate = {September 14, 2025},
+        url     = {https://qr.ae/p2iXdi}
+    }
+    ```
+    
+    **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
+    
+    ```tex
+    Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citet{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+    
+    \begin{blockquote}
+        Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
+    \end{blockquote}
+    ```
+    
+    **Hasil**
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/cab079ee-ed59-4ba9-af2c-1e2621ab7c54" />
+    </p>
 
 #### Contoh dengan `indentbquote`
 
-!!! important "> `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu."
+!!! important "Penting"
+    `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
+    
     <details>
     <summary>Panduan</summary>
     
@@ -1848,36 +1862,36 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 
 !!! note "Catatan"
     Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
-
-> **Contoh dalam `reference.bib`**
-> 
-> ```bibtex
-> @online{soekatno-2021:konjungsi-dimana,
->     author  = {Revi Soekatno},
->     year    = {2021},
->     month   = {Mei},
->     day     = 11,
->     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
->     urldate = {September 14, 2025},
->     url     = {https://qr.ae/p2iXdi}
-> }
-> ```
-> 
-> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
-> 
-> ```tex
-> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citet{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
-> 
-> \begin{indentbquote}
->     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
-> \end{indentbquote}
-> ```
-> 
-> **Hasil**
->
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/7d3de9bf-857e-4633-956c-4554ae959fe3" />
-> </p>
+    
+    **Contoh dalam `reference.bib`**
+    
+    ```bibtex
+    @online{soekatno-2021:konjungsi-dimana,
+        author  = {Revi Soekatno},
+        year    = {2021},
+        month   = {Mei},
+        day     = 11,
+        title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+        urldate = {September 14, 2025},
+        url     = {https://qr.ae/p2iXdi}
+    }
+    ```
+    
+    **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
+    
+    ```tex
+    Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citet{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+    
+    \begin{indentbquote}
+        Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
+    \end{indentbquote}
+    ```
+    
+    **Hasil**
+    
+    <p align="center">
+    <img width="70%" src="https://github.com/user-attachments/assets/7d3de9bf-857e-4633-956c-4554ae959fe3" />
+    </p>
 
 
 ### _Kutipan Tidak Langsung Panjang dan Pendek_
@@ -2146,7 +2160,9 @@ Kemudian bagian tersebut dapat dirujuk dengan menggunakan:
 - perintah `\eqref{KATA_TUNJUK}` untuk memunculkan nomornya saja dalam kurung, seperti `(1)`
 - perintah `\ref{KATA_TUNJUK}` untuk memunculkan nomornya saja, seperti `1`
 
-!!! important "> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika."
+!!! important "Penting"
+    Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
+    
     - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
     - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
     - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya

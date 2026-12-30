@@ -1,4 +1,6 @@
-!!! note "> Sebagian pengaturan warna tidak bisa langsung diisi dengan nama warna. Jika mengalami _error_ saat mengatur warna di dalam pengaturan perintah atau _environment_ tertentu, bungkuslah dengan `\color{}`."
+!!! note "Catatan"
+    Sebagian pengaturan warna tidak bisa langsung diisi dengan nama warna. Jika mengalami _error_ saat mengatur warna di dalam pengaturan perintah atau _environment_ tertentu, bungkuslah dengan `\color{}`.
+    
     Contoh:
     - `red` --> `\color{red}`
     - `purple!20` --> `\color{purple!20}`

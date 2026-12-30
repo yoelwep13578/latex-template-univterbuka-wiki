@@ -1,4 +1,6 @@
-!!! tip "> **Memakai LLM/AI untuk Memandu Anda Berdasarkan Sumber Dokumentasi _Template_**"
+!!! tip "Tips"
+    **Memakai LLM/AI untuk Memandu Anda Berdasarkan Sumber Dokumentasi _Template_**
+    
     <details>
     <summary>Buka <i>prompt</i></summary>
     
@@ -87,7 +89,9 @@ Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, baha
 
 Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, yang berarti Anda perlu menginstal _package_ LaTeX lain yang diperlukan. Instalasinya sangat mudah. Silakan klik tulisan MikTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
-!!! tip "> MikTeX juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:"
+!!! tip "Tips"
+    MikTeX juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
+    
     **Windows** `winget`
     
     ```
@@ -109,7 +113,9 @@ Setelah setelan ini aktif, MikTeX akan langsung men-_download_ paket yang diperl
 
 Distribusi TeXLive memiliki versi yang beragam, dimulai dari versi dasar (_base_) hingga versi _full_. Instalasinya sangat mudah. Silakan klik tulisan TeXLive di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
-!!! tip "> TeXLive juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:"
+!!! tip "Tips"
+    TeXLive juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
+    
     **Debian** dan turunannya
     
     ```
@@ -151,7 +157,9 @@ TeXstudio dikenal sebagai editor LaTeX yang kaya fitur dan paling ramah bagi pem
 <p align="center"><a href="https://www.texstudio.org/#download" target="_blank"><img alt="Download TeX Studio" src="https://img.shields.io/badge/Download%20TeX%20Studio-s?style=for-the-badge&color=%23330088" /></a>
 </p>
 
-!!! tip "> Anda juga dapat menginstalnya melalui terminal dengan menjalankan perintah berikut."
+!!! tip "Tips"
+    Anda juga dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
+    
     **Windows**
     ```
     winget install -e --id TeXstudio.TeXstudio
@@ -187,7 +195,9 @@ Editor legendaris yang menjadi basis pengembangan awal TeXstudio. Memiliki tampi
 <p align="center"><a href="https://www.xm1math.net/texmaker/download.html" target="_blank"><img alt="Download TeX Maker" src="https://img.shields.io/badge/Download%20TeX%20Maker-s?style=for-the-badge&color=%23333333" /></a>
 </p>
 
-!!! tip "> Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut."
+!!! tip "Tips"
+    Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
+    
     **Windows**
     ```
     winget install -e --id Texmaker.Texmaker
@@ -222,7 +232,9 @@ VS Code (Visual Studio Code) umumnya dipakai oleh kalangan _coder_, _programmer_
 <p align="center"><a href="https://code.visualstudio.com/download" target="_blank"><img alt="Download VS Code" src="https://img.shields.io/badge/Download%20Visual%20Studio%20Code-s?style=for-the-badge&color=blue" /></a>
 </p>
 
-!!! tip "> Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut."
+!!! tip "Tips"
+    Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
+    
     **Windows**
     ```
     winget install Microsoft.VisualStudioCode
@@ -292,7 +304,8 @@ Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek
 [![Clone Main sebagai Zip](https://img.shields.io/badge/Main-Clone_sebagai_Zip-303030?style=for-the-badge&logoColor=white&logo=git)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/archive/refs/heads/main.zip)
 [![Download dari Release](https://img.shields.io/github/v/tag/yoelwep13578/Latex-Template-UnivTerbuka?style=for-the-badge&logo=github&label=Download%20dari%20Release&color=EF2D5E)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest)
 
-!!! tip "> _Source template_ ini juga dapat di-_clone_ dengan menggunakan perintah Git."
+!!! tip "Tips"
+    _Source template_ ini juga dapat di-_clone_ dengan menggunakan perintah Git.
     ```bash
     git clone https://github.com/yoelwep13578/Latex-Template-UnivTerbuka.git ~/Downloads/Latex-Template-UnivTerbuka
     ```
@@ -343,7 +356,9 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 !!! note "Catatan"
     Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
 
-!!! tip "> Anda bisa mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`."
+!!! tip "Tips"
+    Anda bisa mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+    
     <details>
     <summary>Klik untuk melihat gambar</summary>
     <img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
@@ -374,7 +389,8 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 !!! note "Catatan"
     Pada _file_ `main.tex` akan ada keterangan _This file already exist!_ Jika ini terjadi, cukup klik tombol _**Overwrite**_ (timpa _file_)
 
-!!! tip "> Anda dapat mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`."
+!!! tip "Tips"
+    Anda dapat mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
     <details>
     <summary>Klik untuk melihat gambar</summary>
     <img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
@@ -406,7 +422,9 @@ TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ ber
    <img src="https://github.com/user-attachments/assets/429a91e5-550e-47a4-8214-f99f01e9b5b8" />
    </details>
 
-!!! tip "> Anda juga dapat mengganti mesin kompilasinya menjadi `lualatex` dengan menulis _comment_ ini di bagian paling atas dalam _file_ `main.tex`"
+!!! tip "Tips"
+    Anda juga dapat mengganti mesin kompilasinya menjadi `lualatex` dengan menulis _comment_ ini di bagian paling atas dalam _file_ `main.tex`
+    
     ```latex
     % !TeX program = lualatex
     ```
@@ -462,7 +480,8 @@ Bukalah _folder template_ yang Anda miliki, lalu pilih _file_ `main.tex` (atau _
 
 Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F1` di _keyboard_ atau mengeklik _**Tools**_ ⟶ _**Quick Build**_. 
 
-!!! note "> Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan salah satu cara ini."
+!!! note "Catatan"
+    Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan salah satu cara ini.
     - Menekan `F7` di _keyboard_ (_View PDF_)
     - Di bagian _menubar_, klik **_Tools_** ⟶ _**View PDF**_.
     - Di bagian _toolbar_ atas, klik ▶ di dekat tulisan _View PDF_.

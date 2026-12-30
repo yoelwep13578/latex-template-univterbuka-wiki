@@ -1,4 +1,5 @@
-!!! important "> Perubahan di _template_ versi 2:"
+!!! important "Penting"
+    Perubahan di _template_ versi 2:
     - Perintah `\verbinlinesnippet{}` dihapus karena tidak stabil. Gunakan `\inlinesnippet{}` sebagai gantinya.
     - Sisipan blok kode program yang berintegrasi dengan `tcolorbox`. Dapat digunakan dengan _environment_:
       - `lstcode` untuk blok kode tanpa keterangan
@@ -142,26 +143,26 @@ _Environment_ `verbatim` digunakan untuk menampilkan teks apa adanya dengan sede
 
 !!! note "Catatan"
     _Environment_ `verbatim` tidak mendukung pemutusan baris/_word-wrap_. Perhatikan lagi kode yang ditulis agar jangan terlalu lebar sampai menembus margin.
-
-> <picture>
-> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/6e1ebaf8-2b21-43d4-8c7c-361563f31e8e" />
-> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/f7fb2e1f-3cd0-45bf-a1f5-e32392e404f7" />
-> <img width="16" />
-> </picture>
-> Format <br>⸻⸻⸻<br>
-> 
-> ```tex
-> \begin{verbatim}
-> ...
-> \end{verbatim}
-> ```
-> `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `verbatim` sedang ber-_indent_ jauh.
-> ```tex
->         % misalnya indent sampai segini
->         \begin{verbatim}
-> ...
->         \end{verbatim}
-> ```
+    
+    <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/6e1ebaf8-2b21-43d4-8c7c-361563f31e8e" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/f7fb2e1f-3cd0-45bf-a1f5-e32392e404f7" />
+    <img width="16" />
+    </picture>
+    Format <br>⸻⸻⸻<br>
+    
+    ```tex
+    \begin{verbatim}
+    ...
+    \end{verbatim}
+    ```
+    `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `verbatim` sedang ber-_indent_ jauh.
+    ```tex
+            % misalnya indent sampai segini
+            \begin{verbatim}
+    ...
+            \end{verbatim}
+    ```
 
 **Contoh**
 
@@ -352,7 +353,9 @@ data:    Mon, 27 Aug 2012 00:33:00 GMT two
 <img width="70%" src="https://github.com/user-attachments/assets/8f8f492a-5a43-495e-a584-3b88b4ee733b" />
 </p>
 
-!!! important "> Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:"
+!!! important "Penting"
+    Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:
+    
     - `\citeA` (apacite), `\citet` (natbib), atau `\textcite` (biblatex murni) untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
     - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
     - `\citeNP` (apacite), `\citealp` (natbib), atau `\nptextcite` (biblatex murni) untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
@@ -685,8 +688,10 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 
 ## 3.2 Memunculkan & Mengatur Tampilan Nomor Baris
 
-!!! note "> 1. Pilih salah satu cara untuk memunculkan nomor baris `lstlisting` antara:"
-    - Memakai pengaturan _style_ bernomor yang disediakan _template_, atau
+!!! note "Catatan"
+    1. Pilih salah satu cara untuk memunculkan nomor baris `lstlisting` antara: 
+       
+       - Memakai pengaturan _style_ bernomor yang disediakan _template_, atau
        - Memakai pengaturan `numbers=left` bawaan _Listing_
     
        Jangan menggunakan dua-duanya.
@@ -736,7 +741,9 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 <img width="70%" src="https://github.com/user-attachments/assets/9788ff14-30c8-4f9c-a47b-a9d1fb18bf63" />
 </p>
 
-!!! tip "> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`"
+!!! tip "Tips"
+    Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`
+    
     Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
     
     ```tex
@@ -807,7 +814,9 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 <img width="70%" src="https://github.com/user-attachments/assets/de18194d-b7a1-4bfa-85f9-5b3d53955ae1" />
 </p>
 
-!!! tip "> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ berintegrasi _Tcolorbox_ (`lstcode` atau `lstcodecap`)"
+!!! tip "Tips"
+    Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ berintegrasi _Tcolorbox_ (`lstcode` atau `lstcodecap`)
+    
     Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
     
     ```tex
@@ -863,7 +872,9 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 <img width="70%" src="https://github.com/user-attachments/assets/dd279901-70d9-44b3-be61-d75306b89b40" />
 </p>
 
-!!! tip "> Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`"
+!!! tip "Tips"
+    Tip ini hanya berlaku jika Anda mau sepenuhnya menggunakan _Listing_ `lstlisting`
+    
     Apabila Anda tertarik untuk menerapkan pengaturan ini ke semua blok kode, buat `\lstset` (jika belum ada), kemudian tambahkan ini di dalam `\lstset` pada _file_ `main.tex`
     
     ```tex

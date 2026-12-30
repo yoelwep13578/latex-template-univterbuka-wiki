@@ -132,7 +132,9 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Spasi besar empat | `\quad` | <img alt="quad-space" src="https://github.com/user-attachments/assets/3aed1947-0abd-459a-87a9-89553d9b0dc4" /> |
 | Spasi negatif | `\!` | <img alt="neg-space" src="https://github.com/user-attachments/assets/e83845e0-dfd3-43cd-81ce-2e2c5d32d8b4" /> |
 
-!!! note "> Saat menggunakan simbol koma `,` untuk memisahkan bilangan desimal, gunakanlah `{,}` agar tidak ada spasi tambahan setelah tanda koma."
+!!! note "Catatan"
+    Saat menggunakan simbol koma `,` untuk memisahkan bilangan desimal, gunakanlah `{,}` agar tidak ada spasi tambahan setelah tanda koma.
+    
     - Menulis `9,95\%` akan menghasilkan 9, 95%
     - Menulis `9{,}95\%` akan menghasilkan 9,95%
 
@@ -173,7 +175,9 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 ![](https://latex.codecogs.com/svg.latex?\mathrm{c}) | Kecepatan Cahaya | `\mathrm{c}` | `\upc`
 ![](https://latex.codecogs.com/svg.latex?m_\mathrm{e}) | Massa Elektron | `_\mathrm{e}` | `_\upe`
 
-!!! tip "> Untuk huruf lain, Anda dapat memakai:"
+!!! tip "Tips"
+    Untuk huruf lain, Anda dapat memakai:
+    
     - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
     - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
     - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
@@ -209,7 +213,9 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Im}) atau ![](https://latex.codecogs.com/svg.latex?\Im) | Bagian Imajiner | `\mathrm{Im}`/`\Im` |
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Res}) | Residu | `\mathrm{Res}` | 
 
-!!! tip "> Untuk huruf lain, Anda dapat memakai:"
+!!! tip "Tips"
+    Untuk huruf lain, Anda dapat memakai:
+    
     - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
     - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
     - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
@@ -349,7 +355,9 @@ Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi
 <img width="70%" src="https://github.com/user-attachments/assets/4ed6b35d-401a-4137-a29b-359c27add06a" />
 </p>
 
-!!! important "> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika."
+!!! important "Penting"
+    Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
+    
     - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
     - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
     - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
@@ -448,7 +456,9 @@ Turunan pertama \(f(x) = 3x^2 + 5x − 7\) dapat ditentukan dengan:
 <img width="70%" src="https://github.com/user-attachments/assets/f30ffa28-a55b-4a2a-accd-54c09bd793b4" />
 </p>
 
-!!! important "> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika."
+!!! important "Penting"
+    Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
+    
     - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
     - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
     - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
