@@ -11,7 +11,7 @@ theme:
       accent: indigo
       toggle:
         icon: material/contrast-circle
-        name: Otomatis
+        name: Mode terang
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: indigo
@@ -19,13 +19,13 @@ theme:
       toggle:
         icon: octicons/sun-16
         name: Mode gelap
-    - media: "(prefers-color-scheme: light)"
+    - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: indigo
       accent: indigo
       toggle:
         icon: octicons/moon-16
-        name: Mode terang
+        name: Otomatis
   features:
     - navigation.instant
     - navigation.tracking
