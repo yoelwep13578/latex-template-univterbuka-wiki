@@ -40,6 +40,9 @@ theme:
     text: Plus Jakarta Sans
     code: JetBrains Mono    # Custom subjective, load with CDN
   icon:
+    search: octicons/search-16
+    share: octicons/share-android-16
+    close: octicons/x-16
     admonition:
       note: octicons/info-16
       tip: octicons/light-bulb-16
