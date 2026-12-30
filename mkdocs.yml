@@ -10,13 +10,13 @@ theme:
       primary: indigo
       accent: indigo
       toggle:
-        icon: octions/moon-16
+        icon: octicons/moon-16
         name: Mode gelap
     - scheme: slate
       primary: indigo
       accent: indigo
       toggle:
-        icon: octions/sun-16
+        icon: octicons/sun-16
         name: Mode terang
   features:
     - navigation.instant
