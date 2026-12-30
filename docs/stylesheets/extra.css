@@ -1,9 +1,17 @@
-/* ===== JetBrains Mono via CDN ===== */
+/* ===== Fonts via CDN ===== */
 @import url('https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.0.18/index.css');
+/* @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap'); */
 
-code, pre, .highlight, .md-typeset code {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important;
-  font-style: normal !important; /* hindari italic aneh */
+body {
+  font-optical-sizing: auto;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Tabular numbers in table */
+.md-typeset table:not([class]) {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
 }
 
 /* ===== APA-like heading font style ===== */

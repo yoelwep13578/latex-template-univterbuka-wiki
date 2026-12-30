@@ -27,7 +27,7 @@ theme:
     - content.code.annotate
     - toc.follow
   font:
-    text: Roboto
+    text: Plus Jakarta Sans
     code: JetBrains Mono    # Custom subjective, load with CDN
   icon:
     admonition:
