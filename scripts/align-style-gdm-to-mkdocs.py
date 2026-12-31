@@ -105,6 +105,110 @@ def fence_closes(open_match: re.Match[str], line: str) -> bool:
     return True
 
 
+def transform_details_blocks(lines: list[str]) -> list[str]:
+    """Rewrite raw <details> blocks in an alert body as nested ??? admonitions.
+
+    `<details markdown="1"><summary>Title</summary> ... </details>` becomes
+    `??? note "Title"` followed by the inner lines indented by 4 spaces
+    (`???+` when the source tag has an `open` attribute). Nested <details>
+    blocks are handled recursively; a `</details>` inside a fenced code
+    block does not close the block. Unterminated or unusually shaped blocks
+    are left untouched.
+    """
+    out: list[str] = []
+    i, n = 0, len(lines)
+    while i < n:
+        opening = DETAILS_OPEN_RE.match(lines[i])
+        if not opening:
+            out.append(lines[i])
+            i += 1
+            continue
+
+        indent = opening.group("indent")
+        attrs = opening.group("attrs")
+        rest = opening.group("rest").strip()
+        title: str | None = None
+        content_start = i + 1
+
+        if rest:
+            summary = SUMMARY_RE.match(rest)
+            if not summary or summary.group("rest").strip():
+                out.append(lines[i])
+                i += 1
+                continue
+            title = summary.group("title")
+        else:
+            # Summary may be on the next non-blank line.
+            j = i + 1
+            while j < n and is_blank(lines[j]):
+                j += 1
+            if j < n:
+                summary = SUMMARY_RE.match(lines[j].strip())
+                if summary and not summary.group("rest").strip():
+                    title = summary.group("title")
+                    content_start = j + 1
+
+        # Find the matching </details>, tracking nesting depth and fences.
+        depth = 1
+        fence: re.Match[str] | None = None
+        close_line = close_start = close_end = -1
+        k = content_start
+        while k < n:
+            line_k = lines[k]
+            if fence is not None:
+                if fence_closes(fence, line_k):
+                    fence = None
+                k += 1
+                continue
+            opened_fence = is_fence_delimiter(line_k)
+            if opened_fence:
+                fence = opened_fence
+                k += 1
+                continue
+            for tag in DETAILS_TAG_RE.finditer(line_k):
+                if tag.group(0).startswith("</"):
+                    depth -= 1
+                    if depth == 0:
+                        close_line, close_start, close_end = k, tag.start(), tag.end()
+                        break
+                else:
+                    depth += 1
+            if depth == 0:
+                break
+            k += 1
+
+        if depth != 0:  # unterminated: leave the source untouched
+            out.append(lines[i])
+            i += 1
+            continue
+
+        inner = list(lines[content_start:close_line])
+        prefix = lines[close_line][:close_start]
+        if prefix.strip():
+            inner.append(prefix)
+        suffix = lines[close_line][close_end:].strip()
+
+        marker = "???+" if re.search(r"\bopen\b", attrs, re.IGNORECASE) else "???"
+        title_text = sanitize_title(title) if title and title.strip() else "Detail"
+        inner = transform_details_blocks(inner)
+        # Blank lines right after <summary> / before </details> are just
+        # separators: the single blank emitted below replaces them. Blank
+        # lines between content paragraphs keep the content indentation.
+        while inner and is_blank(inner[0]):
+            inner.pop(0)
+        while inner and is_blank(inner[-1]):
+            inner.pop()
+        out.append(f'{indent}{marker} note "{title_text}"')
+        out.append("")
+        for inner_line in inner:
+            out.append(indent + INDENT + inner_line if inner_line.strip() else indent + INDENT)
+        if suffix:
+            out.append(indent + suffix)
+        i = close_line + 1
+
+    return out
+
+
 def parse_alert(
     lines: list[str], start: int, header: re.Match[str], *, indent_blanks: bool = True
 ) -> tuple[str, int]:
@@ -164,8 +268,10 @@ def parse_alert(
 
     result = f'{prefix}!!! {mkdocs_type} "{title}"'
     if body:
-        # Handle nested GDM alerts (e.g. `> > [!TIP]`) recursively.
-        converted_body = convert_content("\n".join(body))
+        # Raw <details> blocks leak in MkDocs;
+        # rewrite them as nested collapsible admonitions. Nested GDM alerts
+        # (e.g. `> > [!TIP]`) are handled by the recursive convert_content.
+        converted_body = convert_content("\n".join(transform_details_blocks(body)))
         indented = [
             "" if (is_blank(line) and not indent_blanks) else prefix + INDENT + line
             for line in converted_body.split("\n")
