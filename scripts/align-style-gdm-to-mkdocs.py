@@ -43,16 +43,15 @@ MAPPING = {
     "ABSTRACT": ("abstract", "Ringkasan"),
     "SUMMARY": ("abstract", "Ringkasan"),
     "QUOTE": ("quote", "Kutipan"),
-    # Custom 
+    # Custom
     "FORMAT": ("format", "Format"),
     "SYNTAX": ("syntax", "Sintaks"),
     "DEFAULT-SETTINGS": ("default-settings", "Pengaturan Bawaan"),
     "REQUIREMENTS": ("requirements", "Persyaratan"),
 }
 
+
 INDENT = "    "
-
-
 HEADER_RE = re.compile(
     r"^(?P<indent> {0,3})> \[!(?P<type>[A-Za-z0-9_-]+)\](?P<title>[^\n]*)$"
 )
@@ -275,7 +274,7 @@ def parse_alert(
 
     result = f'{prefix}!!! {mkdocs_type} "{title}"'
     if body:
-        # Raw <details> blocks leak in MkDocs;
+        # Raw <details> blocks leak in MkDocs (see DETAILS_OPEN_RE note);
         # rewrite them as nested collapsible admonitions. Nested GDM alerts
         # (e.g. `> > [!TIP]`) are handled by the recursive convert_content.
         converted_body = convert_content("\n".join(transform_details_blocks(body)))
