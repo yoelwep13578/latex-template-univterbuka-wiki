@@ -91,10 +91,6 @@ jobs:
         if: steps.gate.outcome == 'skipped'
         run: python3 scripts/align-style-gdm-to-mkdocs.py --docs docs
 
-      - name: Hide numbering for <h1 align="center"> sections
-        if: steps.gate.outcome == 'skipped'
-        run: python3 scripts/hide-centered-heading-numbering.py --docs docs
-
       - id: commit
         name: Commit if changed
         if: steps.gate.outcome == 'skipped'
