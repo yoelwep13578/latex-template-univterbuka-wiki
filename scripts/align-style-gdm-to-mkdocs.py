@@ -59,6 +59,13 @@ HEADER_RE = re.compile(
 QUOTE_RE = re.compile(r"^ {0,3}> ?")
 FENCE_RE = re.compile(r"^(?P<indent> {0,3})(?P<fence>`{3,}|~{3,})")
 HEADING_RE = re.compile(r"^ {0,3}#{1,6}(?: |\t|$)")
+DETAILS_OPEN_RE = re.compile(
+    r"^(?P<indent>[ \t]*)<details\b(?P<attrs>[^>]*)>[ \t]*(?P<rest>.*)$", re.IGNORECASE
+)
+DETAILS_TAG_RE = re.compile(r"</?details\b[^>]*>", re.IGNORECASE)
+SUMMARY_RE = re.compile(
+    r"^<summary\b[^>]*>(?P<title>.*?)</summary>[ \t]*(?P<rest>.*)$", re.IGNORECASE
+)
 
 
 def normalize_type(raw_type: str) -> tuple[str, str]:
