@@ -450,31 +450,28 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 !!! note "Catatan"
     Huruf Garamond pada _template_ ini digantikan dengan EB Garamond.
     
-    <details>
-    <summary><i>Mengapa template ini tidak memakai Garamond bawaan komputer Windows?</i></summary>
+    ??? note "<i>Mengapa template ini tidak memakai Garamond bawaan komputer Windows?</i>"
     
-    Huruf Garamond tampak seperti huruf rusak saat ditulis dengan _italic_ dan bersanding dengan huruf kapital. Hal ini bisa terjadi karena sejarah dan filosofi yang cukup panjang. Anda juga bisa mengetahuinya di [Why is Garamond Italic all wonky?](https://graphicdesign.stackexchange.com/questions/47050/why-is-garamond-italic-all-wonky/48395#48395)
-    
-    <table>
-    <thead>
-      <tr>
-        <th>Garamond</th>
-        <th>EB Garamond</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>
-          <img width="300" alt="Garamond Biasa" src="https://github.com/user-attachments/assets/1126fd44-205c-4102-8adb-01a348951008" />
-        </td>
-        <td>
-          <img width="300" alt="EB Garamond" src="https://github.com/user-attachments/assets/0568d317-d2f4-4da6-8f12-41474fd68a01" />
-        </td>
-      </tr>
-    </tbody>
-    </table>
-    
-    </details>
+        Huruf Garamond tampak seperti huruf rusak saat ditulis dengan _italic_ dan bersanding dengan huruf kapital. Hal ini bisa terjadi karena sejarah dan filosofi yang cukup panjang. Anda juga bisa mengetahuinya di [Why is Garamond Italic all wonky?](https://graphicdesign.stackexchange.com/questions/47050/why-is-garamond-italic-all-wonky/48395#48395)
+        
+        <table>
+        <thead>
+          <tr>
+            <th>Garamond</th>
+            <th>EB Garamond</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img width="300" alt="Garamond Biasa" src="https://github.com/user-attachments/assets/1126fd44-205c-4102-8adb-01a348951008" />
+            </td>
+            <td>
+              <img width="300" alt="EB Garamond" src="https://github.com/user-attachments/assets/0568d317-d2f4-4da6-8f12-41474fd68a01" />
+            </td>
+          </tr>
+        </tbody>
+        </table>
 
 <details>
 <summary><b>Cara Pakai:</b> <code>mainfont=garamond</code></summary>
@@ -651,22 +648,20 @@ Huruf bawaan yang dipilih pada Microsoft Office versi terbaru.
 !!! note "Catatan"
     Aptos hanya tersedia dalam Microsoft Office _Cloud_. Jika memakai `lualatex`, Aptos harus diinstal sendiri di komputer.
     
-    <details>
-    <summary>Panduan pemasangan ke komputer</summary>
+    ??? note "Panduan pemasangan ke komputer"
     
-    1. Kunjungi https://www.microsoft.com/en-us/download/details.aspx?id=106087 atau langsung saja klik [Download Aptos](https://download.microsoft.com/download/8/6/0/860a94fa-7feb-44ef-ac79-c072d9113d69/Microsoft%20Aptos%20Fonts.zip).
-    2. Buka _archive_ Aptos yang sudah di-_download_.
-    3. Ekstrak semua isinya ke tempat sementara (bebas).
-    4. Instal
-       - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
-       - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
-       - Linux:
-         ```bash
-         sudo mkdir /usr/share/fonts/Windows
-         sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/Windows
-         fc-cache -f -v
-         ```
-    </details>
+        1. Kunjungi https://www.microsoft.com/en-us/download/details.aspx?id=106087 atau langsung saja klik [Download Aptos](https://download.microsoft.com/download/8/6/0/860a94fa-7feb-44ef-ac79-c072d9113d69/Microsoft%20Aptos%20Fonts.zip).
+        2. Buka _archive_ Aptos yang sudah di-_download_.
+        3. Ekstrak semua isinya ke tempat sementara (bebas).
+        4. Instal
+           - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
+           - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
+           - Linux:
+             ```bash
+             sudo mkdir /usr/share/fonts/Windows
+             sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/Windows
+             fc-cache -f -v
+             ```
 
 <details>
 <summary><b>Cara Pakai:</b> <code>sansfont=aptos</code></summary>
@@ -852,22 +847,20 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 !!! important "Penting"
     Jika memakai `lualatex`, JetBrains Mono harus diinstal sendiri di komputer.
     
-    <details>
-    <summary>Panduan pemasangan ke komputer</summary>
+    ??? note "Panduan pemasangan ke komputer"
     
-    1. Kunjungi https://www.jetbrains.com/lp/mono/ atau langsung saja klik [Download JetBrains Mono](https://download.jetbrains.com/fonts/JetBrainsMono-2.304.zip).
-    2. Buka _archive_ JetBrains Mono yang sudah di-_download_.
-    3. Ekstrak semua isinya ke tempat sementara (bebas).
-    4. Instal
-       - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
-       - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
-       - Linux:
-         ```bash
-         sudo mkdir /usr/share/fonts/JetBrains
-         sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/JetBrains
-         fc-cache -f -v
-         ```
-    </details>
+        1. Kunjungi https://www.jetbrains.com/lp/mono/ atau langsung saja klik [Download JetBrains Mono](https://download.jetbrains.com/fonts/JetBrainsMono-2.304.zip).
+        2. Buka _archive_ JetBrains Mono yang sudah di-_download_.
+        3. Ekstrak semua isinya ke tempat sementara (bebas).
+        4. Instal
+           - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
+           - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
+           - Linux:
+             ```bash
+             sudo mkdir /usr/share/fonts/JetBrains
+             sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/JetBrains
+             fc-cache -f -v
+             ```
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=jetbrains</code></summary>
@@ -1219,53 +1212,46 @@ Selayaknya LaTeX yang menjadi penerus modern dari TeX, ada pula mesin pengolah `
 !!! important "Penting"
     BibLaTeX membutuhkan Biber sebagai _backend_ pemrosesnya. Pastikan Anda memiliki Biber di distribusi LaTeX dan mengatur di _LaTeX editor_ agar _bibliography manager_-nya memakai Biber.
     
-    <details>
-    <summary>Cara instal Biber di MikTeX (Windows)</summary>
+    ??? note "Cara instal Biber di MikTeX (Windows)"
     
-    Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
+        Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
+        
+        1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
+        2. Pada _sidebar_ kiri, pilih **_Packages_**
+        3. Cari `biber` atau `biber-windows-x64` di pencarian
+        4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
     
-    1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
-    2. Pada _sidebar_ kiri, pilih **_Packages_**
-    3. Cari `biber` atau `biber-windows-x64` di pencarian
-    4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
-    </details>
+    ??? note "Cara instal Biber di TeXLive"
     
-    <details>
-    <summary>Cara instal Biber di TeXLive</summary>
+        Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
+        
+        ```bash
+        tlmgr install biber
+        ```
     
-    Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
+    ??? note "Cara instal Biber di distribusi Linux"
     
-    ```bash
-    tlmgr install biber
-    ```
-    </details>
-    
-    <details>
-    <summary>Cara instal Biber di distribusi Linux</summary>
-    
-    Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
-    
-    **Debian dan Turunannya**
-    ```bash
-    sudo apt install biber
-    ```
-    
-    **Arch**
-    ```bash
-    sudo pacman -S biber
-    ```
-    
-    **Fedora**
-    ```bash
-    sudo dnf install biber
-    ```
-    
-    **openSUSE**
-    ```bash
-    sudo zypper install biber
-    ```
-    
-    </details>
+        Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
+        
+        **Debian dan Turunannya**
+        ```bash
+        sudo apt install biber
+        ```
+        
+        **Arch**
+        ```bash
+        sudo pacman -S biber
+        ```
+        
+        **Fedora**
+        ```bash
+        sudo dnf install biber
+        ```
+        
+        **openSUSE**
+        ```bash
+        sudo zypper install biber
+        ```
 
 
 

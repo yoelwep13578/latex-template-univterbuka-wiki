@@ -59,53 +59,46 @@ Pada _template_ ini, langkah 2 dapat disederhanakan dengan memasang setelan `bib
 !!! important "Penting"
     Penyediaan BibLaTeX pada _template_ ini memerlukan mesin pemroses Biber, jadi pastikan dulu bahwa Biber sudah terpasang.
     
-    <details>
-    <summary>Cara instal Biber di MikTeX (Windows)</summary>
+    ??? note "Cara instal Biber di MikTeX (Windows)"
     
-    Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
+        Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
+        
+        1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
+        2. Pada _sidebar_ kiri, pilih **_Packages_**
+        3. Cari `biber` atau `biber-windows-x64` di pencarian
+        4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
     
-    1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
-    2. Pada _sidebar_ kiri, pilih **_Packages_**
-    3. Cari `biber` atau `biber-windows-x64` di pencarian
-    4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
-    </details>
+    ??? note "Cara instal Biber di TeXLive"
     
-    <details>
-    <summary>Cara instal Biber di TeXLive</summary>
+        Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
+        
+        ```bash
+        tlmgr install biber
+        ```
     
-    Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
+    ??? note "Cara instal Biber di distribusi Linux"
     
-    ```bash
-    tlmgr install biber
-    ```
-    </details>
-    
-    <details>
-    <summary>Cara instal Biber di distribusi Linux</summary>
-    
-    Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
-    
-    **Debian dan Turunannya**
-    ```bash
-    sudo apt install biber
-    ```
-    
-    **Arch**
-    ```bash
-    sudo pacman -S biber
-    ```
-    
-    **Fedora**
-    ```bash
-    sudo dnf install biber
-    ```
-    
-    **openSUSE**
-    ```bash
-    sudo zypper install biber
-    ```
-    
-    </details>
+        Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
+        
+        **Debian dan Turunannya**
+        ```bash
+        sudo apt install biber
+        ```
+        
+        **Arch**
+        ```bash
+        sudo pacman -S biber
+        ```
+        
+        **Fedora**
+        ```bash
+        sudo dnf install biber
+        ```
+        
+        **openSUSE**
+        ```bash
+        sudo zypper install biber
+        ```
 
 Beberapa hal berikut perlu dilakukan saat memakai LaTeX murni:
 
@@ -1760,36 +1753,34 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 !!! important "Penting"
     `blockquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
     
-    <details>
-    <summary>Panduan</summary>
+    ??? note "Panduan"
     
-    Buka _file_ `main.tex` dan temukan keterangan ini:
-    
-    ```latex
-    %===========================================%
-    %     Package yang Aman untuk Dimatikan     %
-    %===========================================%
-    ```
-    
-    Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
-    
-    ```latex
-    % --- Text Box [On/Off] ---
-    %
-    %     Environment yang terpengaruh:
-    %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
-    %     - lstcodecap ---┘
-    %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
-    %     - indentbquote -┘
-    %     - textbox --- Kotak teks
-    %     - theorembox ---┐ Kotak teorema
-    %     - lemmabox      |
-    %     - definitionbox |
-    %     - example ------┘
-    %
-    \usepackage[most]{tcolorbox}
-    ```
-    </details>
+        Buka _file_ `main.tex` dan temukan keterangan ini:
+        
+        ```latex
+        %===========================================%
+        %     Package yang Aman untuk Dimatikan     %
+        %===========================================%
+        ```
+        
+        Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
+        
+        ```latex
+        % --- Text Box [On/Off] ---
+        %
+        %     Environment yang terpengaruh:
+        %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
+        %     - lstcodecap ---┘
+        %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
+        %     - indentbquote -┘
+        %     - textbox --- Kotak teks
+        %     - theorembox ---┐ Kotak teorema
+        %     - lemmabox      |
+        %     - definitionbox |
+        %     - example ------┘
+        %
+        \usepackage[most]{tcolorbox}
+        ```
 
 !!! note "Catatan"
     Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
@@ -1829,36 +1820,34 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 !!! important "Penting"
     `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
     
-    <details>
-    <summary>Panduan</summary>
+    ??? note "Panduan"
     
-    Buka _file_ `main.tex` dan temukan keterangan ini:
-    
-    ```latex
-    %===========================================%
-    %     Package yang Aman untuk Dimatikan     %
-    %===========================================%
-    ```
-    
-    Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
-    
-    ```latex
-    % --- Text Box [On/Off] ---
-    %
-    %     Environment yang terpengaruh:
-    %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
-    %     - lstcodecap ---┘
-    %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
-    %     - indentbquote -┘
-    %     - textbox --- Kotak teks
-    %     - theorembox ---┐ Kotak teorema
-    %     - lemmabox      |
-    %     - definitionbox |
-    %     - example ------┘
-    %
-    \usepackage[most]{tcolorbox}
-    ```
-    </details>
+        Buka _file_ `main.tex` dan temukan keterangan ini:
+        
+        ```latex
+        %===========================================%
+        %     Package yang Aman untuk Dimatikan     %
+        %===========================================%
+        ```
+        
+        Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
+        
+        ```latex
+        % --- Text Box [On/Off] ---
+        %
+        %     Environment yang terpengaruh:
+        %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
+        %     - lstcodecap ---┘
+        %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
+        %     - indentbquote -┘
+        %     - textbox --- Kotak teks
+        %     - theorembox ---┐ Kotak teorema
+        %     - lemmabox      |
+        %     - definitionbox |
+        %     - example ------┘
+        %
+        \usepackage[most]{tcolorbox}
+        ```
 
 !!! note "Catatan"
     Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
