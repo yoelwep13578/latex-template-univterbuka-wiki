@@ -16,6 +16,11 @@ Nilai dari persamaan kubik \(x^3 - 3x^2 - 4x + 12 = 0\) dapat ditentukan melalui
 Bentuk \((x^2 - 4)\) merupakan selisih kuadrat yang masih bisa dipecah menjadi \((x - 2)(x + 2)\). Dengan demikian, bentuk faktor sepenuhnya dari persamaan tersebut adalah \((x - 2)(x + 2)(x - 3) = 0\). Untuk menemukan jawaban, setiap faktor akan dibuat sama dengan nol, yaitu \(x - 2 = 0\), \(x + 2 = 0\), dan \(x - 3 = 0\). Dari sini, diperoleh tiga nilai penyelesaian terpisah untuk variabel tersebut. Nilai \(x\) yang memenuhi persamaan kubik di atas adalah \(x = 2\), \(x = -2\), atau \(x = 3\).
 ```
 
+Nilai dari persamaan kubik \(x^3 - 3x^2 - 4x + 12 = 0\) dapat ditentukan melalui metode pengelompokan suku untuk menemukan akar-akar pembentuknya. Persamaan akan diubah menjadi dua bagian, yaitu \((x^3 - 3x^2) - (4x - 12) = 0\). Pada kelompok pertama, \(x^{2}\) dikeluarkan menjadi \(x^2(x - 3)\), dan dari kelompok kedua akan dikeluarkan angka \(4\) menjadi \(-4(x - 3) = 0\). Karena kedua kelompok sekarang punya kurung yang sama yaitu \((x - 3)\), berarti bisa disatukan menjadi bentuk perkalian faktor \((x^2 - 4)(x - 3) = 0\).
+
+Bentuk \((x^2 - 4)\) merupakan selisih kuadrat yang masih bisa dipecah menjadi \((x - 2)(x + 2)\). Dengan demikian, bentuk faktor sepenuhnya dari persamaan tersebut adalah \((x - 2)(x + 2)(x - 3) = 0\). Untuk menemukan jawaban, setiap faktor akan dibuat sama dengan nol, yaitu \(x - 2 = 0\), \(x + 2 = 0\), dan \(x - 3 = 0\). Dari sini, diperoleh tiga nilai penyelesaian terpisah untuk variabel tersebut. Nilai \(x\) yang memenuhi persamaan kubik di atas adalah \(x = 2\), \(x = -2\), atau \(x = 3\).
+
+
 Tantangan 2
 
 ```latex
@@ -27,6 +32,13 @@ Tantangan 2
     \item Lebar Subinterval yang membagi domain secara merata: \(\displaystyle \Delta x = \frac{b-a}{n}\)
 \end{enumerate}
 ```
+
+1. Integral Tentu: \(\displaystyle \int_{a}^{b} f(x) \, \mathrm{d}x = F(b) - F(a)\)
+    
+2. Limit Jumlah Riemann sebagai landasan teoritis integral: \(\displaystyle \lim_{n \to \infty} \sum_{i=1}^{n} f(x_i^*) \Delta x\)
+
+3. Lebar Subinterval yang membagi domain secara merata: \(\displaystyle \Delta x = \frac{b-a}{n}\)
+
 
 ### _Teks Matematika Display_
 
@@ -41,6 +53,18 @@ Secara geometris, daerah ini membentuk sebuah segitiga siku-siku. Namun, untuk m
 Dari \eqref{eq:integral}, dengan memasukkan fungsi \(f(x) = 2x\) dan batas interval \(a = 0\) serta \(b = 3\) ke dalam rumus di atas, kita mendapatkan bentuk integral spesifik untuk masalah ini:
 \[A = \int_{0}^{3} 2x\, \mathrm{d}x\]
 ```
+
+Dalam kalkulus integral, salah satu masalah mendasar adalah menghitung luas daerah yang dibatasi oleh fungsi kontinu, sumbu \(x\), serta dua garis vertikal. Misalkan kita memiliki sebuah fungsi linear sederhana, yaitu \(f(x) = 2x\). Kita ingin mencari luas daerah di bawah kurva tersebut pada interval dari \(x = 0\) hingga \(x = 3\).
+
+Secara geometris, daerah ini membentuk sebuah segitiga siku-siku. Namun, untuk membuktikannya secara analitis, kita dapat menggunakan integral tentu. Definisi umum dari integral tentu untuk mencari luas daerah \(A\) adalah sebagai berikut:
+
+<!-- (angka hanya perumpamaan) -->
+\[A = \int_{a}^{b} f(x)\, \mathrm{d}x \label{eq:integral}  \quad\quad\quad (1)]\
+
+Dari (1), dengan memasukkan fungsi \(f(x) = 2x\) dan batas interval \(a = 0\) serta \(b = 3\) ke dalam rumus di atas, kita mendapatkan bentuk integral spesifik untuk masalah ini:
+
+\[A = \int_{0}^{3} 2x\, \mathrm{d}x\]
+
 
 ### _Teks Matematika Aligned_
 

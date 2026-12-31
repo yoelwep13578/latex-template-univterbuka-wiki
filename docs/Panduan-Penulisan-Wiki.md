@@ -216,7 +216,29 @@ Tes _heading_.
 - Baris ini merupakan isi daftar
 
 
+# Teks Keterangan
 
+## Gambar
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/90dee25c-75da-417c-8e52-a5e2df0c1060" />
+</p>
+<p align="center">Keterangan ditulis dengan <code>p</code> dan tampil seperti ini</p>
+
+## Tabel
+
+<p align="center">Keterangan ditulis dengan <code>p</code> dan tampil seperti ini</p>
+
+<div align="center">
+
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+|---------|---------|---------|---------|
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+| Kolom 1 | Kolom 2 | Kolom 3 | Kolom 4 |
+
+</div>
 
 # Lambang
 
