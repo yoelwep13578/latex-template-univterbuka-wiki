@@ -1,59 +1,153 @@
-name: Sync Wiki Content
-
 on:
   schedule:
-    - cron: '0 * * * *'        # every hour
+    - cron: '0 * * * *'          # Every hour (UTC); '*/15 * * * *' = ~15 mnt
   workflow_dispatch:
+  repository_dispatch:
+    types: [wiki-updated]
+  push:
+    branches: [main]
+    paths:
+      - 'mkdocs.yaml'
+      - 'mkdocs.yml'
+      - 'requirements.txt'
+      - 'docs/stylesheets/**'
+      - 'scripts/align-style-gdm-to-mkdocs.py'
+      - 'scripts/hide-centered-heading-numbering.py'
+      - 'hooks.py'
+      - 'overrides/**'
+      - '.github/workflows/wiki-site.yml'
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: wiki-pages
+  cancel-in-progress: false
 
 jobs:
   sync:
+    name: Sync Wiki
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    env:
+      WIKI_URL: https://github.com/yoelwep13578/Latex-Template-UnivTerbuka.wiki.git
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+
+      - name: Probe wiki on main repo
+        id: probe
+        run: |
+          SHA=$(git ls-remote "$WIKI_URL" HEAD | awk 'NR==1{print $1}') || true
+          if [ -z "$SHA" ]; then
+            echo "::error::Wiki tidak bisa diakses atau belum punya halaman"
+            exit 1
+          fi
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          echo "prev=$(cat .wiki-sha 2>/dev/null || true)" >> "$GITHUB_OUTPUT"
+
+      - name: Stop if wiki unchanged
+        id: gate
+        if: >-
+          github.event_name != 'workflow_dispatch' &&
+          steps.probe.outputs.sha == steps.probe.outputs.prev
+        run: echo "SHA wiki tidak berubah -> lewati clone dan konversi"
 
       - name: Configure Git
+        if: steps.gate.outcome == 'skipped'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Pull latest wiki
-        env:
-          MAIN_REPO: yoelwep13578/Latex-Template-UnivTerbuka
+      - name: Pull GitHub Wiki into docs/
+        if: steps.gate.outcome == 'skipped'
         run: |
-          mkdir -p /tmp/preserve
-          [ -d docs/stylesheets ] && cp -r docs/stylesheets /tmp/preserve/ || true
-          [ -f docs/index.md ] && cp docs/index.md /tmp/preserve/ || true
+          set -euo pipefail
+          TMP=$(mktemp -d)
 
-          rm -rf docs/*
+          # Clone + validasi DULU, baru swap docs/
+          git clone --depth 1 "$WIKI_URL" "${TMP}/wiki"
+          find "${TMP}/wiki" -maxdepth 1 -name '*.md' | grep -q . \
+            || { echo "::error::Wiki kosong, abort"; exit 1; }
+
+          mkdir -p "${TMP}/preserve"
+          [ -d docs/stylesheets ] && cp -r docs/stylesheets "${TMP}/preserve/" || true
+          [ -f docs/index.md ] && cp docs/index.md "${TMP}/preserve/" || true
+
+          rm -rf docs
           mkdir -p docs
+          cp -a "${TMP}/wiki/." docs/
+          rm -rf docs/.git
+          [ -d "${TMP}/preserve/stylesheets" ] && cp -r "${TMP}/preserve/stylesheets" docs/ || true
+          [ -f "${TMP}/preserve/index.md" ] && cp "${TMP}/preserve/index.md" docs/ || true
+          [ -f docs/Home.md ] && mv docs/Home.md docs/index.md || true
+          printf '%s\n' "${{ steps.probe.outputs.sha }}" > .wiki-sha
+          rm -rf "${TMP}"
 
-          git clone --depth 1 https://github.com/${MAIN_REPO}.wiki.git temp-wiki
-          cp -r temp-wiki/* docs/ 2>/dev/null || true
+      - name: Convert GDM alerts and raw <details> to Material admonitions
+        if: steps.gate.outcome == 'skipped'
+        run: python3 scripts/align-style-gdm-to-mkdocs.py --docs docs
 
-          [ -d /tmp/preserve/stylesheets ] && cp -r /tmp/preserve/stylesheets docs/ || true
-          [ -f /tmp/preserve/index.md ] && cp /tmp/preserve/index.md docs/ || true
+      - name: Hide numbering for <h1 align="center"> sections
+        if: steps.gate.outcome == 'skipped'
+        run: python3 scripts/hide-centered-heading-numbering.py --docs docs
 
-          if [ -f docs/Home.md ]; then
-            mv docs/Home.md docs/index.md
-          fi
-
-          rm -rf temp-wiki /tmp/preserve
-
-      - name: Convert GitHub Alerts to Material Admonitions
+      - id: commit
+        name: Commit if changed
+        if: steps.gate.outcome == 'skipped'
         run: |
-          python3 scripts/align-style-gdm-to-mkdocs.py
-
-      - name: Commit if changed
-        run: |
-          git add docs/
+          git add -A docs/ .wiki-sha
           if git diff --staged --quiet; then
-            echo "No changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Tidak ada perubahan isi"
           else
-            git commit -m "Actions: Sync wiki at $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "chore: sync GitHub Wiki $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+  deploy:
+    name: Build & Deploy MkDocs
+    needs: sync
+    if: >-
+      needs.sync.outputs.changed == 'true' ||
+      github.event_name == 'workflow_dispatch' ||
+      github.event_name == 'push' ||
+      github.event_name == 'repository_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # ref untuk mengambil commit terbaru hasil
+      # job `sync` yang baru saja di-push.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+
+      - run: pip install -r requirements.txt
+      - run: mkdocs build --clean
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
