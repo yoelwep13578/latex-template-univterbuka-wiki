@@ -22,7 +22,7 @@ body {
   font-feature-settings: "liga" 1, "calt" 1;
 }
 
-/* ===== APA-like heading font style ===== */
+/* ===== Paper-Like Stylings ===== */
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h4,
@@ -38,6 +38,14 @@ body {
 .md-typeset h5 {
   text-transform: none;
 }
+
+/* Custom caption */
+.md-typeset .caption {
+  font-size: 0.85em; 
+  color: var(--md-default-fg-color--light);
+  line-height: 1.4;
+}
+
 
 /* ===== Numbering multilevel (1.  1.1  1.1.1  1.1.1.1) ===== */
 /* Plugin enumerate-headings sudah menambahkan span.enumerate-headings-plugin */
