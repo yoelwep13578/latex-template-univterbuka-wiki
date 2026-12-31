@@ -59,11 +59,11 @@ theme:
 
 plugins:
   - search
+  - awesome-pages
   - enumerate-headings:
       toc_depth: 4
       increment_across_pages: false
   #- gh-admonitions    # Replace > [!NOTE] thing stuff
-  - awesome-pages
 
 markdown_extensions:
   - admonition
