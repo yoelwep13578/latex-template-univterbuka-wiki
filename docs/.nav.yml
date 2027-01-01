@@ -1,0 +1,15 @@
+nav:
+  - index.md
+  - Getting-Started.md
+  - Pengenalan-LaTeX.md
+  - Panduan Template:
+      - Versi 2: Panduan-Pemakaian-Template-(Versi-2).md
+      - Versi 1: Panduan-Pemakaian-Template-(Versi-1).md
+      - Penyetelan: Penyetelan-Dasar-Template.md
+  - Mulai Menulis:
+      - Karakter,-Format-Teks,-dan-Paragraf.md
+      - Lingkungan-Matematika.md
+      - Gambar-&-Tabel.md
+      - Kode-Program,-Baris-Perintah,-dan-Istilah-Teknis-Sistem.md
+      - Daftar-Pustaka-&-Referensi-Silang.md
+  - "*"
