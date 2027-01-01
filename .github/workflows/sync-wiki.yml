@@ -76,11 +76,14 @@ jobs:
           mkdir -p "${TMP}/preserve"
           [ -d docs/stylesheets ] && cp -r docs/stylesheets "${TMP}/preserve/" || true
           [ -f docs/index.md ] && cp docs/index.md "${TMP}/preserve/" || true
+          (cd docs && find . \( -name '.nav.yml' -o -name '.pages' \) \
+            -exec cp --parents {} "${TMP}/preserve/" \;) || true
 
           rm -rf docs
           mkdir -p docs
           cp -a "${TMP}/wiki/." docs/
           rm -rf docs/.git
+          cp -a "${TMP}/preserve/." docs/ || true
           [ -d "${TMP}/preserve/stylesheets" ] && cp -r "${TMP}/preserve/stylesheets" docs/ || true
           [ -f "${TMP}/preserve/index.md" ] && cp "${TMP}/preserve/index.md" docs/ || true
           [ -f docs/Home.md ] && mv docs/Home.md docs/index.md || true
