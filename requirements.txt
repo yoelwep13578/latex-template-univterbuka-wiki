@@ -1,5 +1,5 @@
 mkdocs-material>=9.5
-mkdocs-awesome-nav-plugin
+mkdocs-awesome-nav
 mkdocs-enumerate-headings-plugin
 mkdocs-github-admonitions-plugin
 pymdown-extensions
