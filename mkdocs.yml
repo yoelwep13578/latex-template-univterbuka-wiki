@@ -59,7 +59,7 @@ theme:
 
 plugins:
   - search
-  - awesome-pages
+  - awesome-nav
   - enumerate-headings:
       toc_depth: 4
       increment_across_pages: false
