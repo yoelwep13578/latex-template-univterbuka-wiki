@@ -48,6 +48,8 @@ MAPPING = {
     "SYNTAX": ("syntax", "Sintaks"),
     "DEFAULT-SETTINGS": ("default-settings", "Pengaturan Bawaan"),
     "REQUIREMENTS": ("requirements", "Persyaratan"),
+    "WRITERS-OPINION": ("writers-opinion", "Opini Penulis"),
+    "OPINION": ("writers-opinion", "Opini Penulis"),
 }
 
 

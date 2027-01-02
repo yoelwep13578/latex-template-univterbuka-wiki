@@ -158,3 +158,19 @@ h6 .enumerate-headings-plugin {
   -webkit-mask-image: var(--md-admonition-icon--requirements);
           mask-image: var(--md-admonition-icon--requirements);
 }
+
+/* WRITERS-OPINION */
+.md-typeset .admonition.writers-opinion,
+.md-typeset details.writers-opinion {
+  border-color: #795548;
+}
+.md-typeset .writers-opinion > .admonition-title,
+.md-typeset .writers-opinion > summary {
+  background-color: rgba(121, 85, 72, 0.1);
+}
+.md-typeset .writers-opinion > .admonition-title::before,
+.md-typeset .writers-opinion > summary::before {
+  background-color: #795548;
+  -webkit-mask-image: var(--md-admonition-icon--writers-opinion);
+  mask-image: var(--md-admonition-icon--writers-opinion);
+}

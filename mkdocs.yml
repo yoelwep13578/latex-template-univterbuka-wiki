@@ -56,6 +56,7 @@ theme:
       syntax: octicons/code-16
       default-settings: octicons/gear-16
       requirements: octicons/checklist-16
+      writers-opinion: octicons/pencil-16
 
 plugins:
   - search
