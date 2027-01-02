@@ -11,6 +11,10 @@ on:
       - 'mkdocs.yml'
       - 'requirements.txt'
       - 'docs/stylesheets/**'
+      - 'docs/.nav.yml'
+      - 'docs/**/.nav.yml'
+      - 'docs/.pages'
+      - 'docs/**/.pages'
       - 'scripts/align-style-gdm-to-mkdocs.py'
       - 'scripts/hide-centered-heading-numbering.py'
       - 'hooks.py'
@@ -38,7 +42,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Probe wiki on main repo
+      - name: Probe wiki HEAD main repo
         id: probe
         run: |
           SHA=$(git ls-remote "$WIKI_URL" HEAD | awk 'NR==1{print $1}') || true
@@ -84,8 +88,6 @@ jobs:
           cp -a "${TMP}/wiki/." docs/
           rm -rf docs/.git
           cp -a "${TMP}/preserve/." docs/ || true
-          [ -d "${TMP}/preserve/stylesheets" ] && cp -r "${TMP}/preserve/stylesheets" docs/ || true
-          [ -f "${TMP}/preserve/index.md" ] && cp "${TMP}/preserve/index.md" docs/ || true
           [ -f docs/Home.md ] && mv docs/Home.md docs/index.md || true
           printf '%s\n' "${{ steps.probe.outputs.sha }}" > .wiki-sha
           rm -rf "${TMP}"
