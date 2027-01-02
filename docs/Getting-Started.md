@@ -42,16 +42,13 @@
 
 Sebelum mulai menulis dokumen, Anda harus menentukan metode pengerjaan yang akan digunakan. Terdapat dua cara utama untuk menggunakan LaTeX: Metode _Online_ (_Cloud-Based_) atau Metode _Offline_ (_Local Installation_).
 
-<h1 align="center">Menentukan Metode Kompilasi</h1>
-<img src="https://github.com/user-attachments/assets/553ceeac-fbf8-458e-9c6f-7e3acbc133a1" />
-
-
+# Menentukan Metode Kompilasi
 
 ## Metode _Online_ (Tanpa Instalasi)
 
-Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpanan di komputer dan proses penyetelan yang rumit. Anda hanya memerlukan _web browser_ dan koneksi internet yang cukup stabil. Ada 2 sarana _LaTeX Editor online_ yang kami sarankan.
+Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpanan di komputer dan proses penyetelan yang rumit. Anda hanya memerlukan _web browser_ dan koneksi internet yang cukup stabil. Ada 2 sarana _LaTeX Editor online_ yang penulis sarankan.
 
-### _[Overleaf](https://overleaf.com)_
+### [Overleaf](https://overleaf.com)
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/283ade7f-bee3-4abc-9226-24d2ba07eaa7" />
@@ -60,9 +57,9 @@ Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpan
 Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur kolaborasi _real-time_ untuk merevisi maupun menyaksikan perubahan dokumennya secara bersamaan.
 
 !!! note "Catatan"
-    Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) 10 detik. Dokumen yang terlalu besar atau kompleks berpotensi gagal diproses akibat pembatasan ini.
+    Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) 10 detik. Dokumen yang terlalu besar atau kompleks kemungkinan gagal diproses.
 
-### _[TeX Page](https://texpage.com)_
+### [TeX Page](https://texpage.com)
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/5e7acf43-5638-4598-b491-735fd0c5d36e" />
@@ -71,12 +68,11 @@ Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur
 TeX Page merupakan layanan alternatif yang memiliki keseimbangan antara kemudahan penggunaan dan fitur teknis yang lengkap. Layanan ini menyediakan batas waktu kompilasi gratis hingga 30 detik, sehingga aman untuk memproses dokumen akademik berukuran besar.
 
 
-
 ## Metode _Offline_ (Instalasi Mandiri)
 
-Metode ini cocok bagi Anda yang ingin mengerjakan dokumen secara _offline_ atau memiliki pegangan yang kuat atas privasi dokumen. Dalam metode instalasi mandiri, Anda perlu memasang dua komponen, yaitu Distribusi LaTeX (sebagai "mesin" pengolah) dan _Text/Code Editor_ (tempat Anda mengetik kode).
+Metode ini cocok bagi Anda yang ingin mengerjakan dokumen secara _offline_ atau memiliki pegangan yang kuat atas privasi dokumen. Dalam metode instalasi mandiri, Anda perlu memasang dua komponen, yaitu Distribusi LaTeX (sebagai "mesin" pengolah) dan _Text/Code Editor_ (alat untuk membantu Anda mengetik kode).
 
-### _Distribusi LaTeX_
+### Distribusi LaTeX
 
 Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, bahasa _markup_ LaTeX, dan komponen penunjangnya. Anda dapat memilih salah satu dari distribusi terkenal berikut sesuai dengan sistem operasi Anda:
 
@@ -85,7 +81,7 @@ Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, baha
 ![Linux](https://img.shields.io/badge/Linux-k?style=flat-square&logo=linux&logoColor=black&color=ffff00)
 ![Mac](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&color=333333)
 
-Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, yang berarti Anda perlu menginstal _package_ LaTeX lain yang diperlukan. Instalasinya sangat mudah. Silakan klik tulisan MikTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
+Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil. Apabila nanti perlu _package_ tambahan, maka Anda perlu menginstal _package_ LaTeX lain itu sendiri. Instalasinya sangat mudah. Silakan klik tulisan MikTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
 !!! tip "Tips"
     MikTeX juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
@@ -99,11 +95,14 @@ Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, 
 Setelah instalasi MikTeX selesai, silakan aktifkan fitur instalasi otomatis dengan cara berikut:
 
 1. Buka aplikasi **MikTeX Console** (tersedia di _start menu_).
+
 2. Pada halaman _sidebar Overview_, pilih **_Switch to administrator mode_**.
+
 3. Pilih _Settings_ di _sidebar_ kiri, lalu klik _tab General_.
+
 4. Pada bagian _"you can choose whether missing packages are to be installed on-the-fly"_, ubah pilihannya menjadi **_Always install missing packages on-the-fly_**.
 
-Setelah setelan ini aktif, MikTeX akan langsung men-_download_ paket yang diperlukan secara otomatis saat _template_ digunakan.
+Setelah setelan ini aktif, MikTeX akan langsung men-_download_ paket yang diperlukan secara otomatis saat _template_ dikompilasi.
 
 #### [TexLive](https://https://www.tug.org/texlive/)
 ![Windows](https://img.shields.io/badge/Windows-k?style=flat-square&logo=windows&color=blue)
@@ -243,7 +242,7 @@ VS Code (Visual Studio Code) umumnya dipakai oleh kalangan _coder_, _programmer_
     flatpak install flathub com.visualstudio.code
     ```
     
-    **Arch** dan turunannya --- Tersedia VS Code edisi OSS dan edisi Microsoft
+    **Arch** dan turunannya --- Tersedia VS Code edisi _Open Source Software_ dan edisi Microsoft
     ```bash
     # Code OSS
     sudo pacman -Sy code
@@ -261,21 +260,20 @@ Setelah VS Code terinstal, silakan pasang _extension_ LaTeX Workspace.
 
 
 
-
-
-<h1 align="center">Memperoleh <i>Template</i></h1>
-<img src="https://github.com/user-attachments/assets/4a50057e-43bb-4b40-a32f-03786282663e" />
-
-
+# Memperoleh _Template_
 
 ## Macam-Macam _Template_
 
 Pada pembaruan **Versi 2**, _template_ telah disederhanakan menjadi 5 rumpun utama yang dapat dipilih sesuai kebutuhan tugas Anda:
 
 - **Artikel Ilmiah**. _Template_ untuk menyusun tugas akhir artikel ilmiah. Bisa jika dipakai untuk tugas artikel biasa, seperti yang disuruh dalam mata kuliah wajib umum.
+
 - **Makalah**. _Template_ untuk menyusun makalah, sebagai makalah biasa atau makalah untuk penugasan.
+
 - **Makalah Lanjutan (Skripsi)** untuk menyusun tugas akhir skripsi.
+
 - **Lembar Jawaban**. _Template_ yang berisi soal jawab dalam bentuk lembar jawaban (seperti artikel).
+
 - **Buku Tugas**. _Template_ yang berisi soal jawab dalam bentuk seperti buku (ada halaman sampul dan seperti makalah).
 
 ## Struktur Direktori Proyek
@@ -297,7 +295,7 @@ Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek
 
 ## Men-_download Template_
 
-### _Dari Master dengan Update Berkelanjutan_
+### Dari _Master_ dengan Update Berkelanjutan
 
 [![Clone Main sebagai Zip](https://img.shields.io/badge/Main-Clone_sebagai_Zip-303030?style=for-the-badge&logoColor=white&logo=git)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/archive/refs/heads/main.zip)
 [![Download dari Release](https://img.shields.io/github/v/tag/yoelwep13578/Latex-Template-UnivTerbuka?style=for-the-badge&logo=github&label=Download%20dari%20Release&color=EF2D5E)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest)
@@ -308,7 +306,7 @@ Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek
     git clone https://github.com/yoelwep13578/Latex-Template-UnivTerbuka.git ~/Downloads/Latex-Template-UnivTerbuka
     ```
 
-### _Dari Release_
+### Dari Release
 
 #### _Template_ Versi 1
 
@@ -322,11 +320,11 @@ Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek
 
 
 
-
-
 # Menyiapkan _Template_ ke _LaTeX Editor_
 
-Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang mudah dijangkau, sekarang Anda siapkan _template_-nya ke _LaTeX editor_ agar bisa digunakan untuk menulis dokumen seperti yang Anda inginkan. Proses penyiapan ini dibagi menjadi dua jenis, yaitu untuk [metode _compile_ lewat layanan _online_](#%EF%B8%8F-metode-online-tanpa-instalasi) dan [metode _compile offline_/mandiri](#%EF%B8%8F-metode-offline-instalasi-mandiri) dengan seperangkat keperluan yang telah Anda instal.
+Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang mudah dijangkau, sekarang Anda siapkan _template_-nya ke _LaTeX editor_ agar bisa digunakan untuk menulis dokumen seperti yang Anda inginkan. 
+
+Proses penyiapan ini dibagi menjadi dua jenis, yaitu untuk [metode _compile_ lewat layanan _online_](#metode-online-tanpa-instalasi) dan [metode _compile offline_/mandiri](#metode-offline-instalasi-mandiri) dengan seperangkat keperluan yang telah Anda instal sebelumnya.
 
 ## Metode _Online_
 
@@ -423,7 +421,7 @@ TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ ber
     % !TeX program = lualatex
     ```
 
-3. _Compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik tombol <img height="16pt" alt="2 segitiga kanan hijau" src="https://github.com/user-attachments/assets/2adb6680-8698-4660-9537-e3cbc719991a" />.
+3. _Compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik tombol <img height="16" alt="2 segitiga kanan hijau" src="https://github.com/user-attachments/assets/2adb6680-8698-4660-9537-e3cbc719991a" />.
 
 !!! note "Catatan"
     Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan mengeklik _**simbol kertas**_ (di sebelah kanan dari simbol kotak merah).
