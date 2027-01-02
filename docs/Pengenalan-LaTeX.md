@@ -272,7 +272,13 @@ Tingkatan paling rendah dalam struktur dokumen LaTeX. Sangat jarang digunakan ke
 Setelah membaca tulisan di atas, silakan lanjut membaca panduan pemakaian _template_ di halaman Wiki berikutnya.
 
 <p align="center">
-<a href="https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Pengenalan-&-Panduan-Pemakaian-Template">
-<img alt="Static Badge" src="https://img.shields.io/badge/Pengenalan%20%26%20Panduan%20Pemakaian%20Template-package?style=for-the-badge&label=Selanjutnya&color=white">
+<a href="../Panduan-Pemakaian-Template-(Versi-2)">
+<img alt="Static Badge" src="https://img.shields.io/badge/Panduan%20Pemakaian%20Template%20Versi%202-package?style=for-the-badge&label=Selanjutnya&color=white">
+</a>
+</p>
+
+<p align="center">
+<a href="../Panduan-Pemakaian-Template-(Versi-1)">
+<img alt="Static Badge" src="https://img.shields.io/badge/Panduan%20Pemakaian%20Template%20Versi%201-package?style=for-the-badge&label=Selanjutnya&color=white">
 </a>
 </p>
